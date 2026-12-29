@@ -1,0 +1,26 @@
+The geyser
+  lasts 1.7 minutes, then 48 minutes until the next
+  lasts 4.1 minutes, then 70 minutes until the next
+  lasts 4.5 minutes, then 78 minutes until the next
+  lasts 4.3 minutes, then 83 minutes until the next
+  400 eruptions in the notebook
+
+How many kinds of eruption
+  1 cloud : 3,751
+  2 clouds: 3,306  <- the lowest
+  3 clouds: 3,331
+  4 clouds: 3,362
+  5 clouds: 3,393
+  6 clouds: 3,418
+
+The two kinds
+  short 42%: lasts 2.0 minutes, wait 55 minutes
+  long  58%: lasts 4.3 minutes, wait 81 minutes
+
+Slanted clouds
+  three long clouds side by side: k-means 0.12, mixture 0.93; 1 is perfect
+
+Something is strange
+  lasts 4.4 minutes, wait 82: normal
+  lasts 2.0 minutes, wait 90: strange, look at it
+  lasts 3.1 minutes, wait 67: strange, look at it
