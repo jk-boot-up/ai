@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **8 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **11 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -23,10 +23,10 @@ Only what the later chapters use, always counted on a small example first.
 | [01-vectors-and-similarity](02-mathematics/01-vectors-and-similarity/README.md) | Which two friends like the same films | by hand | [story](02-mathematics/01-vectors-and-similarity/docs/explained.md) · [animation](02-mathematics/01-vectors-and-similarity/docs/animation.html) |
 | [02-matrices](02-mathematics/02-matrices/README.md) | A recipe book: ingredients for any number of guests | by hand | [story](02-mathematics/02-matrices/docs/explained.md) · [animation](02-mathematics/02-matrices/docs/animation.html) |
 | [03-slopes-and-gradients](02-mathematics/03-slopes-and-gradients/README.md) | Walking down a foggy hill to the valley | by hand | [story](02-mathematics/03-slopes-and-gradients/docs/explained.md) · [animation](02-mathematics/03-slopes-and-gradients/docs/animation.html) |
-| 04-gradient-descent | Finding the best price for lemonade | by hand | planned |
+| [04-gradient-descent](02-mathematics/04-gradient-descent/README.md) | Finding the best price for lemonade | by hand | [story](02-mathematics/04-gradient-descent/docs/explained.md) · [animation](02-mathematics/04-gradient-descent/docs/animation.html) |
 | 05-probability | A doctor's test: how sure is a positive result | by hand | planned |
-| 06-distributions-and-sampling | How long will the bus take | by hand | planned |
-| 07-statistics-v1 | Is the new web page better, or was it luck | by hand | planned |
+| [06-distributions-and-sampling](02-mathematics/06-distributions-and-sampling/README.md) | How long will the bus take | by hand | [story](02-mathematics/06-distributions-and-sampling/docs/explained.md) · [animation](02-mathematics/06-distributions-and-sampling/docs/animation.html) |
+| [07-statistics-v1](02-mathematics/07-statistics-v1/README.md) | Is the new web page better, or was it luck | by hand | [story](02-mathematics/07-statistics-v1/docs/explained.md) · [animation](02-mathematics/07-statistics-v1/docs/animation.html) |
 | 07-statistics-v2 | Is the new web page better, or was it luck | with the usual library | planned |
 | 08-information-and-entropy | Guessing an animal with as few questions as possible | by hand | planned |
 

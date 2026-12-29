@@ -1,0 +1,30 @@
+A path in the fog
+  height at 0, 1, 2, 3, 4, 5: 10, 5, 2, 1, 2, 5
+
+One step up, one step along
+  from 1, a step of 1.0  changes the height by -3.0000, which is -3.00 for each step along
+  from 1, a step of 0.1  changes the height by -0.3900, which is -3.90 for each step along
+  from 1, a step of 0.01 changes the height by -0.0399, which is -3.99 for each step along
+  the slope at 1 is -4.00
+
+The slope tells the way
+  at 1: slope -4, downhill is ahead
+  at 3: slope 0, flat: the lowest place
+  at 5: slope 4, downhill is behind
+
+A landscape has more than one direction
+  height 7 at 2 east and 1 north
+  slope towards the east: 4.0, towards the north: 6.0
+  a small step against the gradient: height 3.04
+  the same step towards the south alone: height 4.48
+
+One change drives another
+  fuel for each kilometre 2 cups, kilometres for each hour 50
+  so fuel for each hour: 100 cups
+  the square of 3 times x, at 2: 12 times 3 is 36, and measured 36
+
+What measuring costs
+      2 directions:     4 times measured
+    100 directions:   200 times measured
+  1,000 directions: 2,000 times measured
+  a step of 0.1 is off by 0.10, one of 1e-16 finds 0

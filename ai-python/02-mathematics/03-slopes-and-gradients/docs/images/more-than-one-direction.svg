@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 652 466" width="652" height="466" role="img"><rect width="652" height="466" rx="12" fill="#0f172a"/><rect x="94" y="34" width="520" height="350" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="180.667" y1="34" x2="180.667" y2="384" style="stroke:#475569;stroke-width:0.5"/>
+<text x="180.667" y="400" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-2</text>
+<line x1="354" y1="34" x2="354" y2="384" style="stroke:#475569;stroke-width:0.5"/>
+<text x="354" y="400" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="527.333" y1="34" x2="527.333" y2="384" style="stroke:#475569;stroke-width:0.5"/>
+<text x="527.333" y="400" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2</text>
+<line x1="94" y1="384" x2="614" y2="384" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="384" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-2</text>
+<line x1="94" y1="296.5" x2="614" y2="296.5" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="296.5" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-1</text>
+<line x1="94" y1="209" x2="614" y2="209" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="209" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="121.5" x2="614" y2="121.5" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="121.5" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">1</text>
+<line x1="94" y1="34" x2="614" y2="34" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="34" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2</text>
+<line x1="527.333" y1="121.5" x2="492.667" y2="174" style="stroke:#34d399;stroke-width:2"/>
+<polygon points="492.667,174 505.254,166.733 494.406,159.57" style="fill:#34d399"/>
+<line x1="527.333" y1="121.5" x2="562" y2="69" style="stroke:#f87171;stroke-width:2"/>
+<polygon points="562,69 549.412,76.2667 560.261,83.43" style="fill:#f87171"/>
+<circle cx="527.333" cy="121.5" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="354" cy="209" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="365" y="199" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#34d399">lowest place</text>
+<text x="566.333" y="51.5" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;fill:#f87171">gradient</text>
+<text x="458" y="187.125" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;fill:#34d399">our step</text>
+<text x="354" y="424" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">east</text>
+<text transform="translate(30 209) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">north</text></svg>
