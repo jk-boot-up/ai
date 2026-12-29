@@ -1,0 +1,27 @@
+Three columns and a price
+  size  floor  minutes  price
+    73      5        3    328
+    76      0       29    244
+    98      2       15    349
+
+From one column to three
+  size                                    wrong by 23 thousand, explains 90%
+  size + floor                            wrong by 22 thousand, explains 90%
+  size + floor + minutes to the station   wrong by 16 thousand, explains 94%
+
+What the model has learned
+  size                    +3.0 thousand for each one more
+  floor                   +2.9 thousand for each one more
+  minutes to the station  -2.2 thousand for each one more
+  start                   +84.9
+
+The same without the library
+  NumPy finds the same numbers: True
+
+The largest number is not the most important one
+  size                    moves the price by about 78 thousand from flat to flat
+  floor                   moves the price by about 5 thousand from flat to flat
+  minutes to the station  moves the price by about 19 thousand from flat to flat
+
+Two columns that say the same
+  size +0.1, the same size in square feet +0.27; the size alone was +3.0
