@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 442" width="712" height="442" role="img"><rect width="712" height="442" rx="12" fill="#0f172a"/><rect x="94" y="34" width="580" height="350" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="226.571" y1="76" x2="201.714" y2="167" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="201.714,167 211.41,156.172 198.87,152.747" style="fill:#94a3b8"/>
+<line x1="226.571" y1="76" x2="400.571" y2="167" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="400.571,167 392.064,155.215 386.039,166.735" style="fill:#94a3b8"/>
+<line x1="375.714" y1="76" x2="201.714" y2="167" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="201.714,167 216.246,166.735 210.222,155.215" style="fill:#94a3b8"/>
+<line x1="375.714" y1="76" x2="400.571" y2="167" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="400.571,167 403.416,152.747 390.876,156.172" style="fill:#94a3b8"/>
+<line x1="201.714" y1="167" x2="135.429" y2="265" style="stroke:#fbbf24;stroke-width:2"/>
+<polygon points="135.429,265 148.096,257.874 137.328,250.59" style="fill:#fbbf24"/>
+<line x1="201.714" y1="167" x2="268" y2="265" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="268,265 266.101,250.59 255.333,257.874" style="fill:#94a3b8"/>
+<line x1="400.571" y1="167" x2="483.429" y2="265" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="483.429,265 479.999,250.876 470.072,259.269" style="fill:#94a3b8"/>
+<line x1="558" y1="167" x2="483.429" y2="265" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="483.429,265 496.473,258.591 486.128,250.718" style="fill:#94a3b8"/>
+<circle cx="226.571" cy="76" r="9" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="240.571" y="63" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Rosa</text>
+<circle cx="375.714" cy="76" r="9" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="389.714" y="63" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Karl</text>
+<circle cx="201.714" cy="167" r="9" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="215.714" y="154" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">Paul</text>
+<circle cx="400.571" cy="167" r="9" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="414.571" y="154" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Eva</text>
+<circle cx="558" cy="167" r="9" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="572" y="154" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Jan</text>
+<circle cx="135.429" cy="265" r="9" style="fill:#f87171;stroke:#1e293b;stroke-width:1.5"/>
+<text x="149.429" y="252" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#f87171">Lena</text>
+<circle cx="268" cy="265" r="9" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="282" y="252" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Max</text>
+<circle cx="483.429" cy="265" r="9" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="497.429" y="252" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Nina</text></svg>

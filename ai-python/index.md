@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **21 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **25 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -44,10 +44,10 @@ Before machines learned, people wrote the rules and let the machine search.
 | [06-logic-and-inference](03-classic-ai/06-logic-and-inference/README.md) | A detective who draws conclusions | by hand | [story](03-classic-ai/06-logic-and-inference/docs/explained.md) · [animation](03-classic-ai/06-logic-and-inference/docs/animation.html) |
 | [07-expert-system](03-classic-ai/07-expert-system/README.md) | A mechanic's rules for a car that will not start | by hand | [story](03-classic-ai/07-expert-system/docs/explained.md) · [animation](03-classic-ai/07-expert-system/docs/animation.html) |
 | [08-planning](03-classic-ai/08-planning/README.md) | A robot that packs a suitcase | by hand | [story](03-classic-ai/08-planning/docs/explained.md) · [animation](03-classic-ai/08-planning/docs/animation.html) |
-| 09-knowledge-graph | Who is related to whom in a big family | by hand | planned |
-| 10-rule-based-chatbot | A listener that turns your words into questions | by hand | planned |
-| 11-genetic-algorithm | Packing a rucksack by evolution | by hand | planned |
-| 12-uncertain-reasoning | Did it rain, or was the sprinkler on | by hand | planned |
+| [09-knowledge-graph](03-classic-ai/09-knowledge-graph/README.md) | Who is related to whom in a big family | by hand | [story](03-classic-ai/09-knowledge-graph/docs/explained.md) · [animation](03-classic-ai/09-knowledge-graph/docs/animation.html) |
+| [10-rule-based-chatbot](03-classic-ai/10-rule-based-chatbot/README.md) | A listener that turns your words into questions | by hand | [story](03-classic-ai/10-rule-based-chatbot/docs/explained.md) · [animation](03-classic-ai/10-rule-based-chatbot/docs/animation.html) |
+| [11-genetic-algorithm](03-classic-ai/11-genetic-algorithm/README.md) | Packing a rucksack by evolution | by hand | [story](03-classic-ai/11-genetic-algorithm/docs/explained.md) · [animation](03-classic-ai/11-genetic-algorithm/docs/animation.html) |
+| [12-uncertain-reasoning](03-classic-ai/12-uncertain-reasoning/README.md) | Did it rain, or was the sprinkler on | by hand | [story](03-classic-ai/12-uncertain-reasoning/docs/explained.md) · [animation](03-classic-ai/12-uncertain-reasoning/docs/animation.html) |
 
 ## 4. Machine learning
 

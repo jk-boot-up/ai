@@ -1,0 +1,31 @@
+Knowledge in small sentences
+  Paul parent-of Lena
+  Paul parent-of Max
+  Nina lives-in Rome
+  Nina works-as baker
+  13 facts altogether
+
+Questions with a blank
+  Paul parent-of ?   Lena, Max
+  ? parent-of Nina   Eva, Jan
+  ? lives-in Rome    Lena, Nina
+
+Questions with several blanks
+  Eva has a child in Rome: Nina
+  Jan has a child in Rome: Nina
+  Paul has a child in Rome: Lena
+
+New facts from old ones
+  14 new facts, and none of them was typed in
+  Lena cousin-of Nina
+  Rosa grandparent-of Lena, Max, Nina
+
+How are two people connected
+  Paul parent-of Max
+  Paul parent-of Lena
+  Lena lives-in Rome
+  Nina lives-in Rome
+  Nina works-as baker
+
+What is missing
+  ? parent-of Lena   Paul: her mother was never written down
