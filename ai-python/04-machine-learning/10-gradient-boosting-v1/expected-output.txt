@@ -1,0 +1,37 @@
+Bicycles on a day
+  17.9 degrees, rain 4.0, weekend: 82 bicycles
+  33.3 degrees, rain 1.7, weekend: 94 bicycles
+   5.0 degrees, rain 3.7, weekday: 0 bicycles
+
+The beginning: the average
+  63 bicycles for every day: wrong by 39
+
+The helpers
+  temperature up to 10.7: -51, otherwise +25
+  temperature up to 10.7: -46, otherwise +23
+  temperature up to 9.9: -45, otherwise +19
+
+One day, step by step
+  after   0 helpers: 63 bicycles
+  after   1 helpers: 66 bicycles
+  after   2 helpers: 68 bicycles
+  after  10 helpers: 80 bicycles
+  after  50 helpers: 107 bicycles
+  after 300 helpers: 133 bicycles
+
+A team of small helpers
+    1 helpers: wrong by 36.2 on new days
+   10 helpers: wrong by 24.3 on new days
+   50 helpers: wrong by 14.3 on new days
+  300 helpers: wrong by 10.7 on new days
+
+How much to trust each helper
+  a rate of 1.0 : known days 8.0, new days 10.7
+  a rate of 0.1 : known days 9.1, new days 10.7
+  a rate of 0.01: known days 15.8, new days 17.3
+
+Too many helpers on few days
+     5 helpers, 40 days: known 18.8, new 22.1
+    20 helpers, 40 days: known  8.9, new 14.2
+   100 helpers, 40 days: known  4.8, new 12.3
+  3000 helpers, 40 days: known  0.7, new 14.2
