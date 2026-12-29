@@ -1,0 +1,27 @@
+Ninety known fruits
+  lemon   142 grams, sweetness 3.2
+  peach   152 grams, sweetness 6.8
+  mango   161 grams, sweetness 7.0
+
+A strange fruit: 178 grams, sweetness 7.2
+  like this one: mango   184 grams, sweetness 7.3
+  like this one: mango   188 grams, sweetness 7.4
+  like this one: peach   179 grams, sweetness 7.6
+  like this one: peach   172 grams, sweetness 7.6
+  like this one: peach   190 grams, sweetness 7.4
+  so it is probably a peach
+
+Grams drown the sweetness
+  as it is: 76% right; on one scale: 84% right
+
+How many neighbours to ask
+   1 neighbours: 83% right
+   5 neighbours: 84% right
+  15 neighbours: 86% right
+  45 neighbours: 86% right
+  89 neighbours: 83% right
+
+No learning, but slow answers
+        100 known fruits:       100 distances for every single question
+     10,000 known fruits:    10,000 distances for every single question
+  1,000,000 known fruits: 1,000,000 distances for every single question
