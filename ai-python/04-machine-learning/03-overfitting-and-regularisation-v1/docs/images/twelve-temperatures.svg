@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 456" width="692" height="456" role="img"><rect width="692" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="94" y1="311.037" x2="654" y2="311.037" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="311.037" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">10</text>
+<line x1="94" y1="185.111" x2="654" y2="185.111" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="185.111" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">20</text>
+<line x1="94" y1="59.1852" x2="654" y2="59.1852" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="59.1852" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">30</text>
+<circle cx="109.433" cy="274.529" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="174.729" cy="286.679" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="268.626" cy="278.635" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="323.152" cy="234.383" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="331.063" cy="237.957" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="380.62" cy="210.252" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="395.36" cy="207.789" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="401.772" cy="195.639" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="515.967" cy="138.065" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="557.513" cy="139.079" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="625.244" cy="131.635" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="626.26" cy="136.406" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">from morning to night</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">degrees</text></svg>
