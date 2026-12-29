@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 732 422" width="732" height="422" role="img"><rect width="732" height="422" rx="12" fill="#0f172a"/><rect x="94" y="34" width="600" height="330" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="307.333" y1="214" x2="407.333" y2="139" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="307.333" y1="214" x2="407.333" y2="304" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="307.333" y1="214" x2="227.333" y2="124" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="307.333" y1="214" x2="200.667" y2="289" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="407.333" y1="139" x2="520.667" y2="184" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="520.667" y1="184" x2="640.667" y2="139" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="640.667" y1="139" x2="560.667" y2="304" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="407.333" y1="304" x2="560.667" y2="304" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="227.333" y1="124" x2="147.333" y2="79" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="200.667" y1="289" x2="120.667" y2="334" style="stroke:#94a3b8;stroke-width:2"/>
+<circle cx="307.333" cy="214" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="318.333" y="204" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">Ash</text>
+<circle cx="407.333" cy="139" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="418.333" y="129" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Birch</text>
+<circle cx="520.667" cy="184" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="531.667" y="174" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Cedar</text>
+<circle cx="640.667" cy="139" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="651.667" y="129" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">Elm</text>
+<circle cx="407.333" cy="304" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="418.333" y="294" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Fir</text>
+<circle cx="560.667" cy="304" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="571.667" y="294" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Gorse</text>
+<circle cx="227.333" cy="124" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="238.333" y="114" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Hazel</text>
+<circle cx="147.333" cy="79" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="158.333" y="69" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Ivy</text>
+<circle cx="200.667" cy="289" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="211.667" y="279" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Juniper</text>
+<circle cx="120.667" cy="334" r="6" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="131.667" y="324" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">Kelp</text></svg>

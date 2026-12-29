@@ -1,0 +1,22 @@
+From Ash to Elm
+  the map has 10 towns; from Ash there are roads to Birch, Fir, Hazel, Juniper
+
+The nearest town first
+  the way: Ash - Birch - Cedar - Elm, 59 km
+  looked at 10 towns: Ash, Hazel, Birch, Juniper, Fir, Ivy, Kelp, Cedar, Gorse, Elm
+
+A guess of the rest
+  Birch    driven 19, as the crow flies 35, together 54
+  Fir      driven 20, as the crow flies 41, together 61
+  Hazel    driven 17, as the crow flies 62, together 79
+  Juniper  driven 19, as the crow flies 69, together 88
+
+Towards the goal
+  the way: Ash - Birch - Cedar - Elm, 59 km
+  looked at 4 towns: Ash, Birch, Cedar, Elm
+
+A guess that is too high
+  somebody claims that there are road works near Birch: Ash - Fir - Gorse - Elm, 71 km
+
+A large map
+  3,600 crossings, 25 blocks to go: looked at 1,293 without a guess, 26 with a guess
