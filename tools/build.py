@@ -9,6 +9,7 @@ memory and time, every step has a voice, and no rule for the wording is broken.
 """
 
 import ast
+import fcntl
 import importlib.util
 import json
 import os
@@ -201,25 +202,45 @@ def documents(pdir, m, text, memory, seconds):
     out += ["---", "", "%s. [All projects](../../index.md)" % chapter, ""]
     (pdir / "README.md").write_text("\n".join(out))
     for what, words in (("README", "\n".join(out)), ("story", "\n".join(story))):
-        words = re.sub(r"\]\([^)]*\)|\[[\w.-]+\]|- [\w-]+-v\d: ", "", words)
+        words = re.sub(r"\[[^\]]*\]\([^)]*\)|- [\w-]+-v\d: ", "", words)
         bad = NUMBERED.search(words)
         if bad:
             fail(where, "%s says %r near %r" % (what, bad.group(), words[max(0, bad.start() - 40):bad.end() + 30]))
 
 
 def speak(pdir, m):
+    """Puts the narration into the queue. The clips are made afterwards by speak_queue, with one copy of the voice for all projects."""
+    folder = pdir / "docs" / "audio"
+    jobs = [(s.say, str(folder / ("step-%d.m4a" % n))) for n, s in enumerate(m.STEPS, 1)]
+    (VOICE_HOME / "queue").mkdir(parents=True, exist_ok=True)
+    (VOICE_HOME / "queue" / (pdir.parent.name + "--" + pdir.name + ".json")).write_text(json.dumps(jobs))
+
+
+def speak_queue():
+    """Speaks everything that waits in the queue. Only one of these runs at a time, because the voice needs memory."""
     old = OLD_VOICE / "venv/bin/python"
     python = old if old.exists() else VOICE_HOME / "venv/bin/python"
     if not python.exists():
-        fail(pdir.name, "the voice is not installed; run tools/voice-setup.sh")
-    folder = pdir / "docs" / "audio"
-    shutil.rmtree(folder, ignore_errors=True)
-    folder.mkdir()
-    jobs = [(s.say, str(folder / ("step-%d.m4a" % n))) for n, s in enumerate(m.STEPS, 1)]
+        fail("voice", "not installed; run tools/voice-setup.sh")
     env = {**os.environ, **({"PIPER_MODELS": str(OLD_VOICE / "models/piper")} if old.exists() else {})}
-    done = subprocess.run([str(python), str(Path(__file__).with_name("voice.py")), str(VOICE_HOME)], input=json.dumps(jobs), capture_output=True, text=True, env=env)
-    if len(list(folder.glob("step-*.m4a"))) != len(jobs):
-        fail(pdir.name, "the voice failed:\n" + done.stderr[-1500:])
+    with (VOICE_HOME / "lock").open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        waiting = [(f, json.loads(f.read_text())) for f in sorted((VOICE_HOME / "queue").glob("*.json"))]
+        if not waiting:
+            return
+        for _, jobs in waiting:
+            folder = Path(jobs[0][1]).parent
+            shutil.rmtree(folder, ignore_errors=True)
+            folder.mkdir(parents=True)
+        jobs = [job for _, part in waiting for job in part]
+        done = subprocess.run([str(python), str(Path(__file__).with_name("voice.py")), str(VOICE_HOME)], input=json.dumps(jobs), capture_output=True, text=True, env=env)
+        missing = [target for _, target in jobs if not Path(target).exists()]
+        if missing:
+            fail("voice", "%d clips are missing:\n%s" % (len(missing), done.stderr[-1500:]))
+        for f, part in waiting:
+            if json.loads(f.read_text()) == part:
+                f.unlink()
+        print("spoken: %d projects, %s new clips" % (len(waiting), done.stdout.strip()))
 
 
 def scripts(pdir):
@@ -246,8 +267,11 @@ def test_the_demo_prints_what_the_documents_quote():
 
 def build(pdir):
     pdir = Path(pdir).resolve()
+    if not [t for t in pdir.glob("test_*.py") if t.name != "test_demo.py"]:
+        fail(pdir.name, "has no tests of its own")
     scripts(pdir)
     (pdir / "test_demo.py").write_text(DEMO_TEST)
+    subprocess.run([sys.executable, "-m", "ruff", "check", "-q", "--fix", "--config", str(ROOT / "ruff.toml"), str(pdir)], capture_output=True)
     text, memory, seconds = run_demo(pdir)
     (pdir / "expected-output.txt").write_text(text)
     m = load_story(pdir)
@@ -324,6 +348,8 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if args == ["--check"]:
         sys.exit(not check())
+    if args == ["--voice"]:
+        sys.exit(speak_queue())
     folders = [a for a in args if not a.startswith("--")]
     for folder in folders:
         build(folder)

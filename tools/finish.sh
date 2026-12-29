@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Finishes projects: builds and checks three at a time, then makes one commit and push for each that is good.
+# The voice comes last, for all of them together, because it is slow and its clips are not part of the commits.
 #   tools/finish.sh 01-python-for-ai/01-python-basics ...
 set -uo pipefail
 cd "$(dirname "$0")/.."
@@ -18,4 +19,5 @@ for name in "$@"; do
     echo "NOT FINISHED $name"; tail -40 "$logs/$base.log"; bad=1
   fi
 done
+.venv/bin/python tools/build.py --voice || bad=1
 exit $bad

@@ -271,7 +271,49 @@ def draw_box_tree(s, p, x0, y0):
             max(n["cy"] for n in out) - y0 + bh / 2 + (24 if p.get("chain") else 6))
 
 
+def draw_labelled_tree(s, p, x0, y0):
+    """A tree with words on its branches: nodes are (id, text[, mark]), the root first; edges are (parent, child[, text])."""
+    size, bh = p.get("text", 17), 40
+    dy = p.get("dy", 104 if any(len(e) > 2 for e in p["edges"]) else 82)
+    nodes = {n[0]: dict(text=str(n[1]), mark=n[2] if len(n) > 2 else None, kids=[], depth=0) for n in p["nodes"]}
+    for e in p["edges"]:
+        nodes[e[0]]["kids"].append((e[1], e[2] if len(e) > 2 else ""))
+    wide = lambda n: max(48, len(n["text"]) * size * .58 + 20)
+    edge = [0]
+
+    def place(n, depth):
+        n["depth"] = depth
+        if not n["kids"]:
+            n["x"] = edge[0] + wide(n) / 2
+            edge[0] += wide(n) + 18
+            return
+        begin = edge[0]
+        for k, _ in n["kids"]:
+            place(nodes[k], depth + 1)
+        n["x"] = (nodes[n["kids"][0][0]]["x"] + nodes[n["kids"][-1][0]]["x"]) / 2
+        edge[0] = max(edge[0], begin + wide(n) + 18)
+
+    place(nodes[p["nodes"][0][0]], 0)
+    left = min(n["x"] - wide(n) / 2 for n in nodes.values())
+    for n in nodes.values():
+        n["cx"], n["cy"] = x0 + n["x"] - left + 4, y0 + n["depth"] * dy + bh / 2 + 4
+    for n in nodes.values():
+        for k, label in n["kids"]:
+            m = nodes[k]
+            s.line(n["cx"], n["cy"] + bh / 2, m["cx"], m["cy"] - bh / 2, colour=c("line"), width=2)
+            if label:
+                x, y = (n["cx"] + m["cx"]) / 2, (n["cy"] + m["cy"]) / 2
+                side = -1 if m["cx"] < n["cx"] else 1
+                s.text(x + side * (len(label) * 4.4 + 12), y, label, size=14, colour=c("muted"))
+    for n in nodes.values():
+        s.rect(n["cx"] - wide(n) / 2, n["cy"] - bh / 2, wide(n), bh, n["mark"], r=7)
+        s.text(n["cx"], n["cy"], n["text"], size=size, colour=_style(n["mark"])[2] if n["mark"] else None)
+    return max(n["cx"] + wide(n) / 2 for n in nodes.values()) - x0 + 6, max(n["cy"] for n in nodes.values()) - y0 + bh / 2 + 6
+
+
 def draw_tree(s, p, x0, y0):
+    if p.get("nodes"):
+        return draw_labelled_tree(s, p, x0, y0)
     if p.get("boxes") and p.get("tree") is not None:
         return draw_box_tree(s, p, x0, y0)
     out = []
