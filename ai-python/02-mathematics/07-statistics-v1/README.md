@@ -18,7 +18,7 @@ There is a way to answer it that needs no formula at all. Pretend that there is 
 ./test.sh    # the tests, which also check what the demo prints
 ```
 
-The demo took about 3 seconds and about 20 MB of memory on a computer with 8 GB.
+The demo took about 4 seconds and about 20 MB of memory on a computer with 8 GB.
 
 ## New words
 
@@ -77,6 +77,7 @@ def likely_range(old: list[int], new: list[int], rounds: int, seed: int, sure: f
 | --- | --- |
 | [compare.py](compare.py) | Is the new page better, or was it luck? Answered by shuffling, without any formula. |
 | [demo.py](demo.py) | Follows a shop that has made its web page new, and wants to know whether it sells more. |
+| [test_compare.py](test_compare.py) | Tests of the shuffling and of the range of the true difference. |
 | [test_demo.py](test_demo.py) | The demo has to print exactly what the documents and the animation quote. |
 
 ## Common mistakes

@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **14 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **17 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -27,8 +27,8 @@ Only what the later chapters use, always counted on a small example first.
 | 05-probability | A doctor's test: how sure is a positive result | by hand | planned |
 | [06-distributions-and-sampling](02-mathematics/06-distributions-and-sampling/README.md) | How long will the bus take | by hand | [story](02-mathematics/06-distributions-and-sampling/docs/explained.md) · [animation](02-mathematics/06-distributions-and-sampling/docs/animation.html) |
 | [07-statistics-v1](02-mathematics/07-statistics-v1/README.md) | Is the new web page better, or was it luck | by hand | [story](02-mathematics/07-statistics-v1/docs/explained.md) · [animation](02-mathematics/07-statistics-v1/docs/animation.html) |
-| 07-statistics-v2 | Is the new web page better, or was it luck | with the usual library | planned |
-| 08-information-and-entropy | Guessing an animal with as few questions as possible | by hand | planned |
+| [07-statistics-v2](02-mathematics/07-statistics-v2/README.md) | Is the new web page better, or was it luck | with the usual library | [story](02-mathematics/07-statistics-v2/docs/explained.md) · [animation](02-mathematics/07-statistics-v2/docs/animation.html) |
+| [08-information-and-entropy](02-mathematics/08-information-and-entropy/README.md) | Guessing an animal with as few questions as possible | by hand | [story](02-mathematics/08-information-and-entropy/docs/explained.md) · [animation](02-mathematics/08-information-and-entropy/docs/animation.html) |
 
 ## 3. Classic AI
 
@@ -38,7 +38,7 @@ Before machines learned, people wrote the rules and let the machine search.
 | --- | --- | --- | --- |
 | [01-state-space-search](03-classic-ai/01-state-space-search/README.md) | The way out of a maze | by hand | [story](03-classic-ai/01-state-space-search/docs/explained.md) · [animation](03-classic-ai/01-state-space-search/docs/animation.html) |
 | [02-a-star-search](03-classic-ai/02-a-star-search/README.md) | The shortest drive between two towns | by hand | [story](03-classic-ai/02-a-star-search/docs/explained.md) · [animation](03-classic-ai/02-a-star-search/docs/animation.html) |
-| 03-game-playing | Noughts and crosses that never loses | by hand | planned |
+| [03-game-playing](03-classic-ai/03-game-playing/README.md) | Noughts and crosses that never loses | by hand | [story](03-classic-ai/03-game-playing/docs/explained.md) · [animation](03-classic-ai/03-game-playing/docs/animation.html) |
 | [04-local-search](03-classic-ai/04-local-search/README.md) | A timetable with as few clashes as possible | by hand | [story](03-classic-ai/04-local-search/docs/explained.md) · [animation](03-classic-ai/04-local-search/docs/animation.html) |
 | 05-constraint-satisfaction | Colouring a map, and solving a sudoku | by hand | planned |
 | 06-logic-and-inference | A detective who draws conclusions | by hand | planned |
