@@ -1,0 +1,23 @@
+Days with holes
+   2.5 degrees, rain 1.4, weekend, month 3: 1 bicycles
+  20.8 degrees, rain 0.7, weekday, month 4: 110 bicycles
+  10.3 degrees, rain 1.7, weekday, month 11: 23 bicycles
+  the rain is unknown on 10% of all days
+
+Three models
+  a straight line        wrong by 17.1 bicycles
+  a forest of 100 trees  wrong by 7.4 bicycles
+  boosting               wrong by 7.3 bicycles
+
+It stops by itself
+  up to 1,000 trees were allowed, and it stopped after 136
+
+A hole is a value too
+  22 degrees, weekend, June, no rain: 178 bicycles
+  22 degrees, weekend, June, heavy rain: 38 bicycles
+  22 degrees, weekend, June, unknown: 149 bicycles
+
+How many to have ready
+  22 degrees, rain 0: between 110 and 189 bicycles
+  5 degrees, rain 3: between -1 and 18 bicycles
+  78% of the new days lie in between; 80% was the plan
