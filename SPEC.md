@@ -326,9 +326,9 @@ The rules are no longer written; they are found in examples. Folder `04-machine-
 | `09-random-forest` | Asking a crowd of advisers | by hand · library |
 | `10-gradient-boosting` | Each helper corrects the one before | by hand · library |
 | `11-support-vector-machine` | The widest street between two villages | by hand · library |
-| `12-k-means-clustering` | Grouping customers nobody has labelled | by hand · library |
-| `13-other-clustering` | Finding hot spots of any shape on a city map | by hand · library |
-| `14-mixture-models` | Two kinds of customers behind one curve | by hand · library |
+| `12-k-means-clustering` | Where to put three stalls in a town | by hand · library |
+| `13-other-clustering` | Counting villages by their lights at night | by hand · library |
+| `14-mixture-models` | Two kinds of feet behind one curve | by hand · library |
 | `15-principal-components` | A shadow that shows the most | by hand · library |
 | `16-anomaly-detection` | The odd payment on a card | by hand · library |
 | `17-recommender` | Films for people like you | by hand · library |
@@ -547,4 +547,4 @@ Larger projects that join the chapters. Folder `17-capstones/`.
 | | Python | Java |
 | --- | --- | --- |
 | Specification | ready | ready |
-| Topics finished | 32 of 159 | not started |
+| Topics finished | 33 of 159 | not started |

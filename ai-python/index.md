@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **42 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **46 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -71,18 +71,18 @@ The rules are no longer written; they are found in examples.
 | [07-naive-bayes-v2](04-machine-learning/07-naive-bayes-v2/README.md) | Sorting out spam mail | with the usual library | [story](04-machine-learning/07-naive-bayes-v2/docs/explained.md) · [animation](04-machine-learning/07-naive-bayes-v2/docs/animation.html) |
 | [08-decision-tree-v1](04-machine-learning/08-decision-tree-v1/README.md) | Should we play tennis today | by hand | [story](04-machine-learning/08-decision-tree-v1/docs/explained.md) · [animation](04-machine-learning/08-decision-tree-v1/docs/animation.html) |
 | [08-decision-tree-v2](04-machine-learning/08-decision-tree-v2/README.md) | Should we play tennis today | with the usual library | [story](04-machine-learning/08-decision-tree-v2/docs/explained.md) · [animation](04-machine-learning/08-decision-tree-v2/docs/animation.html) |
-| 09-random-forest-v1 | Asking a crowd of advisers | by hand | planned |
+| [09-random-forest-v1](04-machine-learning/09-random-forest-v1/README.md) | Asking a crowd of advisers | by hand | [story](04-machine-learning/09-random-forest-v1/docs/explained.md) · [animation](04-machine-learning/09-random-forest-v1/docs/animation.html) |
 | 09-random-forest-v2 | Asking a crowd of advisers | with the usual library | planned |
-| 10-gradient-boosting-v1 | Each helper corrects the one before | by hand | planned |
-| 10-gradient-boosting-v2 | Each helper corrects the one before | with the usual library | planned |
+| [10-gradient-boosting-v1](04-machine-learning/10-gradient-boosting-v1/README.md) | Each helper corrects the one before | by hand | [story](04-machine-learning/10-gradient-boosting-v1/docs/explained.md) · [animation](04-machine-learning/10-gradient-boosting-v1/docs/animation.html) |
+| [10-gradient-boosting-v2](04-machine-learning/10-gradient-boosting-v2/README.md) | Each helper corrects the one before | with the usual library | [story](04-machine-learning/10-gradient-boosting-v2/docs/explained.md) · [animation](04-machine-learning/10-gradient-boosting-v2/docs/animation.html) |
 | 11-support-vector-machine-v1 | The widest street between two villages | by hand | planned |
-| 11-support-vector-machine-v2 | The widest street between two villages | with the usual library | planned |
-| 12-k-means-clustering-v1 | Grouping customers nobody has labelled | by hand | planned |
-| 12-k-means-clustering-v2 | Grouping customers nobody has labelled | with the usual library | planned |
-| 13-other-clustering-v1 | Finding hot spots of any shape on a city map | by hand | planned |
-| 13-other-clustering-v2 | Finding hot spots of any shape on a city map | with the usual library | planned |
-| 14-mixture-models-v1 | Two kinds of customers behind one curve | by hand | planned |
-| 14-mixture-models-v2 | Two kinds of customers behind one curve | with the usual library | planned |
+| [11-support-vector-machine-v2](04-machine-learning/11-support-vector-machine-v2/README.md) | The widest street between two villages | with the usual library | [story](04-machine-learning/11-support-vector-machine-v2/docs/explained.md) · [animation](04-machine-learning/11-support-vector-machine-v2/docs/animation.html) |
+| 12-k-means-clustering-v1 | Where to put three stalls in a town | by hand | planned |
+| 12-k-means-clustering-v2 | Where to put three stalls in a town | with the usual library | planned |
+| 13-other-clustering-v1 | Counting villages by their lights at night | by hand | planned |
+| 13-other-clustering-v2 | Counting villages by their lights at night | with the usual library | planned |
+| 14-mixture-models-v1 | Two kinds of feet behind one curve | by hand | planned |
+| 14-mixture-models-v2 | Two kinds of feet behind one curve | with the usual library | planned |
 | 15-principal-components-v1 | A shadow that shows the most | by hand | planned |
 | 15-principal-components-v2 | A shadow that shows the most | with the usual library | planned |
 | 16-anomaly-detection-v1 | The odd payment on a card | by hand | planned |

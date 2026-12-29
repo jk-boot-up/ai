@@ -1,0 +1,22 @@
+Two villages along a bent river
+  a straight street  90% right for new houses
+  a bent street      97% right for new houses
+
+How near is near
+  0 apart: nearness 1.00, 1.00, 1.00
+  0.5 apart: nearness 0.98, 0.78, 0.08
+  1 apart: nearness 0.90, 0.37, 0.00
+  2 apart: nearness 0.67, 0.02, 0.00
+  for a gamma of 0.1, 1 and 10
+
+What the model remembers
+  37 of 200 houses, and a weight for each
+  adding up the nearness by hand gives the same answer: True
+
+Too stiff, too nervous
+  gamma  0.01: known houses 91%, new houses 86%, remembers 132
+  gamma     1: known houses 98%, new houses 97%, remembers 37
+  gamma  1000: known houses 100%, new houses 66%, remembers 200
+
+Let the library search
+  20 settings with five exams each: C 1, gamma 1, new houses 97%
