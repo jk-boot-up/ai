@@ -1,0 +1,26 @@
+Wines from three growers
+  178 bottles, 13 measurements each, such as alcohol, malic_acid, ash
+  bottles from each grower: 59, 71, 48
+
+One tree and a forest
+  one tree   88% right, between 88% and 89% when only the luck changes
+  100 trees  97% right, between 96% and 98% when only the luck changes
+
+How many trees
+    1 trees: 88%
+    5 trees: 96%
+   25 trees: 100%
+  100 trees: 99%
+
+The exam for free
+  from inside: 96%, on new bottles: 100%
+
+What tells the growers apart
+  color_intensity              12.0 points worse when mixed up
+  proline                       9.4 points worse when mixed up
+  od280/od315_of_diluted_wines  3.3 points worse when mixed up
+  flavanoids                    3.3 points worse when mixed up
+
+Two columns of pure chance
+  a column of random numbers gets 0.5% importance, a random yes or no 0.1%
+  mixed up on new bottles: +0.0 and +0.0 points
