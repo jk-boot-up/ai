@@ -1,0 +1,22 @@
+Two villages
+  20 houses in the west, 20 in the east
+
+Many lines would do
+  a steep   line: all right, nearest house 0.20 away
+  a slanted line: all right, nearest house 0.35 away
+  a flat    line: all right, nearest house 0.14 away
+
+The widest street
+  width 1.16, so the nearest house is 0.58 away; right for 100% of the houses
+
+Only a few houses decide
+  3 of 40 houses stand at the edge
+  all other houses are torn down: width 1.16
+
+One house too close
+  strict 1000: width 0.32, houses on the street 0
+  strict  100: width 1.26, houses on the street 2
+
+A village inside a ring
+  with a straight street: 76% right
+  after lifting the farms up: 100% right
