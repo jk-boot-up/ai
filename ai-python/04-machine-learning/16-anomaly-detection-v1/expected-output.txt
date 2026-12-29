@@ -1,0 +1,29 @@
+Eight payments for lunch
+  11.5, 12, 9.8, 13.2, 12.4, 10.9, 14, 950
+
+The crazy one hides itself
+  average 129, standard deviation 310: the 950 is only 2.6 deviations away
+  median 12.2, usual distance 1.1: the 950 is 550 away
+
+Two hundred payments
+  small ones around noon, larger ones in the evening
+
+Each number by itself
+  12 at noon         hour  0.3, amount   0.3: normal
+  60 in the evening  hour  3.1, amount   4.7: odd
+  60 at noon         hour  0.4, amount   4.9: odd
+  15 at night        hour  5.5, amount   0.0: odd
+  900 at night       hour  5.6, amount  92.6: odd
+
+How quickly is it alone
+  12 at noon         0.40
+  60 in the evening  0.48
+  60 at noon         0.66  odd
+  15 at night        0.73  odd
+  900 at night       0.88  odd
+
+Where to draw the line
+  above 0.5 :  65 of 200 ordinary payments would be stopped
+  above 0.55:  27 of 200 ordinary payments would be stopped
+  above 0.6 :  10 of 200 ordinary payments would be stopped
+  above 0.65:   2 of 200 ordinary payments would be stopped
