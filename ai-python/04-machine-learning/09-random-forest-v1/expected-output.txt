@@ -1,0 +1,26 @@
+The wisdom of a crowd
+    1 advisers, each right in 65%: the majority is right in 65%
+   11 advisers, each right in 65%: the majority is right in 85%
+  101 advisers, each right in 65%: the majority is right in 100%
+
+Friends who have read the same newspaper
+  one full tree: 81% right on new cars
+  each tree draws 300 of 300 cars with putting back, and so sees 63% of them
+
+Asking more and more trees
+  the single trees: between 72% and 82%, on average 77%
+    5 trees together: 81%
+   25 trees together: 82%
+  100 trees together: 83%
+
+One car
+  7 years, 140 thousand kilometres, 2 owners, some rust: 28% of the trees say buy
+
+An exam for free
+  each car is judged by the trees that have not seen it: 85%
+
+What matters
+  age         mixed up:  9.8 points worse
+  kilometres  mixed up: 10.3 points worse
+  owners      mixed up:  1.4 points worse
+  rust        mixed up: 13.9 points worse
