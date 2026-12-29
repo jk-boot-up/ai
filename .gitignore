@@ -1,0 +1,46 @@
+# Audio and video, which are made again from their scripts
+*.mp4
+*.m4a
+*.mov
+*.wav
+*.mp3
+*.srt
+video/build/
+
+# Models, data sets and training results
+models/
+downloads/
+checkpoints/
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+
+# Keys
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Java
+build/
+.gradle/
+*.class
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Tools and system
+.idea/
+.vscode/
+/.claude/
+.DS_Store
