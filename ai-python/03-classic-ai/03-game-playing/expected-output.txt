@@ -1,0 +1,26 @@
+Your move, X
+  X O .
+  . X .
+  . . O
+
+Thinking every move through
+  place 2: a draw
+  place 3: X will win
+  place 5: a draw
+  place 6: X will win
+  place 7: a draw
+  the best move is place 3, and then X threatens in two directions
+
+Both sides think
+  from the empty board, if both play well: a draw
+  looked at 549,946 positions
+
+Skipping what cannot matter
+  the same answer: True, looked at 18,297 positions
+
+Twenty games against somebody who moves by chance
+  the thinker goes second: won 15, draws 5, lost 0
+
+Why chess is another matter
+  noughts and crosses: fewer than 9 moves each time, 9 turns at most
+  chess: about 35 moves each time, about 80 turns
