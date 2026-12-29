@@ -1,0 +1,23 @@
+Foot lengths
+  400 feet between 14.7 and 29.7 cm, on average 23.8 cm
+  the first: 25.7, 25.1, 26.8, 26.1, 19.1, 18.1
+
+Back and forth
+  round  0: 50% around 20.5 cm, width 3.3 and 50% around 26.4 cm, width 3.3
+  round  1: 45% around 21.5 cm, width 3.0 and 55% around 25.7 cm, width 2.2
+  round  5: 43% around 20.6 cm, width 2.4 and 57% around 26.2 cm, width 1.4
+  round 20: 35% around 19.8 cm, width 1.6 and 65% around 26.0 cm, width 1.5
+  round 25: 35% around 19.8 cm, width 1.6 and 65% around 26.0 cm, width 1.5
+
+Who belongs where
+  19 cm: 100% child, 0% adult
+  22 cm: 87% child, 13% adult
+  23 cm: 32% child, 68% adult
+  24 cm: 3% child, 97% adult
+  27 cm: 0% child, 100% adult
+
+Was it right?
+  97% of the feet are put into the right group; 64% are really adults
+
+New feet from the model
+  made up: 26.6, 25.2, 20.7, 26.5, 20.2

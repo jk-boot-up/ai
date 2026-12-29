@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 456" width="692" height="456" role="img"><rect width="692" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="126.941" y1="34" x2="126.941" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="126.941" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">15</text>
+<line x1="291.647" y1="34" x2="291.647" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="291.647" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">20</text>
+<line x1="456.353" y1="34" x2="456.353" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="456.353" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">25</text>
+<line x1="621.059" y1="34" x2="621.059" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="621.059" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">30</text>
+<line x1="110.471" y1="374" x2="110.471" y2="369.75" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="143.412" y1="374" x2="143.412" y2="365.5" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="176.353" y1="374" x2="176.353" y2="348.5" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="209.294" y1="374" x2="209.294" y2="348.5" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="242.235" y1="374" x2="242.235" y2="289" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="275.176" y1="374" x2="275.176" y2="191.25" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="308.118" y1="374" x2="308.118" y2="233.75" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="341.059" y1="374" x2="341.059" y2="280.5" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="374" y1="374" x2="374" y2="340" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="406.941" y1="374" x2="406.941" y2="293.25" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="439.882" y1="374" x2="439.882" y2="191.25" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="472.824" y1="374" x2="472.824" y2="80.75" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="505.765" y1="374" x2="505.765" y2="106.25" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="538.706" y1="374" x2="538.706" y2="204" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="571.647" y1="374" x2="571.647" y2="297.5" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="604.588" y1="374" x2="604.588" y2="344.25" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="637.529" y1="374" x2="637.529" y2="374" style="stroke:#94a3b8;stroke-width:2"/>
+<polyline points="94,371.501 102.235,370.662 110.471,369.591 118.706,368.241 126.941,366.561 135.176,364.498 143.412,361.998 151.647,359.008 159.882,355.483 168.118,351.382 176.353,346.681 184.588,341.369 192.824,335.458 201.059,328.982 209.294,322.003 217.529,314.61 225.765,306.92 234,299.076 242.235,291.246 250.471,283.614 258.706,276.375 266.941,269.73 275.176,263.87 283.412,258.974 291.647,255.196 299.882,252.659 308.118,251.445 316.353,251.596 324.588,253.106 332.824,255.925 341.059,259.96 349.294,265.082 357.529,271.131 365.765,277.924 374,285.266 382.235,292.958 390.471,300.807 398.706,308.63 406.941,316.267 415.176,323.578 423.412,330.453 431.647,336.809 439.882,342.59 448.118,347.768 456.353,352.335 464.588,356.307 472.824,359.711 481.059,362.588 489.294,364.987 497.529,366.961 505.765,368.564 514,369.849 522.235,370.865 530.471,371.659 538.706,372.271 546.941,372.737 555.176,373.088 563.412,373.349 571.647,373.54 579.882,373.679 588.118,373.778 596.353,373.849 604.588,373.898 612.824,373.932 621.059,373.955 629.294,373.971 637.529,373.981 645.765,373.988 654,373.992" style="fill:none;stroke:#fbbf24;stroke-width:3;stroke-linejoin:round"/>
+<polyline points="94,374 102.235,374 110.471,374 118.706,374 126.941,374 135.176,374 143.412,374 151.647,374 159.882,374 168.118,374 176.353,374 184.588,374 192.824,374 201.059,374 209.294,374 217.529,374 225.765,374 234,374 242.235,374 250.471,374 258.706,374 266.941,373.999 275.176,373.998 283.412,373.995 291.647,373.988 299.882,373.974 308.118,373.944 316.353,373.884 324.588,373.766 332.824,373.545 341.059,373.142 349.294,372.433 357.529,371.234 365.765,369.274 374,366.188 382.235,361.505 390.471,354.663 398.706,345.043 406.941,332.043 415.176,315.179 423.412,294.21 431.647,269.274 439.882,241.001 448.118,210.571 456.353,179.689 464.588,150.462 472.824,125.175 481.059,106.006 489.294,94.7185 497.529,92.3905 505.765,99.2488 514,114.63 522.235,137.088 530.471,164.617 538.706,194.946 546.941,225.846 555.176,255.388 563.412,282.117 571.647,305.131 579.882,324.054 588.118,338.951 596.353,350.203 604.588,358.366 612.824,364.062 621.059,367.888 629.294,370.362 637.529,371.905 645.765,372.833 654,373.371" style="fill:none;stroke:#38bdf8;stroke-width:3;stroke-linejoin:round"/>
+<circle cx="110.471" cy="369.75" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="143.412" cy="365.5" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="176.353" cy="348.5" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="209.294" cy="348.5" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="242.235" cy="289" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="275.176" cy="191.25" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="308.118" cy="233.75" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="341.059" cy="280.5" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="374" cy="340" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="406.941" cy="293.25" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="439.882" cy="191.25" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="472.824" cy="80.75" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="505.765" cy="106.25" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="538.706" cy="204" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="571.647" cy="297.5" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="604.588" cy="344.25" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="637.529" cy="374" r="3" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">centimetres</text></svg>

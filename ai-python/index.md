@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **51 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **57 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -81,15 +81,15 @@ The rules are no longer written; they are found in examples.
 | [12-k-means-clustering-v2](04-machine-learning/12-k-means-clustering-v2/README.md) | Where to put three stalls in a town | with the usual library | [story](04-machine-learning/12-k-means-clustering-v2/docs/explained.md) · [animation](04-machine-learning/12-k-means-clustering-v2/docs/animation.html) |
 | [13-other-clustering-v1](04-machine-learning/13-other-clustering-v1/README.md) | Counting villages by their lights at night | by hand | [story](04-machine-learning/13-other-clustering-v1/docs/explained.md) · [animation](04-machine-learning/13-other-clustering-v1/docs/animation.html) |
 | 13-other-clustering-v2 | Counting villages by their lights at night | with the usual library | planned |
-| 14-mixture-models-v1 | Two kinds of feet behind one curve | by hand | planned |
-| 14-mixture-models-v2 | Two kinds of feet behind one curve | with the usual library | planned |
-| 15-principal-components-v1 | A shadow that shows the most | by hand | planned |
-| 15-principal-components-v2 | A shadow that shows the most | with the usual library | planned |
-| 16-anomaly-detection-v1 | The odd payment on a card | by hand | planned |
+| [14-mixture-models-v1](04-machine-learning/14-mixture-models-v1/README.md) | Two kinds of feet behind one curve | by hand | [story](04-machine-learning/14-mixture-models-v1/docs/explained.md) · [animation](04-machine-learning/14-mixture-models-v1/docs/animation.html) |
+| [14-mixture-models-v2](04-machine-learning/14-mixture-models-v2/README.md) | Two kinds of feet behind one curve | with the usual library | [story](04-machine-learning/14-mixture-models-v2/docs/explained.md) · [animation](04-machine-learning/14-mixture-models-v2/docs/animation.html) |
+| [15-principal-components-v1](04-machine-learning/15-principal-components-v1/README.md) | A shadow that shows the most | by hand | [story](04-machine-learning/15-principal-components-v1/docs/explained.md) · [animation](04-machine-learning/15-principal-components-v1/docs/animation.html) |
+| [15-principal-components-v2](04-machine-learning/15-principal-components-v2/README.md) | A shadow that shows the most | with the usual library | [story](04-machine-learning/15-principal-components-v2/docs/explained.md) · [animation](04-machine-learning/15-principal-components-v2/docs/animation.html) |
+| [16-anomaly-detection-v1](04-machine-learning/16-anomaly-detection-v1/README.md) | The odd payment on a card | by hand | [story](04-machine-learning/16-anomaly-detection-v1/docs/explained.md) · [animation](04-machine-learning/16-anomaly-detection-v1/docs/animation.html) |
 | 16-anomaly-detection-v2 | The odd payment on a card | with the usual library | planned |
 | 17-recommender-v1 | Films for people like you | by hand | planned |
 | 17-recommender-v2 | Films for people like you | with the usual library | planned |
-| 18-time-series-forecast-v1 | Ice cream sales next week | by hand | planned |
+| [18-time-series-forecast-v1](04-machine-learning/18-time-series-forecast-v1/README.md) | Ice cream sales next week | by hand | [story](04-machine-learning/18-time-series-forecast-v1/docs/explained.md) · [animation](04-machine-learning/18-time-series-forecast-v1/docs/animation.html) |
 | 18-time-series-forecast-v2 | Ice cream sales next week | with the usual library | planned |
 | 19-features-and-pipelines | From a messy table to a model that can be trusted | with the usual library | planned |
 | 20-model-selection-v1 | Choosing fairly between many models | by hand | planned |
