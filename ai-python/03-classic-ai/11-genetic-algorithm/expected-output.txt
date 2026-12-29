@@ -1,0 +1,26 @@
+Twenty things and one rucksack
+  together they weigh 231, and the rucksack holds 100
+  ways to pack: 1,048,576
+
+Two parents and a child
+  mother 1 1 1 1 0 0 0 0
+  father 0 0 0 0 1 1 1 1
+  child  0 1 0 0 1 1 0 1
+
+Generation after generation
+  after  0 generations: value 221
+  after  1 generations: value 234
+  after  2 generations: value 288
+  after  5 generations: value 315
+  after 10 generations: value 315
+  after 20 generations: value 315
+  after 39 generations: value 315
+
+The rucksack at the end
+  tent, sleeping bag, water, food, jacket, torch, map, first aid, knife
+  weight 99, value 315; the best there is: 315
+
+Without small changes
+  chance of a change 0.0 : on average 310.1 in 10 runs, the best was found 2 times
+  chance of a change 0.05: on average 312.9 in 10 runs, the best was found 6 times
+  chance of a change 0.5 : on average 287.9 in 10 runs, the best was found 0 times
