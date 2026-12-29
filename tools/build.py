@@ -21,6 +21,7 @@ from html import escape
 from pathlib import Path
 
 import catalogue
+import howto
 import pictures
 from catalogue import FORMS, ROOT
 
@@ -48,7 +49,8 @@ def run_demo(pdir):
         fail(pdir.name, "the demo fails:\n" + done.stderr[-3000:])
     if sys.platform == "darwin":
         memory = int(re.search(r"(\d+)\s+maximum resident", done.stderr).group(1)) / 1e6
-        seconds = float(re.search(r"([\d.]+) real", done.stderr).group(1))
+        real, user, system = (float(re.search(r"([\d.]+) " + word, done.stderr).group(1)) for word in ("real", "user", "sys"))
+        seconds = min(real, user + system)          # waiting for other programs on a busy machine is not the fault of the demo
     else:
         memory = int(re.search(r"Maximum resident set size \(kbytes\): (\d+)", done.stderr).group(1)) / 1e3
         seconds = sum(float(t) * k for t, k in zip(re.search(r"m:ss\): ([\d:.]+)", done.stderr).group(1).split(":")[::-1], (1, 60, 3600)))
@@ -201,11 +203,18 @@ def documents(pdir, m, text, memory, seconds):
                 for p in same if p[1] != pdir.name] + [""]
     out += ["---", "", "%s. [All projects](../../index.md)" % chapter, ""]
     (pdir / "README.md").write_text("\n".join(out))
+    guide(pdir, m, text)
     for what, words in (("README", "\n".join(out)), ("story", "\n".join(story))):
         words = re.sub(r"\[[^\]]*\]\([^)]*\)|- [\w-]+-v\d: ", "", words)
         bad = NUMBERED.search(words)
         if bad:
             fail(where, "%s says %r near %r" % (what, bad.group(), words[max(0, bad.start() - 40):bad.end() + 30]))
+
+
+def guide(pdir, m, text):
+    """How to run it, step by step, as Markdown, HTML and PDF."""
+    howto.write(pdir, m, text, int(pdir.parent.name[:2]))
+    howto.link(pdir / "README.md")
 
 
 def speak(pdir, m):
@@ -335,7 +344,10 @@ def check():
             bad.append("%s: a step has no voice" % p[1])
         if not all(t in html for t in ("Audio: off", "☀ Light", "◐ Medium", "☾ Dark")):
             bad.append("%s: no audio switch or themes" % p[1])
-        for doc in (pdir / "README.md", pdir / "docs/explained.md"):
+        for kind in ("md", "html", "pdf"):
+            if not (pdir / "docs" / ("how-to-run." + kind)).exists():
+                bad.append("%s: no how-to-run.%s" % (p[1], kind))
+        for doc in (pdir / "README.md", pdir / "docs/explained.md", *pdir.glob("docs/how-to-run.md")):
             words = re.sub(r"```.*?```", "", doc.read_text(), flags=re.S)
             bad += ["%s: broken link %s" % (p[1], link) for link in re.findall(r"\]\(([^)\s]+)\)", words)
                     if not link.startswith("http") and not (doc.parent / link).exists()]
@@ -348,6 +360,10 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if args == ["--check"]:
         sys.exit(not check())
+    if args[:1] == ["--guide"]:                     # only the page about running it, without running it again
+        for folder in map(lambda f: Path(f).resolve(), args[1:]):
+            guide(folder, load_story(folder), (folder / "expected-output.txt").read_text())
+        sys.exit()
     if args == ["--voice"]:
         sys.exit(speak_queue())
     folders = [a for a in args if not a.startswith("--")]

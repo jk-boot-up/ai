@@ -508,7 +508,7 @@ def nice_ticks(lo, hi, n=5):
 
 
 def colour_of(mark, default="cold"):
-    return c(mark or default)
+    return c("muted" if mark == "dim" else mark or default)
 
 
 def draw_chart(s, p, x0, y0):

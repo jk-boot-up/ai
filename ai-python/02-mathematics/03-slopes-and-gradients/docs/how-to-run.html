@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run: Slopes and Gradients</title>
+<style>
+:root { color-scheme: light dark; --bg: #fff; --text: #1e293b; --soft: #475569; --line: #cbd5e1; --box: #f1f5f9; --link: #0369a1; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f172a; --text: #e2e8f0; --soft: #94a3b8; --line: #334155; --box: #1e293b; --link: #38bdf8; } }
+@page { size: A4; margin: 17mm 16mm; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 .4rem; } h2 { font-size: 1.2rem; margin: 1.7rem 0 .4rem; break-after: avoid; }
+p, li { overflow-wrap: anywhere; } a { color: var(--link); }
+pre { background: var(--box); border: 1px solid var(--line); border-radius: 6px; padding: .7rem .9rem; font-size: .84rem; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; break-inside: avoid; }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; } p code, li code, td code { background: var(--box); padding: .1em .3em; border-radius: 4px; font-size: .9em; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; } th, td { border: 1px solid var(--line); padding: .4rem .55rem; text-align: left; vertical-align: top; } tr { break-inside: avoid; }
+blockquote { margin: 1rem 0; padding: .6rem 1rem; border: 1px solid var(--line); border-radius: 6px; background: var(--box); }
+@media print { body { font-family: Helvetica, Arial, sans-serif; font-size: 11pt; } code, pre { font-family: Courier, monospace; } :root { color-scheme: light; --bg: #fff; --text: #1e293b; --soft: #475569; --line: #cbd5e1; --box: #f1f5f9; --link: #0369a1; } main { padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+<h1>How to run: Slopes and Gradients</h1>
+<p><strong>A walker in thick fog feels how steep the ground is, and knows from that alone where the valley lies.</strong></p>
+<p>This page leads you from an empty computer to the finished result. If you have run another project of this course before, go straight to the step "Go to the project".</p>
+<h2>1. What you need</h2>
+<ul><li>A computer with macOS or Linux. On Windows, use WSL, or the commands at the end of this page.</li><li>8 GB of memory, and about 1 GB of free disk space for the libraries.</li><li>Python, best the release named in <code>SPEC.md</code>, and Git. Check both like this:</li></ul>
+<pre><code>python3 --version
+git --version</code></pre>
+<h2>2. Get the course</h2>
+<pre><code>git clone --branch draft https://github.com/jk-boot-up/ai.git
+cd ai</code></pre>
+<h2>3. Set it up, once for all projects</h2>
+<pre><code>./setup.sh</code></pre>
+<p>It makes a folder <code>.venv</code> with Python and the libraries, and changes nothing else on your computer.</p>
+<h2>4. Go to the project</h2>
+<pre><code>cd ai-python/02-mathematics/03-slopes-and-gradients</code></pre>
+<h2>5. Run the demo</h2>
+<pre><code>./run.sh</code></pre>
+<p>It begins like this. The whole output is in the file <code>expected-output.txt</code>.</p>
+<pre><code>A path in the fog
+  height at 0, 1, 2, 3, 4, 5: 10, 5, 2, 1, 2, 5</code></pre>
+<h2>6. Run the tests</h2>
+<pre><code>./test.sh</code></pre>
+<p>The last line has to end with <code>passed</code>, and must not mention <code>failed</code>. The tests also check that the demo prints exactly what the documents say.</p>
+<h2>7. Watch and listen</h2>
+<p>Open the file <code>docs/animation.html</code> in your browser. Press Play. One switch turns the audio on and off, another one chooses a light, a medium or a dark theme.</p>
+<pre><code>open docs/animation.html        # macOS
+xdg-open docs/animation.html    # Linux</code></pre>
+<h2>8. Change something</h2>
+<p>Open <code>demo.py</code>, change a number, and run the demo again. The test of the demo now fails, and that is right: the output is no longer the one from the documents. This brings the original back:</p>
+<pre><code>git restore .</code></pre>
+<p>More ideas, with answers, are in <code>README.md</code> under "Try it yourself".</p>
+<h2>If something goes wrong</h2>
+<table><tr><th>What you see</th><th>What to do</th></tr><tr><td><code>.venv/bin/python: No such file or directory</code></td><td>The setup is missing. Go to the top folder <code>ai</code>, and run <code>./setup.sh</code>.</td></tr><tr><td><code>ModuleNotFoundError</code></td><td>The libraries are missing or old. Run the setup again; it only adds what is missing.</td></tr><tr><td><code>Permission denied</code></td><td>Type <code>bash run.sh</code>, or allow it once with <code>chmod +x run.sh test.sh</code>.</td></tr><tr><td>The numbers differ a little</td><td>Another processor or another release of a library can round differently. Compare the releases in the folder <code>requirements</code>.</td></tr><tr><td>The computer becomes very slow</td><td>Close other programs, above all browsers with many tabs, and run one project at a time.</td></tr></table>
+<h2>On Windows without WSL</h2>
+<p>In PowerShell, from the folder <code>ai</code>. These commands are the same steps written out; the course itself was tested on macOS only.</p>
+<pre><code>python -m venv .venv
+.venv\Scripts\pip install -r requirements\base.txt
+cd ai-python\02-mathematics\03-slopes-and-gradients
+..\..\..\.venv\Scripts\python demo.py
+..\..\..\.venv\Scripts\python -m pytest -q</code></pre>
+</main>
+</body>
+</html>

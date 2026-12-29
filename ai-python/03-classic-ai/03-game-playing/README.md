@@ -10,6 +10,7 @@ Alpha-beta gives the same answer with far less work, because it stops thinking a
 
 - **[The story, step by step](docs/explained.md)**, with a picture for each step
 - **[The animation](docs/animation.html)**, spoken, with a switch for the audio and a light, a medium and a dark theme. Open it from a copy of the repository on your computer.
+- **How to run it, step by step:** [Markdown](docs/how-to-run.md), [HTML](docs/how-to-run.html), [PDF](docs/how-to-run.pdf)
 
 ## Run it
 
