@@ -1,0 +1,30 @@
+A test with a good name
+  the illness: 1% of all people have it
+  the test finds 90% of the ill people
+  it also alarms 9% of the healthy people, for nothing
+
+Counting a thousand people
+  ill and found           9
+  ill and missed          1
+  healthy but alarmed    89
+  healthy and calm      901
+
+How many of the positive ones are ill
+  positive tests: 9 ill and 89 healthy, together 98
+  the chance to be ill after a positive test: 9%
+
+Trying it out
+      100 made-up people: 0.0% of the positive ones are ill
+   10,000 made-up people: 8.1% of the positive ones are ill
+  200,000 made-up people: 9.2% of the positive ones are ill
+  worked out: 9.2%
+
+New knowledge changes the chance
+  before any test:              1%
+  after a positive test:        9%
+  after another positive test:  50%
+
+The same test, other people
+  rare, 1 in 1,000       a positive test means 1%
+  usual, 1 in 100        a positive test means 9%
+  in a hospital, 1 in 3  a positive test means 83%

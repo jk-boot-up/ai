@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **28 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **35 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -24,7 +24,7 @@ Only what the later chapters use, always counted on a small example first.
 | [02-matrices](02-mathematics/02-matrices/README.md) | A recipe book: ingredients for any number of guests | by hand | [story](02-mathematics/02-matrices/docs/explained.md) · [animation](02-mathematics/02-matrices/docs/animation.html) |
 | [03-slopes-and-gradients](02-mathematics/03-slopes-and-gradients/README.md) | Walking down a foggy hill to the valley | by hand | [story](02-mathematics/03-slopes-and-gradients/docs/explained.md) · [animation](02-mathematics/03-slopes-and-gradients/docs/animation.html) |
 | [04-gradient-descent](02-mathematics/04-gradient-descent/README.md) | Finding the best price for lemonade | by hand | [story](02-mathematics/04-gradient-descent/docs/explained.md) · [animation](02-mathematics/04-gradient-descent/docs/animation.html) |
-| 05-probability | A doctor's test: how sure is a positive result | by hand | planned |
+| [05-probability](02-mathematics/05-probability/README.md) | A doctor's test: how sure is a positive result | by hand | [story](02-mathematics/05-probability/docs/explained.md) · [animation](02-mathematics/05-probability/docs/animation.html) |
 | [06-distributions-and-sampling](02-mathematics/06-distributions-and-sampling/README.md) | How long will the bus take | by hand | [story](02-mathematics/06-distributions-and-sampling/docs/explained.md) · [animation](02-mathematics/06-distributions-and-sampling/docs/animation.html) |
 | [07-statistics-v1](02-mathematics/07-statistics-v1/README.md) | Is the new web page better, or was it luck | by hand | [story](02-mathematics/07-statistics-v1/docs/explained.md) · [animation](02-mathematics/07-statistics-v1/docs/animation.html) |
 | [07-statistics-v2](02-mathematics/07-statistics-v2/README.md) | Is the new web page better, or was it luck | with the usual library | [story](02-mathematics/07-statistics-v2/docs/explained.md) · [animation](02-mathematics/07-statistics-v2/docs/animation.html) |
@@ -59,12 +59,12 @@ The rules are no longer written; they are found in examples.
 | [01-learning-from-examples-v2](04-machine-learning/01-learning-from-examples-v2/README.md) | Training, validation and test data: an exam with unseen questions | with the usual library | [story](04-machine-learning/01-learning-from-examples-v2/docs/explained.md) · [animation](04-machine-learning/01-learning-from-examples-v2/docs/animation.html) |
 | [02-linear-regression-v1](04-machine-learning/02-linear-regression-v1/README.md) | The price of a flat from its size | by hand | [story](04-machine-learning/02-linear-regression-v1/docs/explained.md) · [animation](04-machine-learning/02-linear-regression-v1/docs/animation.html) |
 | [02-linear-regression-v2](04-machine-learning/02-linear-regression-v2/README.md) | The price of a flat from its size | with the usual library | [story](04-machine-learning/02-linear-regression-v2/docs/explained.md) · [animation](04-machine-learning/02-linear-regression-v2/docs/animation.html) |
-| 03-overfitting-and-regularisation-v1 | A student who learns the answers by heart | by hand | planned |
-| 03-overfitting-and-regularisation-v2 | A student who learns the answers by heart | with the usual library | planned |
-| 04-logistic-regression-v1 | Will this customer leave | by hand | planned |
-| 04-logistic-regression-v2 | Will this customer leave | with the usual library | planned |
-| 05-measuring-a-classifier-v1 | A smoke alarm: missed fires against false alarms | by hand | planned |
-| 05-measuring-a-classifier-v2 | A smoke alarm: missed fires against false alarms | with the usual library | planned |
+| [03-overfitting-and-regularisation-v1](04-machine-learning/03-overfitting-and-regularisation-v1/README.md) | A student who learns the answers by heart | by hand | [story](04-machine-learning/03-overfitting-and-regularisation-v1/docs/explained.md) · [animation](04-machine-learning/03-overfitting-and-regularisation-v1/docs/animation.html) |
+| [03-overfitting-and-regularisation-v2](04-machine-learning/03-overfitting-and-regularisation-v2/README.md) | A student who learns the answers by heart | with the usual library | [story](04-machine-learning/03-overfitting-and-regularisation-v2/docs/explained.md) · [animation](04-machine-learning/03-overfitting-and-regularisation-v2/docs/animation.html) |
+| [04-logistic-regression-v1](04-machine-learning/04-logistic-regression-v1/README.md) | Will this customer leave | by hand | [story](04-machine-learning/04-logistic-regression-v1/docs/explained.md) · [animation](04-machine-learning/04-logistic-regression-v1/docs/animation.html) |
+| [04-logistic-regression-v2](04-machine-learning/04-logistic-regression-v2/README.md) | Will this customer leave | with the usual library | [story](04-machine-learning/04-logistic-regression-v2/docs/explained.md) · [animation](04-machine-learning/04-logistic-regression-v2/docs/animation.html) |
+| [05-measuring-a-classifier-v1](04-machine-learning/05-measuring-a-classifier-v1/README.md) | A smoke alarm: missed fires against false alarms | by hand | [story](04-machine-learning/05-measuring-a-classifier-v1/docs/explained.md) · [animation](04-machine-learning/05-measuring-a-classifier-v1/docs/animation.html) |
+| [05-measuring-a-classifier-v2](04-machine-learning/05-measuring-a-classifier-v2/README.md) | A smoke alarm: missed fires against false alarms | with the usual library | [story](04-machine-learning/05-measuring-a-classifier-v2/docs/explained.md) · [animation](04-machine-learning/05-measuring-a-classifier-v2/docs/animation.html) |
 | 06-nearest-neighbours-v1 | Which fruit is this | by hand | planned |
 | 06-nearest-neighbours-v2 | Which fruit is this | with the usual library | planned |
 | 07-naive-bayes-v1 | Sorting out spam mail | by hand | planned |
