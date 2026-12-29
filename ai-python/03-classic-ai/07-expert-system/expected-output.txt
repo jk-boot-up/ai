@@ -1,0 +1,50 @@
+What the mechanic knows
+  if the lamps are dark, then the battery is flat (80%)
+  if it only clicks, then the battery is flat (50%)
+  if it is very cold and it only clicks, then the battery is flat (60%)
+  if the engine turns and the tank is empty, then there is no fuel (95%)
+  if the engine turns and it smells of fuel, then the spark plugs are wet (70%)
+  if the lamps are bright and it only clicks, then the starter is broken (75%)
+
+A cold morning
+  Are the lamps dark? yes
+  Do you hear only a click when you turn the key? yes
+  Is it very cold outside? yes
+  Does the engine turn, but not start? no
+  => the battery is flat, 96% sure: charge it, or start with the help of another car
+     because the lamps are dark
+     because it only clicks
+     because it is very cold and it only clicks
+
+Several reasons make it surer
+  80% and 50% together: 90%, and with 60% more: 96%
+
+Another car
+  Are the lamps dark? no
+  Do you hear only a click when you turn the key? no
+  Is it very cold outside? no
+  Does the engine turn, but not start? yes
+  Does the fuel gauge show empty? no
+  Does it smell of fuel? yes
+  => the spark plugs are wet, 70% sure: wait ten minutes, and try again
+     because the engine turns and it smells of fuel
+
+Something that nobody wrote down
+  Are the lamps dark? no
+  Do you hear only a click when you turn the key? no
+  Is it very cold outside? no
+  Does the engine turn, but not start? yes
+  Does the fuel gauge show empty? no
+  Does it smell of fuel? no
+  => I do not know
+
+One more rule
+  Are the lamps dark? no
+  Do you hear only a click when you turn the key? no
+  Is it very cold outside? no
+  Does the engine turn, but not start? yes
+  Does the fuel gauge show empty? no
+  Does it smell of fuel? no
+  Has a marten been seen near the car? yes
+  => a cable was bitten through, 60% sure: ask a mechanic
+     because the engine turns and there is a marten in the garage

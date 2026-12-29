@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 627 410" width="627" height="410" role="img"><rect width="627" height="410" rx="12" fill="#0f172a"/><line x1="247.425" y1="68" x2="120.65" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="163.237" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">no</text>
+<line x1="247.425" y1="68" x2="374.2" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="336.012" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">yes</text>
+<line x1="374.2" y1="172" x2="271.75" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="297.775" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">yes</text>
+<line x1="374.2" y1="172" x2="476.65" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="446.225" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">no</text>
+<line x1="476.65" y1="276" x2="405.45" y2="340" style="stroke:#475569;stroke-width:2"/>
+<text x="415.85" y="308" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">yes</text>
+<line x1="476.65" y1="276" x2="547.85" y2="340" style="stroke:#475569;stroke-width:2"/>
+<text x="533.05" y="308" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">no</text>
+<rect x="180.875" y="28" width="133.1" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="247.425" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#fbbf24">engine turns?</text>
+<rect x="316.35" y="132" width="115.7" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="374.2" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#fbbf24">tank empty?</text>
+<rect x="28" y="132" width="185.3" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="120.65" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">look at the battery</text>
+<rect x="231.3" y="236" width="80.9" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="271.75" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">no fuel</text>
+<rect x="401.4" y="236" width="150.5" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="476.65" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#fbbf24">smells of fuel?</text>
+<rect x="330.2" y="340" width="150.5" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="405.45" y="360" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#34d399">wet spark plugs</text>
+<rect x="498.7" y="340" width="98.3" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="547.85" y="360" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">not known</text></svg>
