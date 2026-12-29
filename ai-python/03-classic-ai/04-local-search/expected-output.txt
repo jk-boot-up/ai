@@ -1,0 +1,22 @@
+Forty pupils, ten courses, four hours
+  each pupil has chosen 3 courses, for example sport, physics, music
+  ways to place 10 courses in 4 hours: 1,048,576
+
+A first timetable by chance
+  19 clashes
+
+Small changes for the better
+  after 2 changes no single change helps any more: 12 clashes
+
+Other starts, other ends
+  20 starts end with 11, 12, 12, 12, 12, 12, 13, 13, 13, 13, 13, 14, 14, 15, 15, 15, 15, 16, 16, 17
+
+Sometimes a step back
+  five walks that were allowed to get worse: 11, 11, 11, 12, 13
+
+The best timetable that was found
+  hour 1: drama, physics
+  hour 2: music, French, history
+  hour 3: maths, biology
+  hour 4: art, sport, chess
+  11 clashes
