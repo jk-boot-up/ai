@@ -1,0 +1,28 @@
+Letters and drawers
+  delivery: again please help driver did not ring parcel has not arrived
+  delivery: good morning delivery was too late the box arrived broken i am very unhappy
+  password: best wishes reset link does not work log in fails every time please help
+
+Words become columns
+  300 letters, 82 different words, only 15% of the table is not zero
+
+The drawers
+  95% of 2,000 new letters go into the right drawer; guessing: 33%
+  bill      the strongest words: payment, invoice, arrive, amount
+  delivery  the strongest words: delivery, address, shows, nothing
+  password  the strongest words: cannot, in, log, password
+
+One letter
+  hello the parcel never came and i want a refund
+  bill 41%, delivery 47%, password 12%
+
+Small changes, and a rival
+  counted words        94.6%
+  weighed words        94.8%
+  words and pairs      94.2%
+  logistic regression  95.1%
+
+With very few examples
+   10 letters: naive Bayes 70%, logistic regression 52%
+   30 letters: naive Bayes 92%, logistic regression 90%
+  100 letters: naive Bayes 94%, logistic regression 95%
