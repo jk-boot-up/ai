@@ -1,0 +1,33 @@
+What the robot sees and what it shall do
+  now:  book clean, shirt dirty, suitcase closed
+  goal: book packed, shirt packed, suitcase closed
+
+What the robot can do
+  open the suitcase    needs: nothing; then: suitcase open
+  close the suitcase   needs: suitcase open; then: suitcase closed
+  wash the shirt       needs: shirt dirty; then: shirt wet
+  dry the shirt        needs: shirt wet; then: shirt clean
+  pack the shirt       needs: shirt clean, suitcase open; then: shirt packed
+
+Only some of it is possible now
+  open the suitcase, wash the shirt
+
+The plan
+  open the suitcase
+  wash the shirt
+  dry the shirt
+  pack the shirt
+  pack the book
+  close the suitcase
+  6 steps, 16 different worlds looked at, the plan works: True
+
+A plan in the wrong order
+  close the suitcase before everything else: works: False
+
+A goal that cannot be reached
+  a sun hat that is not in the house: None, after 16 worlds
+
+More things to pack
+  2 dirty shirts: 8 steps, 32 worlds
+  4 dirty shirts: 14 steps, 512 worlds
+  6 dirty shirts: 20 steps, 8,192 worlds
