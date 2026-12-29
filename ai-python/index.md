@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **46 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **48 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -77,9 +77,9 @@ The rules are no longer written; they are found in examples.
 | [10-gradient-boosting-v2](04-machine-learning/10-gradient-boosting-v2/README.md) | Each helper corrects the one before | with the usual library | [story](04-machine-learning/10-gradient-boosting-v2/docs/explained.md) · [animation](04-machine-learning/10-gradient-boosting-v2/docs/animation.html) |
 | 11-support-vector-machine-v1 | The widest street between two villages | by hand | planned |
 | [11-support-vector-machine-v2](04-machine-learning/11-support-vector-machine-v2/README.md) | The widest street between two villages | with the usual library | [story](04-machine-learning/11-support-vector-machine-v2/docs/explained.md) · [animation](04-machine-learning/11-support-vector-machine-v2/docs/animation.html) |
-| 12-k-means-clustering-v1 | Where to put three stalls in a town | by hand | planned |
+| [12-k-means-clustering-v1](04-machine-learning/12-k-means-clustering-v1/README.md) | Where to put three stalls in a town | by hand | [story](04-machine-learning/12-k-means-clustering-v1/docs/explained.md) · [animation](04-machine-learning/12-k-means-clustering-v1/docs/animation.html) |
 | 12-k-means-clustering-v2 | Where to put three stalls in a town | with the usual library | planned |
-| 13-other-clustering-v1 | Counting villages by their lights at night | by hand | planned |
+| [13-other-clustering-v1](04-machine-learning/13-other-clustering-v1/README.md) | Counting villages by their lights at night | by hand | [story](04-machine-learning/13-other-clustering-v1/docs/explained.md) · [animation](04-machine-learning/13-other-clustering-v1/docs/animation.html) |
 | 13-other-clustering-v2 | Counting villages by their lights at night | with the usual library | planned |
 | 14-mixture-models-v1 | Two kinds of feet behind one curve | by hand | planned |
 | 14-mixture-models-v2 | Two kinds of feet behind one curve | with the usual library | planned |
