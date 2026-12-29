@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 298" width="448" height="298" role="img"><rect width="448" height="298" rx="12" fill="#0f172a"/><text x="64" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">sky</text>
+<text x="144" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">heat</text>
+<text x="224" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">air</text>
+<text x="304" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">wind</text>
+<text x="384" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">played</text>
+<rect x="25" y="55" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="64" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">sunny</text>
+<rect x="105" y="55" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="144" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">hot</text>
+<rect x="185" y="55" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="224" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">humid</text>
+<rect x="265" y="55" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="304" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">weak</text>
+<rect x="345" y="55" width="78" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="384" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">no</text>
+<rect x="25" y="99" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="64" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">sunny</text>
+<rect x="105" y="99" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="144" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">hot</text>
+<rect x="185" y="99" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="224" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">humid</text>
+<rect x="265" y="99" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="304" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">strong</text>
+<rect x="345" y="99" width="78" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="384" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">no</text>
+<rect x="25" y="143" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="64" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">cloudy</text>
+<rect x="105" y="143" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="144" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">hot</text>
+<rect x="185" y="143" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="224" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">humid</text>
+<rect x="265" y="143" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="304" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">weak</text>
+<rect x="345" y="143" width="78" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="384" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">yes</text>
+<rect x="25" y="187" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="64" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">rainy</text>
+<rect x="105" y="187" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="144" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">mild</text>
+<rect x="185" y="187" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="224" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">humid</text>
+<rect x="265" y="187" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="304" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">weak</text>
+<rect x="345" y="187" width="78" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="384" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">yes</text>
+<rect x="25" y="231" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="64" y="252" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">rainy</text>
+<rect x="105" y="231" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="144" y="252" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">cool</text>
+<rect x="185" y="231" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="224" y="252" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">dry</text>
+<rect x="265" y="231" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="304" y="252" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">weak</text>
+<rect x="345" y="231" width="78" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="384" y="252" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">yes</text></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 494 306" width="494" height="306" role="img"><rect width="494" height="306" rx="12" fill="#0f172a"/><line x1="243.62" y1="68" x2="111.95" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="143.785" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">sunny</text>
+<line x1="243.62" y1="68" x2="259.13" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="289.775" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">cloudy</text>
+<line x1="243.62" y1="68" x2="375.29" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="343.455" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">rainy</text>
+<line x1="111.95" y1="172" x2="73.23" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="67.39" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">dry</text>
+<line x1="111.95" y1="172" x2="150.67" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="165.31" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">humid</text>
+<line x1="375.29" y1="172" x2="336.57" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="326.33" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">weak</text>
+<line x1="375.29" y1="172" x2="414.01" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="433.05" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">strong</text>
+<rect x="159.67" y="28" width="167.9" height="40" rx="7" style="fill:#1e1b4b;stroke:#a78bfa;stroke-width:3"/>
+<text x="243.62" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#a78bfa">how is the sky?</text>
+<rect x="28" y="132" width="167.9" height="40" rx="7" style="fill:#1e1b4b;stroke:#a78bfa;stroke-width:3"/>
+<text x="111.95" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#a78bfa">how is the air?</text>
+<rect x="229.41" y="132" width="59.44" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="259.13" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">play</text>
+<rect x="286.41" y="132" width="177.76" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="375.29" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">how is the wind?</text>
+<rect x="43.51" y="236" width="59.44" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="73.23" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">play</text>
+<rect x="120.95" y="236" width="59.44" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="150.67" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">stay</text>
+<rect x="306.85" y="236" width="59.44" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="336.57" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">play</text>
+<rect x="384.29" y="236" width="59.44" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="414.01" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">stay</text></svg>

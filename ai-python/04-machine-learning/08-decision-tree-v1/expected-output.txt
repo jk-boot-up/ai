@@ -1,0 +1,30 @@
+Fourteen days
+  sunny, hot, humid, weak: no
+  sunny, hot, humid, strong: no
+  cloudy, hot, humid, weak: yes
+  they played on 9 of 14 days, disorder 0.94
+
+Which question clears up the most
+  sky   0.25
+  heat  0.03
+  air   0.15
+  wind  0.05
+
+The tree
+  sky is cloudy: yes
+  sky is rainy:
+    wind is strong: no
+    wind is weak: yes
+  sky is sunny:
+    air is dry: yes
+    air is humid: no
+
+Today
+  sunny, hot, dry, strong: yes
+  right on all fourteen days: True
+
+A tree that grows too far
+  at most 1 questions:   3 leaves, known days 62%, new days 64%
+  at most 2 questions:   7 leaves, known days 90%, new days 89%
+  at most 3 questions:  19 leaves, known days 90%, new days 86%
+  at most 7 questions:  59 leaves, known days 98%, new days 79%
