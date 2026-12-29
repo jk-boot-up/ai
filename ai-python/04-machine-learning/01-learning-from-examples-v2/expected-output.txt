@@ -1,0 +1,22 @@
+A table and a column of answers
+  X has 200 rows and 2 columns, y has 200 answers
+  red  0.9, soft  2.4: bad
+  red  8.0, soft  5.8: good
+  red  0.9, soft  4.3: bad
+
+Fit and predict
+  learned from 150 apples, 50 are kept for the exam
+  an apple with red 8 and soft 2: good, 90% sure
+
+Three models, one exam
+  always the same  known apples 60%, new apples 60%
+  by heart         known apples 100%, new apples 82%
+  a straight line  known apples 85%, new apples 90%
+
+One exam can be lucky
+  20 different splits of the same apples: marks from 78% to 92%
+
+Five exams
+  always the same  60% 60% 60% 60% 60%   on average 60%
+  by heart         85% 65% 78% 82% 80%   on average 78%
+  a straight line  90% 82% 88% 80% 90%   on average 86%

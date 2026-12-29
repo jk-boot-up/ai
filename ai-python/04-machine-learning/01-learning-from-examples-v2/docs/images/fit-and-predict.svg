@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 108" width="736" height="108" role="img"><rect width="736" height="108" rx="12" fill="#0f172a"/><rect x="24" y="24" width="200" height="60" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="124" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">examples with answers</text>
+<text x="124" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">fit</text>
+<rect x="268" y="24" width="200" height="60" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="368" y="54" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">model</text>
+<line x1="226" y1="54" x2="265" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="265,54 252,47.5 252,60.5" style="fill:#94a3b8"/>
+<rect x="512" y="24" width="200" height="60" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="612" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">answer for a new one</text>
+<text x="612" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">predict</text>
+<line x1="470" y1="54" x2="509" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="509,54 496,47.5 496,60.5" style="fill:#94a3b8"/></svg>
