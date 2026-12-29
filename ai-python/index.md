@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **17 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **21 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -40,10 +40,10 @@ Before machines learned, people wrote the rules and let the machine search.
 | [02-a-star-search](03-classic-ai/02-a-star-search/README.md) | The shortest drive between two towns | by hand | [story](03-classic-ai/02-a-star-search/docs/explained.md) · [animation](03-classic-ai/02-a-star-search/docs/animation.html) |
 | [03-game-playing](03-classic-ai/03-game-playing/README.md) | Noughts and crosses that never loses | by hand | [story](03-classic-ai/03-game-playing/docs/explained.md) · [animation](03-classic-ai/03-game-playing/docs/animation.html) |
 | [04-local-search](03-classic-ai/04-local-search/README.md) | A timetable with as few clashes as possible | by hand | [story](03-classic-ai/04-local-search/docs/explained.md) · [animation](03-classic-ai/04-local-search/docs/animation.html) |
-| 05-constraint-satisfaction | Colouring a map, and solving a sudoku | by hand | planned |
-| 06-logic-and-inference | A detective who draws conclusions | by hand | planned |
-| 07-expert-system | A mechanic's rules for a car that will not start | by hand | planned |
-| 08-planning | A robot that packs a suitcase | by hand | planned |
+| [05-constraint-satisfaction](03-classic-ai/05-constraint-satisfaction/README.md) | Colouring a map, and solving a sudoku | by hand | [story](03-classic-ai/05-constraint-satisfaction/docs/explained.md) · [animation](03-classic-ai/05-constraint-satisfaction/docs/animation.html) |
+| [06-logic-and-inference](03-classic-ai/06-logic-and-inference/README.md) | A detective who draws conclusions | by hand | [story](03-classic-ai/06-logic-and-inference/docs/explained.md) · [animation](03-classic-ai/06-logic-and-inference/docs/animation.html) |
+| [07-expert-system](03-classic-ai/07-expert-system/README.md) | A mechanic's rules for a car that will not start | by hand | [story](03-classic-ai/07-expert-system/docs/explained.md) · [animation](03-classic-ai/07-expert-system/docs/animation.html) |
+| [08-planning](03-classic-ai/08-planning/README.md) | A robot that packs a suitcase | by hand | [story](03-classic-ai/08-planning/docs/explained.md) · [animation](03-classic-ai/08-planning/docs/animation.html) |
 | 09-knowledge-graph | Who is related to whom in a big family | by hand | planned |
 | 10-rule-based-chatbot | A listener that turns your words into questions | by hand | planned |
 | 11-genetic-algorithm | Packing a rucksack by evolution | by hand | planned |
