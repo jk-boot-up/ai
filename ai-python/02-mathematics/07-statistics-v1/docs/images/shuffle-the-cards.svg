@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 887 168" width="887" height="168" role="img"><rect width="887" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="250.5" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="149.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">200 cards</text>
+<rect x="318.5" y="24" width="250.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="443.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">mix, deal two piles</text>
+<line x1="276.5" y1="48" x2="315.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="315.5,48 302.5,41.5 302.5,54.5" style="fill:#94a3b8"/>
+<rect x="613" y="24" width="250.5" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="738.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">difference 6 or more?</text>
+<line x1="571" y1="48" x2="610" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="610,48 597,41.5 597,54.5" style="fill:#94a3b8"/>
+<path d="M 738.25 72 v 40 H 149.25 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="149.25,74 142.75,87 155.75,87" style="fill:#fbbf24"/>
+<text x="443.75" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">5,000 times</text></svg>

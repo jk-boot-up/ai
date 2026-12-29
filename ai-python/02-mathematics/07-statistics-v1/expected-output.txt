@@ -1,0 +1,19 @@
+The new page sells more
+  old page: 10 of 100 visitors bought something
+  new page: 16 of 100 visitors bought something
+
+Could it be luck
+  shuffled 5,000 times: a difference of 6 or more came up in 30% of all rounds
+  that happens too often to be sure
+
+The true difference
+  probably between -3 and +15 buyers in a hundred
+  no difference at all is possible: True
+
+The same with more visitors
+    100 visitors each: 10% and 16%, luck does it in 28.9% of all rounds, true difference from -3 to +15
+    500 visitors each: 10% and 16%, luck does it in 1.0% of all rounds, true difference from +2 to +10
+  2,000 visitors each: 10% and 16%, luck does it in 0.0% of all rounds, true difference from +4 to +8
+
+Looking too often
+  100 pairs of pages that are really the same: 2 of them look different by luck

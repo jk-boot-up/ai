@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 919 96" width="919" height="96" role="img"><rect width="919" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="261" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="154.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">pretend: no difference</text>
+<rect x="329" y="24" width="261" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="459.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">shuffle and count</text>
+<line x1="287" y1="48" x2="326" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="326,48 313,41.5 313,54.5" style="fill:#94a3b8"/>
+<rect x="634" y="24" width="261" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="764.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">luck or not?</text>
+<line x1="592" y1="48" x2="631" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="631,48 618,41.5 618,54.5" style="fill:#94a3b8"/></svg>
