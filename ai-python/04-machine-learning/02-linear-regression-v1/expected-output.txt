@@ -1,0 +1,29 @@
+Twenty flats
+   60 square metres: 216 thousand
+   68 square metres: 304 thousand
+   43 square metres: 204 thousand
+   80 square metres: 286 thousand
+
+How wrong is a line
+  0 for each square metre, plus 250: loss 3,777
+  2 for each square metre, plus 100: loss 870
+  3 for each square metre, plus 40: loss 688
+
+The best line
+  2.61 for each square metre, plus 73: loss 543
+  usually wrong by about 23 thousand; it explains 85% of the differences
+
+The same line, found downhill
+  after   0 steps: 0.00 for each square metre, plus    0, loss   61,252
+  after   1 steps: 0.52 for each square metre, plus   15, loss   39,397
+  after   3 steps: 1.27 for each square metre, plus   36, loss   16,458
+  after  10 steps: 2.33 for each square metre, plus   66, loss    1,243
+  after  30 steps: 2.61 for each square metre, plus   73, loss      543
+  after 200 steps: 2.61 for each square metre, plus   73, loss      543
+
+A fair price
+  a flat with 75 square metres: about 269 thousand
+  a flat with 0 square metres: 73 thousand, which is nonsense
+
+One palace
+  one flat for 2,000 thousand is added: 9.05 for each square metre; 75 square metres now cost 406
