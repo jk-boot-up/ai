@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 805 344" width="805" height="344" role="img"><rect width="805" height="344" rx="12" fill="#0f172a"/><line x1="406.025" y1="68" x2="120.65" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="406.025" y1="68" x2="408.2" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="406.025" y1="68" x2="691.4" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="120.65" y1="150" x2="120.65" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="408.2" y1="150" x2="297.85" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="408.2" y1="150" x2="518.55" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="691.4" y1="150" x2="691.4" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="297.85" y1="232" x2="297.85" y2="274" style="stroke:#475569;stroke-width:2"/>
+<rect x="326.425" y="28" width="159.2" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="406.025" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#fbbf24">Tom ate the cake</text>
+<rect x="49.75" y="110" width="141.8" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="120.65" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">Tom touched it</text>
+<rect x="324.25" y="110" width="167.9" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="408.2" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">it was the family</text>
+<rect x="607.45" y="110" width="167.9" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="691.4" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">eaten on the sofa</text>
+<rect x="28" y="192" width="185.3" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="120.65" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#34d399">chocolate on sleeve</text>
+<rect x="205.2" y="192" width="185.3" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="297.85" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#e2e8f0">nobody from outside</text>
+<rect x="434.6" y="192" width="167.9" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="518.55" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#34d399">dog in the garden</text>
+<rect x="620.5" y="192" width="141.8" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="691.4" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#34d399">crumbs on sofa</text>
+<rect x="231.3" y="274" width="133.1" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="297.85" y="294" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#34d399">window closed</text></svg>

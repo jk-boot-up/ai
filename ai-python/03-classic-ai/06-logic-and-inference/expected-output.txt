@@ -1,0 +1,41 @@
+What the detective sees
+  Tom has chocolate on his sleeve
+  crumbs on the sofa
+  dog was in the garden
+  window closed
+
+From the facts to new facts
+  window closed
+    so: nobody came from outside
+  dog was in the garden and nobody came from outside
+    so: somebody in the family did it
+  crumbs on the sofa
+    so: the cake was eaten on the sofa
+  Tom has chocolate on his sleeve
+    so: Tom touched the cake
+  Tom touched the cake and somebody in the family did it and the cake was eaten on the sofa
+    so: Tom ate the cake
+
+From the question back to the facts
+  Tom has chocolate on his sleeve: a fact
+  Tom touched the cake: because Tom has chocolate on his sleeve
+  dog was in the garden: a fact
+  window closed: a fact
+  nobody came from outside: because window closed
+  somebody in the family did it: because dog was in the garden and nobody came from outside
+  crumbs on the sofa: a fact
+  the cake was eaten on the sofa: because crumbs on the sofa
+  Tom ate the cake: because Tom touched the cake and somebody in the family did it and the cake was eaten on the sofa
+
+What cannot be proved
+  Mia touched the cake: None
+  that does not mean that it is false, only that nothing here proves it
+
+A wrong conclusion
+  if it rains, the street is wet; the street is wet
+  does it follow that it rains? False
+  and if it rains, does it follow that the street is wet? True
+
+Take one fact away
+  without knowing where the dog was: Tom ate the cake: False
+  known at the end: 9 things with the dog, 6 without
