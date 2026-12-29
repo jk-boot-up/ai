@@ -206,20 +206,40 @@ Choosing one is a skill of its own: task, quality on your own test, speed, price
 - **Every** animation has a switch that turns the audio on and off.
 - Every animation has at least the themes light, medium and dark.
 - The narration tells the same connected story as the demo, and what it shows is what the demo really prints.
+- Without a recorded clip the page speaks with the voice of the browser, so that every copy of the repository can speak.
 - One tool in `tools/` makes all pages for both languages from one story for each topic, and checks every page for the switch, the
   themes and a voice for every step. The voice is a free one that runs on this computer.
+
+### Clear with the ears alone
+
+The aim is the easiest course there is. **Somebody who only listens, without looking at anything, understands everything.** The picture adds to
+it, and is never needed. This holds for every animation, and for every video made from it later.
+
+- Each story begins with a situation that everybody knows, and a question. The new idea is the answer to it.
+- The narration says what the picture shows: the names, the numbers and what changes. It never says "as you can see", "here", or "the red
+  one", and never points at the screen.
+- One idea in a sentence, and one new idea in a step. Short sentences, everyday words, and no sentence with more than thirty words.
+- A new word is explained in the sentence in which it first appears, first by the everyday picture and then by its name.
+- Small, round numbers that can be followed in the head. The result is said again before it is used.
+- Formulas and code are spoken as words: "the error, multiplied by itself", not signs. No signs, no brackets, no abbreviations that were not
+  explained.
+- Each step takes up where the last one ended, and says why the next one is needed. A question is asked before its answer is given.
+- Common misunderstandings are named and put right.
+- The last step sums up the whole idea in a few sentences that can be remembered.
+- **No version of any software is spoken or shown** in an animation or video. Versions are only in the code base.
+- The tool checks what can be checked: signs, pointing words, versions, numbered parts, the length of sentences and the summing up.
 
 ## 11. Documents and videos
 
 - `README.md`: what it is, the example, how to run it, best, average and worst case, the code, common mistakes, when to use it and when not.
 - `docs/<name>-explained.md`: the story with a picture for each step. Also exercises with answers.
-- A video is made only when it is asked for. It lives in `video/`, next to `docs/` and not inside it.
+- A video is made only when it is asked for. It uses the same story and follows the same rules for the ears. It lives in `video/`, next to `docs/` and not inside it.
 - Each course has an `index.md` with every project, in order, and what is ready.
 
 ## 12. Way of working
 
-- The first project is finished completely and reviewed. After that the code comes first, chapter by chapter, then the animations and the
-  documents.
+- One project after another is finished completely, in learning order: code, tests, animation, voice and documents. Each has its own commit,
+  on the branch `draft`.
 - All tests pass before anything is committed. Rendered audio and video are not committed.
 - Commits and pushes carry no co-author line, and do not mention that a tool helped to write them.
 - `README.md` at the top stays short.
@@ -231,9 +251,10 @@ Choosing one is a skill of its own: task, quality on your own test, speed, price
 2. The demo tells one connected story, with nothing numbered and no version numbers.
 3. It stays inside the limits for memory and time of section 8, measured, or it is marked as a project for a bigger machine and says what it
    needs.
-4. Best, average and worst case are there: time, space and quality, against a very simple rival.
-5. Its animation has a voice for every step, the audio switch and the three themes.
-6. Its documents are written, sources and licences are named, the index links to it, and no link is broken.
+4. Its narration is clear with the ears alone.
+5. Best, average and worst case are there: time, space and quality, against a very simple rival.
+6. Its animation has a voice for every step, the audio switch and the three themes.
+7. Its documents are written, sources and licences are named, the index links to it, and no link is broken.
 
 ## 14. All topics, in order
 
