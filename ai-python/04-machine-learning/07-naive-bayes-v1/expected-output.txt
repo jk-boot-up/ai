@@ -1,0 +1,32 @@
+Counting words
+  free    4 times in spam, 1 times in good mail
+  money   5 times in spam, 1 times in good mail
+  now     4 times in spam, 0 times in good mail
+  lunch   0 times in spam, 3 times in good mail
+  report  0 times in spam, 2 times in good mail
+
+What each word says
+  prize   +1.1
+  free    +0.9
+  money   +1.1
+  you     -0.3
+  the     -1.6
+  lunch   -1.4
+
+A new mail
+  "free prize for you": +0.9 +1.1 -0.4 -0.3: spam with 80%
+  "lunch at noon for you": -1.4 -1.1 -1.1 -0.4 -0.3: spam with 1%
+  "free lunch": +0.9 -1.4: spam with 39%
+
+A word that was never seen
+  without the extra count, "prize" in good mail has the chance 0, and one word would decide everything
+  with it: 0.015, and all words still have a say
+
+A larger mailbox
+  learned from    10 mails: 77% right
+  learned from   100 mails: 85% right
+  learned from 3,000 mails: 86% right
+
+Too sure of itself
+  "win now": 95.4%
+  "win now win now win now": 99.9886%
