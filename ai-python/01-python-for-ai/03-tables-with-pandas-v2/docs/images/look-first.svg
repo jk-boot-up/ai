@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 553 208" width="553" height="208" role="img"><rect width="553" height="208" rx="12" fill="#0f172a"/><text x="132.5" y="39" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#e2e8f0">rows</text>
+<rect x="142.5" y="24" width="340" height="30" rx="4" style="fill:#38bdf8;fill-opacity:.85"/>
+<text x="491.5" y="39" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">370</text>
+<text x="132.5" y="79" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#f87171">double rows</text>
+<rect x="142.5" y="64" width="4.59459" height="30" rx="4" style="fill:#f87171;fill-opacity:.85"/>
+<text x="156.095" y="79" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">5</text>
+<text x="132.5" y="119" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#fbbf24">gaps</text>
+<rect x="142.5" y="104" width="11.027" height="30" rx="4" style="fill:#fbbf24;fill-opacity:.85"/>
+<text x="162.527" y="119" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">12</text>
+<text x="132.5" y="159" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#f87171">impossible</text>
+<rect x="142.5" y="144" width="2.75676" height="30" rx="4" style="fill:#f87171;fill-opacity:.85"/>
+<text x="154.257" y="159" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">3</text></svg>

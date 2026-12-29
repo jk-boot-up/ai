@@ -1,0 +1,40 @@
+A file becomes a table
+  the first lines of the file: ['date,degrees', '2025-01-01,-1.4', '2025-01-02,-0.7']
+  the table: 370 rows and 2 columns
+
+Looking before calculating
+  rows: 370
+  double rows: 5
+  gaps: 12
+  impossible: 3
+  smallest and largest value: -8.2 and 999
+
+Three sentences clean it
+  rows: 365
+  double rows: 0
+  gaps: 15
+  impossible: 0
+
+One answer for each month
+  month  days  average    min    max
+  Jan      31     -3.0   -8.2    1.6
+  Feb      28     -0.6   -4.7    4.6
+  Mar      28      2.6   -2.5    8.4
+  Apr      30      8.6    2.6   14.1
+  May      31     14.4    7.6   20.1
+  Jun      29     19.1   15.1   24.2
+  Jul      27     22.6   17.7   26.7
+  Aug      30     19.9   16.0   25.2
+  Sep      29     16.2    9.9   21.7
+  Oct      30     11.3    6.0   17.7
+  Nov      29      4.9   -0.1   11.5
+  Dec      28      0.4   -5.5    5.9
+
+Questions that need one line
+  the warmest month: Jul, the coldest: Jan
+  days with frost: 66
+  the hottest day: 24 July, with 26.7 degrees
+
+What it costs to skip the cleaning
+  average of the year, not cleaned: 18.0
+  average of the year, cleaned:     9.7

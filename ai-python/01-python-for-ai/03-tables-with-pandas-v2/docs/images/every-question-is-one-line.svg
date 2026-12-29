@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 96" width="804" height="96" role="img"><rect width="804" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="156" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="102" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">whole column</text>
+<rect x="224" y="24" width="156" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="302" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">compare</text>
+<line x1="182" y1="48" x2="221" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="221,48 208,41.5 208,54.5" style="fill:#94a3b8"/>
+<rect x="424" y="24" width="156" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="502" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">yes or no</text>
+<line x1="382" y1="48" x2="421" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="421,48 408,41.5 408,54.5" style="fill:#94a3b8"/>
+<rect x="624" y="24" width="156" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="702" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">count</text>
+<line x1="582" y1="48" x2="621" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="621,48 608,41.5 608,54.5" style="fill:#94a3b8"/></svg>

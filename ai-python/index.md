@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **4 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **5 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -12,7 +12,7 @@ The tools, as far as this course needs them. Nothing is assumed except that you 
 | [02-arrays-with-numpy](01-python-for-ai/02-arrays-with-numpy/README.md) | A photo as a grid of numbers, made brighter and cropped | by hand | [story](01-python-for-ai/02-arrays-with-numpy/docs/explained.md) · [animation](01-python-for-ai/02-arrays-with-numpy/docs/animation.html) |
 | [03-tables-with-pandas-v1](01-python-for-ai/03-tables-with-pandas-v1/README.md) | A year of weather records, cleaned and grouped by month | by hand | [story](01-python-for-ai/03-tables-with-pandas-v1/docs/explained.md) · [animation](01-python-for-ai/03-tables-with-pandas-v1/docs/animation.html) |
 | [03-tables-with-pandas-v2](01-python-for-ai/03-tables-with-pandas-v2/README.md) | A year of weather records, cleaned and grouped by month | with the usual library | [story](01-python-for-ai/03-tables-with-pandas-v2/docs/explained.md) · [animation](01-python-for-ai/03-tables-with-pandas-v2/docs/animation.html) |
-| 04-charts | The same weather, as pictures that tell the truth and as ones that mislead | one form | planned |
+| [04-charts](01-python-for-ai/04-charts/README.md) | The same weather, as pictures that tell the truth and as ones that mislead | one form | [story](01-python-for-ai/04-charts/docs/explained.md) · [animation](01-python-for-ai/04-charts/docs/animation.html) |
 
 ## 2. The mathematics
 
