@@ -1,0 +1,31 @@
+The table as it arrives
+  Jan 1: 2
+  Jan 2: gap
+  Jan 3: -4
+  Jan 4: 5
+  Jul 1: 24
+  Jul 2: 28
+  Jul 2: 28
+  Jul 3: 999
+  Jul 4: 26
+
+The answer without cleaning
+  Jan: 1.0 degrees on average
+  Jul: 221.0 degrees on average
+
+Cleaning, one trouble at a time
+  rows: 9, without the double one: 8
+  the 999 becomes a gap, because no day is that hot
+  gaps now: 2, and they stay gaps
+
+Split, calculate, put together
+  Jan: ['2', '-4', '5'] add up to 3, divided by 3
+  Jul: ['24', '28', '26'] add up to 78, divided by 3
+
+The answer after cleaning
+  Jan: 1.0 degrees on average
+  Jul: 26.0 degrees on average
+
+What a wrong filling does
+  January with the gap as 0:   0.75
+  January without the gap:     1.00

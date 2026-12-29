@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 601 160" width="601" height="160" role="img"><rect width="601" height="160" rx="12" fill="#0f172a"/><rect x="24" y="24" width="95" height="44" rx="5" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="71.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#94a3b8">January</text>
+<line x1="121" y1="46" x2="153" y2="46" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="153,46 140,39.5 140,52.5" style="fill:#94a3b8"/>
+<rect x="155" y="24" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="210" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">2</text>
+<line x1="267" y1="46" x2="299" y2="46" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="299,46 286,39.5 286,52.5" style="fill:#94a3b8"/>
+<rect x="301" y="24" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="356" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">-4</text>
+<line x1="413" y1="46" x2="445" y2="46" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="445,46 432,39.5 432,52.5" style="fill:#94a3b8"/>
+<rect x="447" y="24" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="502" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">5</text>
+<rect x="24" y="80" width="95" height="44" rx="5" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="71.5" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#94a3b8">July</text>
+<line x1="121" y1="102" x2="153" y2="102" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="153,102 140,95.5 140,108.5" style="fill:#94a3b8"/>
+<rect x="155" y="80" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="210" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">24</text>
+<line x1="267" y1="102" x2="299" y2="102" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="299,102 286,95.5 286,108.5" style="fill:#94a3b8"/>
+<rect x="301" y="80" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="356" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">28</text>
+<line x1="413" y1="102" x2="445" y2="102" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="445,102 432,95.5 432,108.5" style="fill:#94a3b8"/>
+<rect x="447" y="80" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="502" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">26</text></svg>

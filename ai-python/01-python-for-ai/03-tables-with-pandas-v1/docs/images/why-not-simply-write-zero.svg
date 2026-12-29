@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 128" width="532" height="128" role="img"><rect width="532" height="128" rx="12" fill="#0f172a"/><text x="142" y="39" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#34d399">gap left out</text>
+<rect x="152" y="24" width="300" height="30" rx="4" style="fill:#34d399;fill-opacity:.85"/>
+<text x="461" y="39" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">1.00</text>
+<text x="142" y="79" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#f87171">gap as zero</text>
+<rect x="152" y="64" width="225" height="30" rx="4" style="fill:#f87171;fill-opacity:.85"/>
+<text x="386" y="79" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">0.75</text></svg>

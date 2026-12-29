@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **5 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **8 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -20,9 +20,9 @@ Only what the later chapters use, always counted on a small example first.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-vectors-and-similarity | Which two friends like the same films | by hand | planned |
-| 02-matrices | A recipe book: ingredients for any number of guests | by hand | planned |
-| 03-slopes-and-gradients | Walking down a foggy hill to the valley | by hand | planned |
+| [01-vectors-and-similarity](02-mathematics/01-vectors-and-similarity/README.md) | Which two friends like the same films | by hand | [story](02-mathematics/01-vectors-and-similarity/docs/explained.md) · [animation](02-mathematics/01-vectors-and-similarity/docs/animation.html) |
+| [02-matrices](02-mathematics/02-matrices/README.md) | A recipe book: ingredients for any number of guests | by hand | [story](02-mathematics/02-matrices/docs/explained.md) · [animation](02-mathematics/02-matrices/docs/animation.html) |
+| [03-slopes-and-gradients](02-mathematics/03-slopes-and-gradients/README.md) | Walking down a foggy hill to the valley | by hand | [story](02-mathematics/03-slopes-and-gradients/docs/explained.md) · [animation](02-mathematics/03-slopes-and-gradients/docs/animation.html) |
 | 04-gradient-descent | Finding the best price for lemonade | by hand | planned |
 | 05-probability | A doctor's test: how sure is a positive result | by hand | planned |
 | 06-distributions-and-sampling | How long will the bus take | by hand | planned |
