@@ -1,0 +1,40 @@
+Days as numbers
+  20.8 degrees, wind  9.0, rain 0.0: played
+  24.6 degrees, wind 42.7, rain 3.3: stayed at home
+  20.6 degrees, wind 19.2, rain 0.0: played
+
+Where to cut
+  temperature best cut at 12.1, still mixed 0.429
+  wind        best cut at 24.2, still mixed 0.441
+  rain        best cut at  1.1, still mixed 0.375
+  the library begins with rain at 1.1
+
+Full tree and cut tree
+  full      115 leaves, known days 100%, new days 80%
+  cut back    5 leaves, known days 89%, new days 88%
+
+Read the tree
+  - rain <= 1.1
+    - temperature <= 12.1
+      - class: False
+    - temperature >  12.1
+      - wind <= 24.6
+        - temperature <= 30.9
+          - class: True
+        - temperature >  30.9
+          - class: False
+      - wind >  24.6
+        - class: False
+  - rain >  1.1
+    - class: False
+
+What mattered
+  temperature 39%
+  wind        27%
+  rain        35%
+
+A nervous model
+  other sixty days: first question about rain at 0.8, 12 leaves, new days 77%
+  other sixty days: first question about rain at 0.7, 18 leaves, new days 63%
+  other sixty days: first question about rain at 1.0, 12 leaves, new days 80%
+  other sixty days: first question about rain at 1.0, 14 leaves, new days 87%
