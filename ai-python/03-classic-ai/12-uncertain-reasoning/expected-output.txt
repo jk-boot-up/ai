@@ -1,0 +1,24 @@
+What causes what
+  rain       happens in 20% of all nights
+  sprinkler  depends on rain
+  wet grass  depends on rain and sprinkler
+  wet street depends on rain
+  9 numbers describe everything, in place of 15
+
+The grass is wet
+  rain before looking outside:    20%
+  rain, now that the grass is wet: 38%
+  sprinkler, with wet grass:       62%
+
+A look at the street
+  the street is wet too: rain 92%, sprinkler 9%
+  the street is dry:     rain 3%, sprinkler 97%
+
+One cause explains the other away
+  wet grass, and we know that the sprinkler was on: rain 0.7%
+
+From the cause to the effect
+  it rained: the grass is wet with 90%, the street with 95%
+
+Trying it out
+  50,000 made-up nights, 23,348 of them with wet grass: rain in 39%

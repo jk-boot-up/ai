@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672 402" width="672" height="402" role="img"><rect width="672" height="402" rx="12" fill="#0f172a"/><rect x="94" y="34" width="540" height="310" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="418" y1="85.6667" x2="234.4" y2="173.5" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="234.4,173.5 248.932,173.753 243.322,162.026" style="fill:#94a3b8"/>
+<line x1="418" y1="85.6667" x2="342.4" y2="282" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="342.4,282 353.137,272.204 341.006,267.533" style="fill:#94a3b8"/>
+<line x1="418" y1="85.6667" x2="536.8" y2="282" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="536.8,282 535.631,267.513 524.509,274.243" style="fill:#94a3b8"/>
+<line x1="218.2" y1="189" x2="315.4" y2="282" style="stroke:#94a3b8;stroke-width:2"/>
+<polygon points="315.4,282 310.501,268.316 301.513,277.709" style="fill:#94a3b8"/>
+<circle cx="418" cy="85.6667" r="11" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="434" y="70.6667" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">rain</text>
+<circle cx="218.2" cy="189" r="11" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="234.2" y="174" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">sprinkler</text>
+<circle cx="331.6" cy="294.917" r="11" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="347.6" y="279.917" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">wet grass</text>
+<circle cx="547.6" cy="294.917" r="11" style="fill:#e2e8f0;stroke:#1e293b;stroke-width:1.5"/>
+<text x="563.6" y="279.917" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#e2e8f0">wet street</text></svg>
