@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 432" width="692" height="432" role="img"><rect width="692" height="432" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="187.333" y1="34" x2="187.333" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="187.333" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-2</text>
+<line x1="374" y1="34" x2="374" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="374" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="560.667" y1="34" x2="560.667" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="560.667" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2</text>
+<line x1="94" y1="340" x2="654" y2="340" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="340" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-10</text>
+<line x1="94" y1="272" x2="654" y2="272" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="272" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="204" x2="654" y2="204" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="204" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">10</text>
+<line x1="94" y1="136" x2="654" y2="136" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="136" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">20</text>
+<line x1="94" y1="68" x2="654" y2="68" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="68" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">30</text>
+<polyline points="94,129.2 101,163.098 108,193.528 115,220.688 122,244.772 129,265.969 136,284.461 143,300.427 150,314.04 157,325.468 164,334.873 171,342.414 178,348.241 185,352.503 192,355.341 199,356.892 206,357.288 213,356.656 220,355.116 227,352.786 234,349.775 241,346.19 248,342.132 255,337.695 262,332.972 269,328.045 276,322.997 283,317.9 290,312.827 297,307.839 304,302.998 311,298.358 318,293.967 325,289.869 332,286.103 339,282.703 346,279.697 353,277.108 360,274.955 367,273.249 374,272 381,271.209 388,270.875 395,270.988 402,271.537 409,272.503 416,273.863 423,275.589 430,277.647 437,279.998 444,282.598 451,285.399 458,288.347 465,291.38 472,294.437 479,297.445 486,300.332 493,303.015 500,305.412 507,307.43 514,308.975 521,309.946 528,310.236 535,309.736 542,308.328 549,305.892 556,302.301 563,297.423 570,291.121 577,283.254 584,273.673 591,262.228 598,248.76 605,233.107 612,215.101 619,194.569 626,171.332 633,145.208 640,116.008 647,83.5382 654,47.6" style="fill:none;stroke:#38bdf8;stroke-width:3;stroke-linejoin:round"/>
+<circle cx="94" cy="129.2" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="205.067" cy="357.298" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="216.067" y="347.298" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#34d399">deep</text>
+<circle cx="654" cy="47.6" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="527.067" cy="310.241" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="538.067" y="300.241" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">not so deep</text></svg>

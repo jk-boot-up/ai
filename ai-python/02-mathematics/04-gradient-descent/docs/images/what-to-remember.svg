@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 667 168" width="667" height="168" role="img"><rect width="667" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="177" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="112.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">feel the slope</text>
+<rect x="245" y="24" width="177" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="333.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">step downhill</text>
+<line x1="203" y1="48" x2="242" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="242,48 229,41.5 229,54.5" style="fill:#94a3b8"/>
+<rect x="466" y="24" width="177" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="554.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">flat?</text>
+<line x1="424" y1="48" x2="463" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="463,48 450,41.5 450,54.5" style="fill:#94a3b8"/>
+<path d="M 554.5 72 v 40 H 112.5 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="112.5,74 106,87 119,87" style="fill:#fbbf24"/>
+<text x="333.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">no: once more</text></svg>

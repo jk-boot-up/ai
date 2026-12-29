@@ -1,0 +1,32 @@
+Which price is the best
+  price 1: 80 cups sold, profit  0
+  price 2: 60 cups sold, profit 60
+  price 3: 40 cups sold, profit 80
+  price 4: 20 cups sold, profit 60
+  price 5:  0 cups sold, profit  0
+
+The profit upside down
+  price 1.5: loss -35, slope -60
+  price 3: loss -80, slope 0
+  price 4: loss -60, slope 40
+
+One step after another
+  price 1.00, profit 0.00  the start
+  price 1.80, profit 51.20
+  price 2.28, profit 69.63
+  price 2.57, profit 76.27
+  price 2.74, profit 78.66
+  price 2.84, profit 79.52
+  ... after 23 steps: price 3.00, profit 80.00
+
+How long should a step be
+  far too small       too slow after 1000 steps, first prices 1.01, 1.02, 1.02
+  careful             arrived after 23 steps, first prices 1.80, 2.28, 2.57
+  just right          arrived after 1 steps, first prices 3.00
+  a little too large  arrived after 136 steps, first prices 4.84, 1.31, 4.56
+  far too large       ran away after 39 steps, first prices 5.80, -0.92, 8.49
+
+Two valleys
+  from   -3 down to -1.81, height -12.54
+  from  0.5 down to 1.64, height -5.62
+  from    3 down to 1.64, height -5.62
