@@ -1,0 +1,31 @@
+Four animals, all equally likely
+  is it a dog or a cat? then: is it the first of the two?
+  always 2 questions, because 2 times 2 is 4
+
+How surprising is an answer
+  the sun rises           0 bits
+  a coin shows heads      1 bits
+  one of four animals     2 bits
+  one of 1,024           10 bits
+
+Most children think of a dog
+  dog    chance 0.5    1 question
+  cat    chance 0.25   2 questions
+  horse  chance 0.125  3 questions
+  owl    chance 0.125  3 questions
+  on average 1.75 questions, less than 2
+
+The entropy is the limit
+  all equal     2.00 bits
+  mostly dogs   1.75 bits
+  always a dog  0.00 bits
+
+The price of a wrong belief
+  the truth is known:          1.75 bits
+  all are believed equal:      2.00 bits
+  owls are believed the most:  2.62 bits
+
+How a language model is judged
+  it gave the word that really came a chance of 0.9: surprise 0.15 bits
+  it gave the word that really came a chance of 0.5: surprise 1.00 bits
+  it gave the word that really came a chance of 0.01: surprise 6.64 bits

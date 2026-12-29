@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 306" width="330" height="306" role="img"><rect width="330" height="306" rx="12" fill="#0f172a"/><line x1="161.555" y1="68" x2="86.58" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="98.8675" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">yes</text>
+<line x1="161.555" y1="68" x2="236.53" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="219.842" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">no</text>
+<line x1="86.58" y1="172" x2="52.79" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="44.485" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">yes</text>
+<line x1="86.58" y1="172" x2="120.37" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="124.275" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">no</text>
+<line x1="236.53" y1="172" x2="197.81" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="191.97" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">yes</text>
+<line x1="236.53" y1="172" x2="275.25" y2="236" style="stroke:#475569;stroke-width:2"/>
+<text x="276.69" y="204" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">no</text>
+<rect x="97.325" y="28" width="128.46" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="161.555" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">dog or cat?</text>
+<rect x="56.86" y="132" width="59.44" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="86.58" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">dog?</text>
+<rect x="196.95" y="132" width="79.16" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="236.53" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">horse?</text>
+<rect x="28" y="236" width="49.58" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="52.79" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">dog</text>
+<rect x="95.58" y="236" width="49.58" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="120.37" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">cat</text>
+<rect x="163.16" y="236" width="69.3" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="197.81" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">horse</text>
+<rect x="250.46" y="236" width="49.58" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="275.25" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">owl</text></svg>
