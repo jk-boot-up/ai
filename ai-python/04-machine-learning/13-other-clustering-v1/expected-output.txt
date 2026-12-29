@@ -1,0 +1,24 @@
+Lights at night
+  145 lights: a village along the shore, one at the harbour, and some lonely farms
+
+Follow the crowd
+  reach 0.7, a crowd is 4: groups of [90, 50], alone 5
+  the light at (3.7, 1.6) has 8 lights within its reach, itself included
+
+Too short, too far
+  reach 0.25: 9 groups, 76 alone
+  reach 0.7 : 2 groups, 5 alone
+  reach 3.0 : 1 groups, 0 alone
+
+A family tree of cities
+   40 km: Zurich  with  Lucerne
+   52 km: Geneva  with  Lausanne
+   66 km: Bern  with  Zurich + Lucerne
+   69 km: Basel  with  Bern + Zurich + Lucerne
+   79 km: Geneva + Lausanne  with  Basel + Bern + Zurich + Lucerne
+  126 km: Lugano  with  Geneva + Lausanne + Basel + Bern + Zurich + Lucerne
+
+Cut the tree
+  at  50 km: Bern | Basel | Zurich, Lucerne | Geneva | Lausanne | Lugano
+  at  70 km: Bern, Basel, Zurich, Lucerne | Geneva, Lausanne | Lugano
+  at 100 km: Bern, Basel, Zurich, Lucerne, Geneva, Lausanne | Lugano
