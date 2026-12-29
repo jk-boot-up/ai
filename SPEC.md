@@ -4,7 +4,8 @@ What this repository teaches, in which order, and what every project in it has t
 
 **The goal:** somebody who can program, but knows nothing about AI, works through the chapters and becomes an AI programmer: able
 to explain how every important kind of model works, to build a small one from nothing, and to choose, adapt, connect, measure and run
-the big ones. Everything runs on a simple computer with 8 GB of memory.
+the big ones. Whatever can run on a simple computer with 8 GB of memory does, and what cannot is
+taught all the same.
 
 ## 1. The courses
 
@@ -55,14 +56,14 @@ A chapter begins with its part of this story in simple words. The last row is br
 | 8 | Learning by trying | 7 | 9 |
 | 9 | Transformers | 10 | 18 |
 | 10 | Making pictures | 6 | 8 |
-| 11 | Large language models | 16 | 27 |
+| 11 | Large language models | 17 | 28 |
 | 12 | Hearing, seeing and speaking | 5 | 5 |
 | 13 | Building with models | 13 | 20 |
 | 14 | Agents | 11 | 18 |
-| 15 | Running AI for real | 9 | 15 |
+| 15 | Running AI for real | 10 | 16 |
 | 16 | Trust and safety | 8 | 13 |
 | 17 | Putting it together | 5 | 5 |
-| | **All** | **157** | **239** |
+| | **All** | **159** | **241** |
 
 - **Zero:** chapters 1 to 3. **Beginner:** 4 and 5. **Intermediate:** 6 to 10. **Advanced:** 11 and 12. **AI programmer:** 13 to 16.
   **Hero:** 17.
@@ -141,8 +142,9 @@ Stable releases close to the latest, looked up when a chapter is started and pin
 
 ## 8. Simple to run, on 8 GB of memory
 
-**Everything runs on an ordinary computer with 8 GB of memory**, on the normal processor. A graphics chip is never needed; where there is
-one, it may only make things faster. This rule is stronger than any other: a topic that does not fit is made smaller until it does.
+**Whatever can run on an ordinary computer with 8 GB of memory does**, on the normal processor, without a graphics chip. A topic that does
+not fit is made smaller, if the small one still shows the real effect. If not, it is a project for a bigger machine, described below. No
+topic is left out because of its size.
 
 | Limit | At most |
 | --- | --- |
@@ -158,9 +160,28 @@ one, it may only make things faster. This rule is stronger than any other: a top
 - One project and one model at a time. The model is taken out of memory at the end.
 - A test in the tools measures the memory and time of every demo, and fails above the limits. The README of a project shows both.
 - Longer training is a separate command. Its small result is saved, so that the demo is quick.
-- Our own models are tiny, and still show the real effect. What needs big machines, such as training on many graphics chips, is explained and
-  shown small, and the README says what is different.
+- Our own models are tiny, and still show the real effect.
 - As few libraries as possible: what is easy to write in a few lines is written, not installed.
+
+### Projects for a bigger machine
+
+Some things cannot run on one ordinary computer, such as a very big open model, or training on many graphics chips. They are **complete
+projects like all others**: the concept, the code, the story, the narrated animation with its audio switch and themes, best, average and worst
+case, and the documents. In addition:
+
+- The README begins with a box, **"Needs a bigger machine"**. It names the memory, the graphics chips and their memory, the disk space, the
+  time and roughly the cost, says why 8 GB is not enough with the numbers worked out, and gives the date on which they were looked up.
+- The real code is there, with the command to run it on such a machine. `./run.sh` checks the computer first. If it is too small, it says
+  kindly what is missing, starts nothing heavy, and downloads nothing.
+- On a small computer `./run.sh` still shows what it can: the calculation of memory, time and cost, and where possible the same steps with
+  tiny numbers.
+- `./test.sh` runs everywhere, and tests those parts.
+- What has not been run is never shown as if it had been. Numbers from others carry their source, and the README says plainly:
+  "not run on our machine".
+- The index marks these projects.
+
+Expected so far: `running-a-very-big-model`, `training-on-many-machines` and `serving-on-many-graphics-chips`. Others may turn out to belong
+here when they are written, for example in the chapters on pictures and video.
 
 ## 9. The models to know
 
@@ -205,9 +226,11 @@ Choosing one is a skill of its own: task, quality on your own test, speed, price
 
 ## 13. When a project is finished
 
-1. Its code, demo and tests exist and pass, without warnings, on this computer and without the internet.
+1. Its code, demo and tests exist and pass, without warnings, on this computer and without the internet. For a bigger machine, this holds for the
+   parts that can run here.
 2. The demo tells one connected story, with nothing numbered and no version numbers.
-3. It stays inside the limits for memory and time of section 8, measured.
+3. It stays inside the limits for memory and time of section 8, measured, or it is marked as a project for a bigger machine and says what it
+   needs.
 4. Best, average and worst case are there: time, space and quality, against a very simple rival.
 5. Its animation has a voice for every step, the audio switch and the three themes.
 6. Its documents are written, sources and licences are named, the index links to it, and no link is broken.
@@ -387,15 +410,16 @@ How a big model is made, from raw text to one that reasons. Folder `11-language-
 | `05-long-texts` | Reading a whole book at once | by hand · library |
 | `06-state-space-models` | A reader that needs no looking back | by hand · library |
 | `07-running-an-open-model` | A real model on this computer, without the internet | library |
-| `08-instruction-tuning` | From finishing sentences to answering questions | library |
-| `09-low-rank-adaptation` | A small add-on instead of a new model | by hand · library |
-| `10-learning-from-preferences` | Which of two answers do people like better | library |
-| `11-direct-preference-training` | The same without a separate judge | by hand · library |
-| `12-reasoning-models` | Thinking before answering, and rewards for right answers | library |
-| `13-distillation` | A big teacher and a small pupil | by hand · library |
-| `14-quantisation` | The same model in a quarter of the memory | by hand · library |
-| `15-speculative-decoding` | A quick helper guesses, the big model checks | by hand · library |
-| `16-measuring-language-models` | A fair exam for a model | by hand · library |
+| `08-running-a-very-big-model` | The same questions for a model that fills several graphics chips | library |
+| `09-instruction-tuning` | From finishing sentences to answering questions | library |
+| `10-low-rank-adaptation` | A small add-on instead of a new model | by hand · library |
+| `11-learning-from-preferences` | Which of two answers do people like better | library |
+| `12-direct-preference-training` | The same without a separate judge | by hand · library |
+| `13-reasoning-models` | Thinking before answering, and rewards for right answers | library |
+| `14-distillation` | A big teacher and a small pupil | by hand · library |
+| `15-quantisation` | The same model in a quarter of the memory | by hand · library |
+| `16-speculative-decoding` | A quick helper guesses, the big model checks | by hand · library |
+| `17-measuring-language-models` | A fair exam for a model | by hand · library |
 
 ### 12. Hearing, seeing and speaking
 
@@ -461,7 +485,8 @@ From a notebook to a service that people rely on. Folder `15-production/`.
 | `06-tracing-and-cost` | What did this answer cost | by hand · library |
 | `07-tests-for-ai` | A change that may not make things worse | library |
 | `08-training-on-many-machines` | How work is shared, shown on one computer | by hand · library |
-| `09-small-devices` | The same model on a phone-sized budget | library |
+| `09-serving-on-many-graphics-chips` | A thousand visitors and one very big model | library |
+| `10-small-devices` | The same model on a phone-sized budget | library |
 
 ### 16. Trust and safety
 
@@ -495,4 +520,4 @@ Larger projects that join the chapters. Folder `17-capstones/`.
 | | Python | Java |
 | --- | --- | --- |
 | Specification | ready | ready |
-| Topics finished | 0 of 157 | not started |
+| Topics finished | 0 of 159 | not started |
