@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **25 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **28 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -56,9 +56,9 @@ The rules are no longer written; they are found in examples.
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
 | 01-learning-from-examples-v1 | Training, validation and test data: an exam with unseen questions | by hand | planned |
-| 01-learning-from-examples-v2 | Training, validation and test data: an exam with unseen questions | with the usual library | planned |
-| 02-linear-regression-v1 | The price of a flat from its size | by hand | planned |
-| 02-linear-regression-v2 | The price of a flat from its size | with the usual library | planned |
+| [01-learning-from-examples-v2](04-machine-learning/01-learning-from-examples-v2/README.md) | Training, validation and test data: an exam with unseen questions | with the usual library | [story](04-machine-learning/01-learning-from-examples-v2/docs/explained.md) · [animation](04-machine-learning/01-learning-from-examples-v2/docs/animation.html) |
+| [02-linear-regression-v1](04-machine-learning/02-linear-regression-v1/README.md) | The price of a flat from its size | by hand | [story](04-machine-learning/02-linear-regression-v1/docs/explained.md) · [animation](04-machine-learning/02-linear-regression-v1/docs/animation.html) |
+| [02-linear-regression-v2](04-machine-learning/02-linear-regression-v2/README.md) | The price of a flat from its size | with the usual library | [story](04-machine-learning/02-linear-regression-v2/docs/explained.md) · [animation](04-machine-learning/02-linear-regression-v2/docs/animation.html) |
 | 03-overfitting-and-regularisation-v1 | A student who learns the answers by heart | by hand | planned |
 | 03-overfitting-and-regularisation-v2 | A student who learns the answers by heart | with the usual library | planned |
 | 04-logistic-regression-v1 | Will this customer leave | by hand | planned |

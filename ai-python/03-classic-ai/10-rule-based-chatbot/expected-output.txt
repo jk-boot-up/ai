@@ -1,0 +1,34 @@
+A good listener
+  person:   I am sad today.
+  listener: How long have you been sad today?
+  person:   My boss does not like me.
+  listener: Tell me more about your boss does not like you.
+  person:   Because I am always late.
+  listener: Is that the real reason?
+
+The trick: a pattern with a blank
+  the pattern: I am *
+  the sentence: I am sad today; the star is: sad today
+  the answer: How long have you been {}?
+
+Turning the words round
+  angry with my brother -> angry with your brother
+  afraid that you leave me -> afraid that I leave you
+
+When nothing fits
+  person:   The weather was nice.
+  listener: I see. Please go on.
+  person:   Yesterday it rained.
+  listener: That is interesting. Can you say more?
+
+When several patterns fit
+  person:   I am tired of my computer.
+  listener: Do machines worry you?
+
+Nobody is at home
+  person:   I am a glass of water.
+  listener: Do you like being a glass of water?
+  person:   I am not sad.
+  listener: How long have you been not sad?
+  person:   My name is Eve. What is my name?
+  listener: Tell me more about your name is Eve What is your name.
