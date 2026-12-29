@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 433 216" width="433" height="216" role="img"><rect width="433" height="216" rx="12" fill="#0f172a"/><rect x="24" y="24" width="73" height="44" rx="5" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="60.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#94a3b8">apple</text>
+<line x1="99" y1="46" x2="131" y2="46" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="131,46 118,39.5 118,52.5" style="fill:#94a3b8"/>
+<rect x="133" y="24" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="188" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">150</text>
+<line x1="245" y1="46" x2="277" y2="46" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="277,46 264,39.5 264,52.5" style="fill:#94a3b8"/>
+<rect x="279" y="24" width="110" height="44" rx="8" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="334" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#fbbf24">100</text>
+<rect x="24" y="80" width="73" height="44" rx="5" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="60.5" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#94a3b8">bread</text>
+<line x1="99" y1="102" x2="131" y2="102" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="131,102 118,95.5 118,108.5" style="fill:#94a3b8"/>
+<rect x="133" y="80" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="188" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">200</text>
+<line x1="245" y1="102" x2="277" y2="102" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="277,102 264,95.5 264,108.5" style="fill:#94a3b8"/>
+<rect x="279" y="80" width="110" height="44" rx="8" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="334" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#fbbf24">400</text>
+<rect x="24" y="136" width="73" height="44" rx="5" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="60.5" y="158" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#94a3b8">milk</text>
+<line x1="99" y1="158" x2="131" y2="158" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="131,158 118,151.5 118,164.5" style="fill:#94a3b8"/>
+<rect x="133" y="136" width="110" height="44" rx="8" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="188" y="158" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:18px;font-weight:400;fill:#e2e8f0">120</text></svg>

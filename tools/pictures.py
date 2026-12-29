@@ -231,7 +231,6 @@ def _tree_layout(node, depth, pos, out, wide=False):
         ri = _tree_layout(right, depth + 1, pos, out) if right is not None else None
         out[me]["kids"] = [k for k in (li, ri) if k is not None]
         return me
-    first = len(out)
     kid_ids = [_tree_layout(k, depth + 1, pos, out) for k in kids]
     me = len(out)
     xs = [out[k]["x"] for k in kid_ids]

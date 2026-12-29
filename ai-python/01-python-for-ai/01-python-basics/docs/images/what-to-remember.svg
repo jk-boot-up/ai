@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 689 96" width="689" height="96" role="img"><rect width="689" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="93" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="70.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">text</text>
+<rect x="161" y="24" width="93" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="207.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">data</text>
+<line x1="119" y1="48" x2="158" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="158,48 145,41.5 145,54.5" style="fill:#94a3b8"/>
+<rect x="298" y="24" width="93" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="344.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">check</text>
+<line x1="256" y1="48" x2="295" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="295,48 282,41.5 282,54.5" style="fill:#94a3b8"/>
+<rect x="435" y="24" width="93" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="481.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">add up</text>
+<line x1="393" y1="48" x2="432" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="432,48 419,41.5 419,54.5" style="fill:#94a3b8"/>
+<rect x="572" y="24" width="93" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="618.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">answer</text>
+<line x1="530" y1="48" x2="569" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="569,48 556,41.5 556,54.5" style="fill:#94a3b8"/></svg>

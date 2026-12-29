@@ -180,9 +180,11 @@ def documents(pdir, m, text, memory, seconds):
     if getattr(m, "NOTE", None):
         out += [" ".join(m.NOTE.split()), ""]
     out += ["## The code", ""]
+    last = None
     for name in m.CODE:
         file, source = code_of(pdir, name)
-        out += ["From [%s](%s):" % (file, file), "", "```python", source, "```", ""]
+        out += (["From [%s](%s):" % (file, file), ""] if file != last else []) + ["```python", source, "```", ""]
+        last = file
     out += table(("File", "What is in it"), [("[%s](%s)" % (p.name, p.name), first_words(p)) for p in [*sources(pdir), pdir / "demo.py", *sorted(pdir.glob("test_*.py"))]]) + [""]
     out += ["## Common mistakes", "", *table(("The mistake", "What to do"), m.MISTAKES), ""]
     out += ["## When to use it, and when not", "", *["- **Yes:** " + t for t in m.USE], *["- **No:** " + t for t in m.AVOID], ""]
@@ -228,9 +230,24 @@ def scripts(pdir):
         path.chmod(0o755)
 
 
+DEMO_TEST = '''"""The demo has to print exactly what the documents and the animation quote."""
+
+import subprocess
+import sys
+from pathlib import Path
+
+
+def test_the_demo_prints_what_the_documents_quote():
+    here = Path(__file__).parent
+    done = subprocess.run([sys.executable, "demo.py"], cwd=here, capture_output=True, text=True, check=True)
+    assert done.stdout == (here / "expected-output.txt").read_text()
+'''
+
+
 def build(pdir):
     pdir = Path(pdir).resolve()
     scripts(pdir)
+    (pdir / "test_demo.py").write_text(DEMO_TEST)
     text, memory, seconds = run_demo(pdir)
     (pdir / "expected-output.txt").write_text(text)
     m = load_story(pdir)
