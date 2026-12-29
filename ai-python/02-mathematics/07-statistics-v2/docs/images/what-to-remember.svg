@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 982 96" width="982" height="96" role="img"><rect width="982" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="282" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="165" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">plan: how many?</text>
+<rect x="350" y="24" width="282" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="491" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">test</text>
+<line x1="308" y1="48" x2="347" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="347,48 334,41.5 334,54.5" style="fill:#94a3b8"/>
+<rect x="676" y="24" width="282" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="817" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">how sure, and how large?</text>
+<line x1="634" y1="48" x2="673" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="673,48 660,41.5 660,54.5" style="fill:#94a3b8"/></svg>

@@ -1,0 +1,23 @@
+The same question, one line of code
+    100 visitors each: difference +6, from -3.3 to +15.3, luck 29.3%
+    500 visitors each: difference +6, from +1.8 to +10.2, luck 0.6%
+  2,000 visitors each: difference +6, from +3.9 to +8.1, luck 0.0%
+
+How many visitors are needed
+  from 10% to 20%:     197 visitors for each page
+  from 10% to 16%:     490 visitors for each page
+  from 10% to 12%:   3,839 visitors for each page
+  from 10% to 11%:  14,749 visitors for each page
+
+Checking the plan
+  the pages really differ, 10% and 16%, 490 visitors each: noticed in 76% of 1,000 tests
+  the same with 100 visitors each: noticed in 18%
+  the pages are the same: a false alarm in 4%
+
+Comparing amounts of money
+  average basket: 39 and 49 euros, difference +10.5
+  from +3.7 to +17.2, luck 0.3%
+
+Certain is not important
+  a million visitors each: 10.0% and 10.1%, luck 1.9%
+  the difference is real, but only 1 buyer more in 1,000 visitors
