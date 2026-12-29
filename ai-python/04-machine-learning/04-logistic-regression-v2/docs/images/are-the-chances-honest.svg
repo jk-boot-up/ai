@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 516" width="748" height="516" role="img"><rect width="748" height="516" rx="12" fill="#0f172a"/><rect x="94" y="34" width="430" height="400" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="94" y1="34" x2="94" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="94" y="450" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="180" y1="34" x2="180" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="180" y="450" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">20</text>
+<line x1="266" y1="34" x2="266" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="266" y="450" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">40</text>
+<line x1="352" y1="34" x2="352" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="352" y="450" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">60</text>
+<line x1="438" y1="34" x2="438" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="438" y="450" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">80</text>
+<line x1="524" y1="34" x2="524" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="524" y="450" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">100</text>
+<line x1="94" y1="434" x2="524" y2="434" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="434" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="354" x2="524" y2="354" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="354" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">20</text>
+<line x1="94" y1="274" x2="524" y2="274" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="274" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">40</text>
+<line x1="94" y1="194" x2="524" y2="194" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="194" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">60</text>
+<line x1="94" y1="114" x2="524" y2="114" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="114" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">80</text>
+<line x1="94" y1="34" x2="524" y2="34" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="34" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">100</text>
+<polyline points="94,434 524,34" style="fill:none;stroke:#94a3b8;stroke-width:3;stroke-linejoin:round"/>
+<line x1="538" y1="48" x2="564" y2="48" style="stroke:#94a3b8;stroke-width:4"/>
+<text x="572" y="48" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">perfectly honest</text>
+<circle cx="124.1" cy="406" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="218.7" cy="330" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="309" cy="226" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="399.3" cy="158" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="489.6" cy="66" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="309" y="474" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">the model said, in percent</text>
+<text transform="translate(30 234) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">it happened, in percent</text></svg>

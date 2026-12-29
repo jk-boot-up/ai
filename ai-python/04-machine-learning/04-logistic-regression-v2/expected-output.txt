@@ -1,0 +1,23 @@
+Three things can happen
+  stays             34% of the customers
+  changes the plan  21% of the customers
+  leaves            45% of the customers
+
+One chance for each answer
+  6 complaints, 1 years, bill 40: stays 1%, changes the plan 0%, leaves 99%
+  1 complaints, 8 years, bill 65: stays 21%, changes the plan 78%, leaves 1%
+  0 complaints, 9 years, bill 30: stays 81%, changes the plan 18%, leaves 1%
+
+The chances add up to one
+  three numbers [-0.2, -0.2, 0.4] become [0.26, 0.27, 0.47]
+  the library says the same: True
+
+How good is it
+  right for 68% of 2,000 new customers; always "leaves": 44%
+
+Are the chances honest
+   716 customers with about 7%: 7% have left
+   296 customers with about 29%: 26% have left
+   219 customers with about 50%: 52% have left
+   248 customers with about 71%: 69% have left
+   521 customers with about 92%: 92% have left
