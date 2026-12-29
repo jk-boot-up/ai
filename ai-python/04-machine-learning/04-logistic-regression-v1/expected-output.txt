@@ -1,0 +1,33 @@
+Three hundred customers
+  1 complaints,  5.7 years: stayed
+  6 complaints,  7.6 years: left
+  2 complaints,  1.2 years: left
+  6 complaints,  4.5 years: left
+  173 of 300 have left
+
+From any number to a chance
+   -5 becomes 0.01
+   -1 becomes 0.27
+    0 becomes 0.50
+    1 becomes 0.73
+    5 becomes 0.99
+
+Learning
+  after    0 steps: average surprise 0.693
+  after   10 steps: average surprise 0.452
+  after  100 steps: average surprise 0.370
+  after 2999 steps: average surprise 0.368
+  each complaint +1.20, each year -0.51, start -0.16
+
+Three customers
+  5 complaints, 1 years: leaves with a chance of 100%
+  3 complaints, 5 years: leaves with a chance of 70%
+  0 complaints, 8 years: leaves with a chance of 1%
+
+How good is it
+  on 1,000 new customers: 83% right; always saying "leaves": 57%
+  of 321 customers with a chance above 90%, 95% have really left
+
+Whom to call
+  call everybody above 50%: 604 calls, 502 of 573 leavers reached
+  call everybody above 20%: 772 calls, 552 of 573 leavers reached

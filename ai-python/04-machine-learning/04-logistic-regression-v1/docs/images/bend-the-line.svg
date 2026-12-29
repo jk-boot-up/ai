@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 456" width="692" height="456" role="img"><rect width="692" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="140.667" y1="34" x2="140.667" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="140.667" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-5</text>
+<line x1="257.333" y1="34" x2="257.333" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="257.333" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-2.5</text>
+<line x1="374" y1="34" x2="374" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="374" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="490.667" y1="34" x2="490.667" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="490.667" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2.5</text>
+<line x1="607.333" y1="34" x2="607.333" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="607.333" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">5</text>
+<line x1="94" y1="374" x2="654" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="374" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="306" x2="654" y2="306" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="306" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0.2</text>
+<line x1="94" y1="238" x2="654" y2="238" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="238" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0.4</text>
+<line x1="94" y1="170" x2="654" y2="170" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="170" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0.6</text>
+<line x1="94" y1="102" x2="654" y2="102" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="102" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0.8</text>
+<line x1="94" y1="34" x2="654" y2="34" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="34" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">1</text>
+<polyline points="94,373.159 101,373.024 108,372.866 115,372.683 122,372.471 129,372.225 136,371.94 143,371.609 150,371.225 157,370.78 164,370.264 171,369.668 178,368.977 185,368.178 192,367.254 199,366.188 206,364.957 213,363.539 220,361.906 227,360.029 234,357.875 241,355.408 248,352.589 255,349.375 262,345.721 269,341.581 276,336.907 283,331.652 290,325.771 297,319.223 304,311.975 311,304.004 318,295.298 325,285.863 332,275.723 339,264.921 346,253.523 353,241.617 360,229.31 367,216.726 374,204 381,191.274 388,178.69 395,166.383 402,154.477 409,143.079 416,132.277 423,122.137 430,112.702 437,103.996 444,96.0247 451,88.777 458,82.2294 465,76.3481 472,71.0929 479,66.4188 486,62.2787 493,58.625 500,55.4109 507,52.5916 514,50.1248 521,47.971 528,46.0942 535,44.4614 542,43.043 549,41.8123 556,40.7457 563,39.8222 570,39.0232 577,38.3324 584,37.7356 591,37.2202 598,36.7753 605,36.3914 612,36.0603 619,35.7748 626,35.5287 633,35.3166 640,35.1338 647,34.9764 654,34.8407" style="fill:none;stroke:#38bdf8;stroke-width:3;stroke-linejoin:round"/>
+<circle cx="140.667" cy="371.724" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="327.333" cy="282.56" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="338.333" y="272.56" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">0.27</text>
+<circle cx="374" cy="204" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="385" y="194" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">0.50</text>
+<circle cx="420.667" cy="125.44" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="431.667" y="115.44" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">0.73</text>
+<circle cx="607.333" cy="36.2756" r="6" style="fill:#f87171;stroke:#1e293b;stroke-width:1.5"/>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">the sum of what speaks for leaving</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">chance to leave</text></svg>
