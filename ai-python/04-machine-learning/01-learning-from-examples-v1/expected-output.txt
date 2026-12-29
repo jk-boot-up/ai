@@ -1,0 +1,30 @@
+Two hundred apples
+  red  2.4, soft  5.4: bad
+  red  6.0, soft  6.3: good
+  red  0.1, soft  8.4: bad
+  red  2.3, soft 10.0: bad
+
+Three piles
+  to learn from: 120, to choose with: 40, for the exam: 40
+
+Two pupils learn
+  Memo knows 120 apples by heart
+  Ruth has found a rule: good if red is more than soft plus 1
+
+Asked about the apples they have learned from
+  Memo 100%, Ruth 86%
+
+Asked about new apples
+  Memo 65%, Ruth 90%
+
+The exam
+  Ruth was chosen; on apples that nobody has touched so far: 98%
+
+When the exam questions leak out
+  Memo has seen the exam before: 100%, and on 1,000 fresh apples 59%
+
+How many examples are enough
+    5 apples to learn from: Ruth gets 71%
+   20 apples to learn from: Ruth gets 84%
+  100 apples to learn from: Ruth gets 89%
+  500 apples to learn from: Ruth gets 90%

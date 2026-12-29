@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 96" width="478" height="96" role="img"><rect width="478" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="114" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="81" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">learning</text>
+<rect x="182" y="24" width="114" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="239" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">choosing</text>
+<line x1="140" y1="48" x2="179" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="179,48 166,41.5 166,54.5" style="fill:#94a3b8"/>
+<rect x="340" y="24" width="114" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="397" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">the exam</text>
+<line x1="298" y1="48" x2="337" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="337,48 324,41.5 324,54.5" style="fill:#94a3b8"/></svg>

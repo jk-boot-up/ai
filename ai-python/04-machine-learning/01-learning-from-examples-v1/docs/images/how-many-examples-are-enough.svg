@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 456" width="770" height="456" role="img"><rect width="770" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="94" y1="34" x2="94" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="94" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="309.385" y1="34" x2="309.385" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="309.385" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">200</text>
+<line x1="524.769" y1="34" x2="524.769" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="524.769" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">400</text>
+<line x1="94" y1="374" x2="654" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="374" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">60</text>
+<line x1="94" y1="289" x2="654" y2="289" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="289" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">70</text>
+<line x1="94" y1="204" x2="654" y2="204" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="204" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">80</text>
+<line x1="94" y1="119" x2="654" y2="119" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="119" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">90</text>
+<line x1="94" y1="34" x2="654" y2="34" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="34" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">100</text>
+<polyline points="99.3846,280.5 115.538,170 201.692,127.5 632.462,119" style="fill:none;stroke:#34d399;stroke-width:3;stroke-linejoin:round"/>
+<line x1="668" y1="48" x2="694" y2="48" style="stroke:#34d399;stroke-width:4"/>
+<text x="702" y="48" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#34d399">Ruth</text>
+<polyline points="94,119 654,119" style="fill:none;stroke:#94a3b8;stroke-width:3;stroke-linejoin:round"/>
+<circle cx="99.3846" cy="280.5" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="115.538" cy="170" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="201.692" cy="127.5" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="632.462" cy="119" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">apples to learn from</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">right answers in percent</text></svg>

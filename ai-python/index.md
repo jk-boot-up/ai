@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **35 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **42 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -55,7 +55,7 @@ The rules are no longer written; they are found in examples.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-learning-from-examples-v1 | Training, validation and test data: an exam with unseen questions | by hand | planned |
+| [01-learning-from-examples-v1](04-machine-learning/01-learning-from-examples-v1/README.md) | Training, validation and test data: an exam with unseen questions | by hand | [story](04-machine-learning/01-learning-from-examples-v1/docs/explained.md) · [animation](04-machine-learning/01-learning-from-examples-v1/docs/animation.html) |
 | [01-learning-from-examples-v2](04-machine-learning/01-learning-from-examples-v2/README.md) | Training, validation and test data: an exam with unseen questions | with the usual library | [story](04-machine-learning/01-learning-from-examples-v2/docs/explained.md) · [animation](04-machine-learning/01-learning-from-examples-v2/docs/animation.html) |
 | [02-linear-regression-v1](04-machine-learning/02-linear-regression-v1/README.md) | The price of a flat from its size | by hand | [story](04-machine-learning/02-linear-regression-v1/docs/explained.md) · [animation](04-machine-learning/02-linear-regression-v1/docs/animation.html) |
 | [02-linear-regression-v2](04-machine-learning/02-linear-regression-v2/README.md) | The price of a flat from its size | with the usual library | [story](04-machine-learning/02-linear-regression-v2/docs/explained.md) · [animation](04-machine-learning/02-linear-regression-v2/docs/animation.html) |
@@ -65,12 +65,12 @@ The rules are no longer written; they are found in examples.
 | [04-logistic-regression-v2](04-machine-learning/04-logistic-regression-v2/README.md) | Will this customer leave | with the usual library | [story](04-machine-learning/04-logistic-regression-v2/docs/explained.md) · [animation](04-machine-learning/04-logistic-regression-v2/docs/animation.html) |
 | [05-measuring-a-classifier-v1](04-machine-learning/05-measuring-a-classifier-v1/README.md) | A smoke alarm: missed fires against false alarms | by hand | [story](04-machine-learning/05-measuring-a-classifier-v1/docs/explained.md) · [animation](04-machine-learning/05-measuring-a-classifier-v1/docs/animation.html) |
 | [05-measuring-a-classifier-v2](04-machine-learning/05-measuring-a-classifier-v2/README.md) | A smoke alarm: missed fires against false alarms | with the usual library | [story](04-machine-learning/05-measuring-a-classifier-v2/docs/explained.md) · [animation](04-machine-learning/05-measuring-a-classifier-v2/docs/animation.html) |
-| 06-nearest-neighbours-v1 | Which fruit is this | by hand | planned |
-| 06-nearest-neighbours-v2 | Which fruit is this | with the usual library | planned |
-| 07-naive-bayes-v1 | Sorting out spam mail | by hand | planned |
-| 07-naive-bayes-v2 | Sorting out spam mail | with the usual library | planned |
-| 08-decision-tree-v1 | Should we play tennis today | by hand | planned |
-| 08-decision-tree-v2 | Should we play tennis today | with the usual library | planned |
+| [06-nearest-neighbours-v1](04-machine-learning/06-nearest-neighbours-v1/README.md) | Which fruit is this | by hand | [story](04-machine-learning/06-nearest-neighbours-v1/docs/explained.md) · [animation](04-machine-learning/06-nearest-neighbours-v1/docs/animation.html) |
+| [06-nearest-neighbours-v2](04-machine-learning/06-nearest-neighbours-v2/README.md) | Which fruit is this | with the usual library | [story](04-machine-learning/06-nearest-neighbours-v2/docs/explained.md) · [animation](04-machine-learning/06-nearest-neighbours-v2/docs/animation.html) |
+| [07-naive-bayes-v1](04-machine-learning/07-naive-bayes-v1/README.md) | Sorting out spam mail | by hand | [story](04-machine-learning/07-naive-bayes-v1/docs/explained.md) · [animation](04-machine-learning/07-naive-bayes-v1/docs/animation.html) |
+| [07-naive-bayes-v2](04-machine-learning/07-naive-bayes-v2/README.md) | Sorting out spam mail | with the usual library | [story](04-machine-learning/07-naive-bayes-v2/docs/explained.md) · [animation](04-machine-learning/07-naive-bayes-v2/docs/animation.html) |
+| [08-decision-tree-v1](04-machine-learning/08-decision-tree-v1/README.md) | Should we play tennis today | by hand | [story](04-machine-learning/08-decision-tree-v1/docs/explained.md) · [animation](04-machine-learning/08-decision-tree-v1/docs/animation.html) |
+| [08-decision-tree-v2](04-machine-learning/08-decision-tree-v2/README.md) | Should we play tennis today | with the usual library | [story](04-machine-learning/08-decision-tree-v2/docs/explained.md) · [animation](04-machine-learning/08-decision-tree-v2/docs/animation.html) |
 | 09-random-forest-v1 | Asking a crowd of advisers | by hand | planned |
 | 09-random-forest-v2 | Asking a crowd of advisers | with the usual library | planned |
 | 10-gradient-boosting-v1 | Each helper corrects the one before | by hand | planned |

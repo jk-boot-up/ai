@@ -233,6 +233,11 @@ it, and is never needed. This holds for every animation, and for every video mad
 
 - `README.md`: what it is, the example, how to run it, best, average and worst case, the code, common mistakes, when to use it and when not.
 - `docs/<name>-explained.md`: the story with a picture for each step. Also exercises with answers.
+- `docs/how-to-run.md`, `docs/how-to-run.html` and `docs/how-to-run.pdf`: **how to run this project, step by step**, for every project and every form of
+  it. All three say the same: what you need, getting the course, the setup, going to the folder, the demo and what it prints, the tests, the
+  animation, changing something, what to do when something goes wrong, and the commands for Windows. If a project needs more, such as a
+  model to download or a program to start, its own steps stand there too, with the size of the download. A project for a bigger machine says
+  what that machine needs, and what runs on a small one. One tool writes all three from one source, and the README links to them.
 - A video is made only when it is asked for. It uses the same story and follows the same rules for the ears. It lives in `video/`, next to `docs/` and not inside it.
 - Each course has an `index.md` with every project, in order, and what is ready.
 
@@ -254,7 +259,8 @@ it, and is never needed. This holds for every animation, and for every video mad
 4. Its narration is clear with the ears alone.
 5. Best, average and worst case are there: time, space and quality, against a very simple rival.
 6. Its animation has a voice for every step, the audio switch and the three themes.
-7. Its documents are written, sources and licences are named, the index links to it, and no link is broken.
+7. Its page about running it exists as Markdown, HTML and PDF, and its commands work.
+8. Its documents are written, sources and licences are named, the index links to it, and no link is broken.
 
 ## 14. All topics, in order
 
@@ -541,4 +547,4 @@ Larger projects that join the chapters. Folder `17-capstones/`.
 | | Python | Java |
 | --- | --- | --- |
 | Specification | ready | ready |
-| Topics finished | 28 of 159 | not started |
+| Topics finished | 32 of 159 | not started |
