@@ -1,0 +1,29 @@
+Digits with 64 numbers
+  1797 digits with 64 points; 3 points are always white
+
+How many numbers are enough
+  50% of the differences: 5 numbers
+  80% of the differences: 13 numbers
+  90% of the differences: 21 numbers
+  95% of the differences: 29 numbers
+
+A digit from a few numbers
+   2 numbers: each point is wrong by 2.5 of 16
+  10 numbers: each point is wrong by 1.5 of 16
+  20 numbers: each point is wrong by 0.9 of 16
+  40 numbers: each point is wrong by 0.3 of 16
+
+Reading digits from their shadow
+       2 numbers: 58% right
+      10 numbers: 89% right
+      20 numbers: 92% right
+  all 64 numbers: 93% right
+
+A map of the digits
+  the 0s are around (+2, -21)
+  the 1s are around (+5, +13)
+  the 4s are around (+22, +1)
+  the 6s are around (+16, -12)
+
+Washing off the noise
+  wrong by 4.0 with noise, by 2.6 after passing through 15 numbers

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 432" width="692" height="432" role="img"><rect width="692" height="432" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<circle cx="206" cy="335.364" r="9" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<text x="220" y="322.364" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#38bdf8">the 0s</text>
+<circle cx="254" cy="72.6364" r="9" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<text x="268" y="59.6364" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#fbbf24">the 1s</text>
+<circle cx="526" cy="165.364" r="9" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="540" y="152.364" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#34d399">the 4s</text>
+<circle cx="430" cy="265.818" r="9" style="fill:#a78bfa;stroke:#1e293b;stroke-width:1.5"/>
+<text x="444" y="252.818" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#a78bfa">the 6s</text></svg>
