@@ -1,0 +1,26 @@
+A photo with too many colours
+  107 rows, 160 columns, 9,371 different colours, 51,360 bytes
+
+A few pots of paint
+   2 colours: 19.0 of 255 wrong on average,  2,146 bytes
+   4 colours: 12.3 of 255 wrong on average,  4,292 bytes
+  16 colours:  6.1 of 255 wrong on average,  8,608 bytes
+  64 colours:  3.6 of 255 wrong on average, 13,032 bytes
+
+The customers of a shop
+  300 customers; the first: 16.4 visits a month, 7.0 for each visit
+
+How many groups
+  2 groups: silhouette 0.66
+  3 groups: silhouette 0.76
+  4 groups: silhouette 0.70
+  5 groups: silhouette 0.61
+  6 groups: silhouette 0.60
+
+The groups
+  99 customers: 16.3 visits a month, 6 for each visit, 96 a month
+  101 customers: 3.9 visits a month, 54 for each visit, 211 a month
+  100 customers: 1.5 visits a month, 160 for each visit, 246 a month
+
+Groups where there are none
+  300 random points still give 3 groups of [99, 99, 102], silhouette 0.38
