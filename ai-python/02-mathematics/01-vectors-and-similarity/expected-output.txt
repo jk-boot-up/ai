@@ -1,0 +1,31 @@
+A person becomes a list of numbers
+  Ann: action 4, love stories 1
+  Ben: action 2, love stories 0.5
+  Cleo: action 1, love stories 4
+  Dan: action -4, love stories -1
+
+The distance between two people
+  Ann and Ben: 2.1 apart
+  Ann and Cleo: 4.2 apart
+
+Multiply place by place, and add up
+  Ann and Ben: 4 * 2 + 1 * 0.5 = 8.5
+  Ann and Cleo: 4 * 1 + 1 * 4 = 8
+  Ann and Dan: 4 * -4 + 1 * -1 = -17
+
+Only the direction counts
+  the length of Ann is 4.12, and of Ben 2.06
+  Ann and Ben: 1.00
+  Ann and Cleo: 0.47
+  Ann and Dan: -1.00
+
+Who goes to the cinema with whom
+  Ann is most like Ben: 1.00
+  Ben is most like Ann: 1.00
+  Cleo is most like Ann: 0.47
+  Dan is most like Cleo: -0.47
+
+The same with many numbers
+  one person against 2,000, with 300 numbers each: the same results: True
+  all at once is more than ten times as fast: True
+  strangers with random tastes have almost nothing in common: at most 0.22
