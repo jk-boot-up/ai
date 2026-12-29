@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **11 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **14 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -36,10 +36,10 @@ Before machines learned, people wrote the rules and let the machine search.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-state-space-search | The way out of a maze | by hand | planned |
-| 02-a-star-search | The shortest drive between two towns | by hand | planned |
+| [01-state-space-search](03-classic-ai/01-state-space-search/README.md) | The way out of a maze | by hand | [story](03-classic-ai/01-state-space-search/docs/explained.md) · [animation](03-classic-ai/01-state-space-search/docs/animation.html) |
+| [02-a-star-search](03-classic-ai/02-a-star-search/README.md) | The shortest drive between two towns | by hand | [story](03-classic-ai/02-a-star-search/docs/explained.md) · [animation](03-classic-ai/02-a-star-search/docs/animation.html) |
 | 03-game-playing | Noughts and crosses that never loses | by hand | planned |
-| 04-local-search | A timetable with as few clashes as possible | by hand | planned |
+| [04-local-search](03-classic-ai/04-local-search/README.md) | A timetable with as few clashes as possible | by hand | [story](03-classic-ai/04-local-search/docs/explained.md) · [animation](03-classic-ai/04-local-search/docs/animation.html) |
 | 05-constraint-satisfaction | Colouring a map, and solving a sudoku | by hand | planned |
 | 06-logic-and-inference | A detective who draws conclusions | by hand | planned |
 | 07-expert-system | A mechanic's rules for a car that will not start | by hand | planned |

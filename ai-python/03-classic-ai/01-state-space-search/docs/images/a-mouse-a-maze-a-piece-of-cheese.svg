@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 342" width="482" height="342" role="img"><rect width="482" height="342" rx="12" fill="#0f172a"/><rect x="25" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="55" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">mouse</text>
+<rect x="87" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="149" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="211" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="273" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="335" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="397" y="25" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="67" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="87" y="67" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="117" y="87" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="149" y="67" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="179" y="87" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="211" y="67" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="273" y="67" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="303" y="87" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="335" y="67" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="365" y="87" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="397" y="67" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="109" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="87" y="109" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="117" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="149" y="109" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="211" y="109" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="273" y="109" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="335" y="109" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="365" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="397" y="109" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="151" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="87" y="151" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="117" y="171" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="149" y="151" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="211" y="151" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="241" y="171" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="273" y="151" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="335" y="151" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="365" y="171" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="397" y="151" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="193" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="87" y="193" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="149" y="193" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="211" y="193" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="241" y="213" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="273" y="193" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="335" y="193" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="397" y="193" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="235" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="87" y="235" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="117" y="255" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="149" y="235" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="179" y="255" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="211" y="235" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="241" y="255" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="273" y="235" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="335" y="235" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="365" y="255" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="397" y="235" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="277" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="87" y="277" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="149" y="277" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="211" y="277" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="273" y="277" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="335" y="277" width="60" height="40" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="365" y="297" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="397" y="277" width="60" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="427" y="297" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">cheese</text></svg>

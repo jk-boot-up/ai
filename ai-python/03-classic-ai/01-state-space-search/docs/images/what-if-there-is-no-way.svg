@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 152" width="344" height="152" role="img"><rect width="344" height="152" rx="12" fill="#0f172a"/><rect x="25" y="25" width="72" height="50" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="61" y="50" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">mouse</text>
+<rect x="99" y="25" width="72" height="50" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<rect x="173" y="25" width="72" height="50" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="209" y="50" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="247" y="25" width="72" height="50" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="77" width="72" height="50" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<rect x="99" y="77" width="72" height="50" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<rect x="173" y="77" width="72" height="50" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="209" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">wall</text>
+<rect x="247" y="77" width="72" height="50" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="283" y="102" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">cheese</text></svg>

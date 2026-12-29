@@ -1,0 +1,40 @@
+A maze with a mouse and some cheese
+  S . . . . . .
+  . # # . # # .
+  . # . . . # .
+  . # . # . # .
+  . . . # . . .
+  . # # # . # .
+  . . . . . # G
+  from the start, the mouse can go to 2 places
+
+Wide search: the oldest open place first
+  S o o o o o o
+  . # # . # # o
+  . # . . . # o
+  . # . # . # o
+  . . . # . . o
+  . # # # . # o
+  . . . . . # G
+  looked at 34 places, the way has 12 steps
+
+Deep search: the newest open place first
+  S . . . . . .
+  o # # . # # .
+  o # . . . # .
+  o # . # . # .
+  o . . # o o o
+  o # # # o # o
+  o o o o o # G
+  looked at 17 places, the way has 16 steps
+
+Why the mouse writes notes
+  the maze has 34 free places, and none is looked at more than once: True
+
+A maze without a way out
+  looked at 4 places, then none was left: the way is []
+
+How fast the choices grow
+  3 choices at each step,  5 steps: 243 different ways
+  3 choices at each step, 10 steps: 59,049 different ways
+  3 choices at each step, 20 steps: 3,486,784,401 different ways
