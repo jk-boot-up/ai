@@ -1,0 +1,28 @@
+Leaves in two numbers
+  60 leaves, such as 8.1 cm long and 4.5 cm wide
+
+Turn the lamp
+  only the length  spread 4.61
+  only the width   spread 1.27
+  half and half    spread 5.16
+  across           spread 0.16
+  the best one     spread 5.72, direction 0.89 length and 0.45 width
+
+One number in place of two
+  the first leaf becomes +0.09, and back again 8.3 by 4.1 cm
+  this one number holds 97.2% of the differences
+
+Five marks
+  direction A: 58.4%, together 58.4%
+  direction B: 36.0%, together 94.4%
+  direction C:  2.4%, together 96.7%
+  direction D:  1.8%, together 98.5%
+  direction E:  1.5%, together 100.0%
+
+What the directions mean
+  A: algebra +0.53, geometry +0.52, physics +0.52, poetry +0.30, history +0.31
+  B: algebra -0.27, geometry -0.25, physics -0.23, poetry +0.66, history +0.62
+
+Back from two numbers to five marks
+  a pupil: [55, 59, 51, 75, 61] becomes [54, 55, 56, 68, 68]
+  on average 2.4 points wrong
