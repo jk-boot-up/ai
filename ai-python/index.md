@@ -1,0 +1,363 @@
+# AI in Python: all projects
+
+In learning order. **4 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+
+## 1. Python for AI
+
+The tools, as far as this course needs them. Nothing is assumed except that you have programmed before.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| [01-python-basics](01-python-for-ai/01-python-basics/README.md) | A small shop's sales, read, added up and printed | one form | [story](01-python-for-ai/01-python-basics/docs/explained.md) · [animation](01-python-for-ai/01-python-basics/docs/animation.html) |
+| [02-arrays-with-numpy](01-python-for-ai/02-arrays-with-numpy/README.md) | A photo as a grid of numbers, made brighter and cropped | by hand | [story](01-python-for-ai/02-arrays-with-numpy/docs/explained.md) · [animation](01-python-for-ai/02-arrays-with-numpy/docs/animation.html) |
+| [03-tables-with-pandas-v1](01-python-for-ai/03-tables-with-pandas-v1/README.md) | A year of weather records, cleaned and grouped by month | by hand | [story](01-python-for-ai/03-tables-with-pandas-v1/docs/explained.md) · [animation](01-python-for-ai/03-tables-with-pandas-v1/docs/animation.html) |
+| [03-tables-with-pandas-v2](01-python-for-ai/03-tables-with-pandas-v2/README.md) | A year of weather records, cleaned and grouped by month | with the usual library | [story](01-python-for-ai/03-tables-with-pandas-v2/docs/explained.md) · [animation](01-python-for-ai/03-tables-with-pandas-v2/docs/animation.html) |
+| 04-charts | The same weather, as pictures that tell the truth and as ones that mislead | one form | planned |
+
+## 2. The mathematics
+
+Only what the later chapters use, always counted on a small example first.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-vectors-and-similarity | Which two friends like the same films | by hand | planned |
+| 02-matrices | A recipe book: ingredients for any number of guests | by hand | planned |
+| 03-slopes-and-gradients | Walking down a foggy hill to the valley | by hand | planned |
+| 04-gradient-descent | Finding the best price for lemonade | by hand | planned |
+| 05-probability | A doctor's test: how sure is a positive result | by hand | planned |
+| 06-distributions-and-sampling | How long will the bus take | by hand | planned |
+| 07-statistics-v1 | Is the new web page better, or was it luck | by hand | planned |
+| 07-statistics-v2 | Is the new web page better, or was it luck | with the usual library | planned |
+| 08-information-and-entropy | Guessing an animal with as few questions as possible | by hand | planned |
+
+## 3. Classic AI
+
+Before machines learned, people wrote the rules and let the machine search.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-state-space-search | The way out of a maze | by hand | planned |
+| 02-a-star-search | The shortest drive between two towns | by hand | planned |
+| 03-game-playing | Noughts and crosses that never loses | by hand | planned |
+| 04-local-search | A timetable with as few clashes as possible | by hand | planned |
+| 05-constraint-satisfaction | Colouring a map, and solving a sudoku | by hand | planned |
+| 06-logic-and-inference | A detective who draws conclusions | by hand | planned |
+| 07-expert-system | A mechanic's rules for a car that will not start | by hand | planned |
+| 08-planning | A robot that packs a suitcase | by hand | planned |
+| 09-knowledge-graph | Who is related to whom in a big family | by hand | planned |
+| 10-rule-based-chatbot | A listener that turns your words into questions | by hand | planned |
+| 11-genetic-algorithm | Packing a rucksack by evolution | by hand | planned |
+| 12-uncertain-reasoning | Did it rain, or was the sprinkler on | by hand | planned |
+
+## 4. Machine learning
+
+The rules are no longer written; they are found in examples.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-learning-from-examples-v1 | Training, validation and test data: an exam with unseen questions | by hand | planned |
+| 01-learning-from-examples-v2 | Training, validation and test data: an exam with unseen questions | with the usual library | planned |
+| 02-linear-regression-v1 | The price of a flat from its size | by hand | planned |
+| 02-linear-regression-v2 | The price of a flat from its size | with the usual library | planned |
+| 03-overfitting-and-regularisation-v1 | A student who learns the answers by heart | by hand | planned |
+| 03-overfitting-and-regularisation-v2 | A student who learns the answers by heart | with the usual library | planned |
+| 04-logistic-regression-v1 | Will this customer leave | by hand | planned |
+| 04-logistic-regression-v2 | Will this customer leave | with the usual library | planned |
+| 05-measuring-a-classifier-v1 | A smoke alarm: missed fires against false alarms | by hand | planned |
+| 05-measuring-a-classifier-v2 | A smoke alarm: missed fires against false alarms | with the usual library | planned |
+| 06-nearest-neighbours-v1 | Which fruit is this | by hand | planned |
+| 06-nearest-neighbours-v2 | Which fruit is this | with the usual library | planned |
+| 07-naive-bayes-v1 | Sorting out spam mail | by hand | planned |
+| 07-naive-bayes-v2 | Sorting out spam mail | with the usual library | planned |
+| 08-decision-tree-v1 | Should we play tennis today | by hand | planned |
+| 08-decision-tree-v2 | Should we play tennis today | with the usual library | planned |
+| 09-random-forest-v1 | Asking a crowd of advisers | by hand | planned |
+| 09-random-forest-v2 | Asking a crowd of advisers | with the usual library | planned |
+| 10-gradient-boosting-v1 | Each helper corrects the one before | by hand | planned |
+| 10-gradient-boosting-v2 | Each helper corrects the one before | with the usual library | planned |
+| 11-support-vector-machine-v1 | The widest street between two villages | by hand | planned |
+| 11-support-vector-machine-v2 | The widest street between two villages | with the usual library | planned |
+| 12-k-means-clustering-v1 | Grouping customers nobody has labelled | by hand | planned |
+| 12-k-means-clustering-v2 | Grouping customers nobody has labelled | with the usual library | planned |
+| 13-other-clustering-v1 | Finding hot spots of any shape on a city map | by hand | planned |
+| 13-other-clustering-v2 | Finding hot spots of any shape on a city map | with the usual library | planned |
+| 14-mixture-models-v1 | Two kinds of customers behind one curve | by hand | planned |
+| 14-mixture-models-v2 | Two kinds of customers behind one curve | with the usual library | planned |
+| 15-principal-components-v1 | A shadow that shows the most | by hand | planned |
+| 15-principal-components-v2 | A shadow that shows the most | with the usual library | planned |
+| 16-anomaly-detection-v1 | The odd payment on a card | by hand | planned |
+| 16-anomaly-detection-v2 | The odd payment on a card | with the usual library | planned |
+| 17-recommender-v1 | Films for people like you | by hand | planned |
+| 17-recommender-v2 | Films for people like you | with the usual library | planned |
+| 18-time-series-forecast-v1 | Ice cream sales next week | by hand | planned |
+| 18-time-series-forecast-v2 | Ice cream sales next week | with the usual library | planned |
+| 19-features-and-pipelines | From a messy table to a model that can be trusted | with the usual library | planned |
+| 20-model-selection-v1 | Choosing fairly between many models | by hand | planned |
+| 20-model-selection-v2 | Choosing fairly between many models | with the usual library | planned |
+
+## 5. Neural networks
+
+Many small, simple units that learn together.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-perceptron | One neuron that says yes or no | by hand | planned |
+| 02-multilayer-network | The puzzle one neuron cannot solve | by hand | planned |
+| 03-backpropagation | Who is to blame for the mistake | by hand | planned |
+| 04-automatic-gradients-v1 | A small engine that works out every slope by itself | by hand | planned |
+| 04-automatic-gradients-v2 | A small engine that works out every slope by itself | with the usual library | planned |
+| 05-activations-and-starting-values-v1 | Why some networks never begin to learn | by hand | planned |
+| 05-activations-and-starting-values-v2 | Why some networks never begin to learn | with the usual library | planned |
+| 06-optimisers-v1 | Different ways down the same hill | by hand | planned |
+| 06-optimisers-v2 | Different ways down the same hill | with the usual library | planned |
+| 07-training-loop-v1 | Reading handwritten digits | by hand | planned |
+| 07-training-loop-v2 | Reading handwritten digits | with the usual library | planned |
+| 08-dropout-and-normalisation-v1 | A team that does not depend on one player | by hand | planned |
+| 08-dropout-and-normalisation-v2 | A team that does not depend on one player | with the usual library | planned |
+| 09-deep-learning-framework | The same network with tensors on the graphics chip | with the usual library | planned |
+| 10-graph-network-v1 | Guessing interests from friendships | by hand | planned |
+| 10-graph-network-v2 | Guessing interests from friendships | with the usual library | planned |
+
+## 6. Seeing
+
+Networks that look at pictures.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-convolution-v1 | A small window that slides over a photo | by hand | planned |
+| 01-convolution-v2 | A small window that slides over a photo | with the usual library | planned |
+| 02-convolutional-network-v1 | Handwritten digits, much better | by hand | planned |
+| 02-convolutional-network-v2 | Handwritten digits, much better | with the usual library | planned |
+| 03-residual-network | A shortcut that makes very deep networks work | with the usual library | planned |
+| 04-transfer-learning | A model that already knows pictures learns your pets | with the usual library | planned |
+| 05-object-detection | Where are the cars in the street | with the usual library | planned |
+| 06-segmentation | Which pixels are road | with the usual library | planned |
+
+## 7. Words and sequences
+
+Language and other things that come in order, before the transformer.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-text-to-numbers-v1 | Which news article is about what | by hand | planned |
+| 01-text-to-numbers-v2 | Which news article is about what | with the usual library | planned |
+| 02-n-gram-language-model | A phone that guesses the next word | by hand | planned |
+| 03-word-embeddings-v1 | Words that are used alike lie close together | by hand | planned |
+| 03-word-embeddings-v2 | Words that are used alike lie close together | with the usual library | planned |
+| 04-recurrent-network-v1 | Reading a sentence with a memory | by hand | planned |
+| 04-recurrent-network-v2 | Reading a sentence with a memory | with the usual library | planned |
+| 05-long-short-term-memory-v1 | A memory that decides what to keep | by hand | planned |
+| 05-long-short-term-memory-v2 | A memory that decides what to keep | with the usual library | planned |
+| 06-sequence-to-sequence | Translating dates into one format | with the usual library | planned |
+| 07-attention-v1 | Looking back at the right word | by hand | planned |
+| 07-attention-v2 | Looking back at the right word | with the usual library | planned |
+
+## 8. Learning by trying
+
+No examples, only rewards.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-bandits | Which of three cafes is best | by hand | planned |
+| 02-value-iteration | A robot on a small grid with a hole | by hand | planned |
+| 03-q-learning | A taxi that learns its town | by hand | planned |
+| 04-deep-q-network | Balancing a pole | with the usual library | planned |
+| 05-policy-gradients-v1 | Learning the habit directly | by hand | planned |
+| 05-policy-gradients-v2 | Learning the habit directly | with the usual library | planned |
+| 06-actor-critic | A player and a coach | with the usual library | planned |
+| 07-tree-search-and-self-play-v1 | A game learned only by playing against itself | by hand | planned |
+| 07-tree-search-and-self-play-v2 | A game learned only by playing against itself | with the usual library | planned |
+
+## 9. Transformers
+
+The design behind today's models, built piece by piece.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-tokeniser-v1 | Cutting text into useful pieces | by hand | planned |
+| 01-tokeniser-v2 | Cutting text into useful pieces | with the usual library | planned |
+| 02-self-attention-v1 | Every word looks at every other word | by hand | planned |
+| 02-self-attention-v2 | Every word looks at every other word | with the usual library | planned |
+| 03-many-heads-v1 | Several readers, each looking for something else | by hand | planned |
+| 03-many-heads-v2 | Several readers, each looking for something else | with the usual library | planned |
+| 04-positions-v1 | The same words in another order | by hand | planned |
+| 04-positions-v2 | The same words in another order | with the usual library | planned |
+| 05-transformer-block-v1 | The brick that is stacked | by hand | planned |
+| 05-transformer-block-v2 | The brick that is stacked | with the usual library | planned |
+| 06-encoder-model | Filling in the missing word | with the usual library | planned |
+| 07-decoder-model-v1 | A tiny model that writes short stories | by hand | planned |
+| 07-decoder-model-v2 | A tiny model that writes short stories | with the usual library | planned |
+| 08-choosing-the-next-word-v1 | Careful or adventurous writing | by hand | planned |
+| 08-choosing-the-next-word-v2 | Careful or adventurous writing | with the usual library | planned |
+| 09-remembering-earlier-work-v1 | Why the second word comes faster than the first | by hand | planned |
+| 09-remembering-earlier-work-v2 | Why the second word comes faster than the first | with the usual library | planned |
+| 10-vision-transformer | A picture read as a row of tiles | with the usual library | planned |
+
+## 10. Making pictures
+
+Models that create something new.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-autoencoder-v1 | Squeezing a digit through a narrow door | by hand | planned |
+| 01-autoencoder-v2 | Squeezing a digit through a narrow door | with the usual library | planned |
+| 02-variational-autoencoder | Digits that nobody ever wrote | with the usual library | planned |
+| 03-adversarial-network | A forger against an expert | with the usual library | planned |
+| 04-diffusion-v1 | Taking noise away, a little at a time | by hand | planned |
+| 04-diffusion-v2 | Taking noise away, a little at a time | with the usual library | planned |
+| 05-flow-matching | The straight way from noise to a picture | with the usual library | planned |
+| 06-pictures-from-words | Telling the model what to draw | with the usual library | planned |
+
+## 11. Large language models
+
+How a big model is made, from raw text to one that reasons.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-training-data-v1 | Cleaning a pile of web pages | by hand | planned |
+| 01-training-data-v2 | Cleaning a pile of web pages | with the usual library | planned |
+| 02-pretraining | A small model trained from nothing on this computer | with the usual library | planned |
+| 03-scaling-laws-v1 | Bigger model or more text | by hand | planned |
+| 03-scaling-laws-v2 | Bigger model or more text | with the usual library | planned |
+| 04-mixture-of-experts-v1 | Only the right specialists answer | by hand | planned |
+| 04-mixture-of-experts-v2 | Only the right specialists answer | with the usual library | planned |
+| 05-long-texts-v1 | Reading a whole book at once | by hand | planned |
+| 05-long-texts-v2 | Reading a whole book at once | with the usual library | planned |
+| 06-state-space-models-v1 | A reader that needs no looking back | by hand | planned |
+| 06-state-space-models-v2 | A reader that needs no looking back | with the usual library | planned |
+| 07-running-an-open-model | A real model on this computer, without the internet | with the usual library | planned |
+| 08-running-a-very-big-model | The same questions for a model that fills several graphics chips | with the usual library | planned |
+| 09-instruction-tuning | From finishing sentences to answering questions | with the usual library | planned |
+| 10-low-rank-adaptation-v1 | A small add-on instead of a new model | by hand | planned |
+| 10-low-rank-adaptation-v2 | A small add-on instead of a new model | with the usual library | planned |
+| 11-learning-from-preferences | Which of two answers do people like better | with the usual library | planned |
+| 12-direct-preference-training-v1 | The same without a separate judge | by hand | planned |
+| 12-direct-preference-training-v2 | The same without a separate judge | with the usual library | planned |
+| 13-reasoning-models | Thinking before answering, and rewards for right answers | with the usual library | planned |
+| 14-distillation-v1 | A big teacher and a small pupil | by hand | planned |
+| 14-distillation-v2 | A big teacher and a small pupil | with the usual library | planned |
+| 15-quantisation-v1 | The same model in a quarter of the memory | by hand | planned |
+| 15-quantisation-v2 | The same model in a quarter of the memory | with the usual library | planned |
+| 16-speculative-decoding-v1 | A quick helper guesses, the big model checks | by hand | planned |
+| 16-speculative-decoding-v2 | A quick helper guesses, the big model checks | with the usual library | planned |
+| 17-measuring-language-models-v1 | A fair exam for a model | by hand | planned |
+| 17-measuring-language-models-v2 | A fair exam for a model | with the usual library | planned |
+
+## 12. Hearing, seeing and speaking
+
+One model for text, pictures, sound and video.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-pictures-and-words-together | Searching photos with a sentence | with the usual library | planned |
+| 02-vision-language-model | Asking questions about a receipt | with the usual library | planned |
+| 03-speech-recognition | Writing down a voice message | with the usual library | planned |
+| 04-speech-synthesis | Reading a story aloud | with the usual library | planned |
+| 05-video-and-world-models | Guessing what happens next in a small world | with the usual library | planned |
+
+## 13. Building with models
+
+What an AI programmer does every day.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-calling-a-model | One program for local models and for paid services | with the usual library | planned |
+| 02-prompts | The same question, asked badly and well | with the usual library | planned |
+| 03-structured-answers | An invoice turned into clean data | with the usual library | planned |
+| 04-embedding-search-v1 | Finding a recipe by meaning | by hand | planned |
+| 04-embedding-search-v2 | Finding a recipe by meaning | with the usual library | planned |
+| 05-vector-index-v1 | Finding it among a million, without looking at all | by hand | planned |
+| 05-vector-index-v2 | Finding it among a million, without looking at all | with the usual library | planned |
+| 06-splitting-documents-v1 | Cutting a manual into pieces that make sense | by hand | planned |
+| 06-splitting-documents-v2 | Cutting a manual into pieces that make sense | with the usual library | planned |
+| 07-answers-from-documents-v1 | A help desk that quotes its source | by hand | planned |
+| 07-answers-from-documents-v2 | A help desk that quotes its source | with the usual library | planned |
+| 08-better-retrieval-v1 | Two kinds of search, and a second look at the results | by hand | planned |
+| 08-better-retrieval-v2 | Two kinds of search, and a second look at the results | with the usual library | planned |
+| 09-graph-retrieval | Questions that need several documents | with the usual library | planned |
+| 10-context-engineering | What to put in front of the model, and what to leave out | with the usual library | planned |
+| 11-evaluation-v1 | Knowing whether a change made it better | by hand | planned |
+| 11-evaluation-v2 | Knowing whether a change made it better | with the usual library | planned |
+| 12-saving-calls-v1 | Not paying twice for the same question | by hand | planned |
+| 12-saving-calls-v2 | Not paying twice for the same question | with the usual library | planned |
+| 13-fine-tune-or-retrieve | The same task, solved three ways and compared | with the usual library | planned |
+
+## 14. Agents
+
+Models that use tools and work towards a goal.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-tool-use-v1 | A model that can use a calculator and a calendar | by hand | planned |
+| 01-tool-use-v2 | A model that can use a calculator and a calendar | with the usual library | planned |
+| 02-agent-loop-v1 | Think, act, look at the result | by hand | planned |
+| 02-agent-loop-v2 | Think, act, look at the result | with the usual library | planned |
+| 03-agent-memory-v1 | An assistant that remembers last week | by hand | planned |
+| 03-agent-memory-v2 | An assistant that remembers last week | with the usual library | planned |
+| 04-agent-planning | Planning a trip, and changing the plan | with the usual library | planned |
+| 05-tool-protocol-v1 | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | by hand | planned |
+| 05-tool-protocol-v2 | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | with the usual library | planned |
+| 06-agent-workflows-v1 | A process with fixed steps and a person who approves | by hand | planned |
+| 06-agent-workflows-v2 | A process with fixed steps and a person who approves | with the usual library | planned |
+| 07-several-agents | A writer, a checker and a coordinator | with the usual library | planned |
+| 08-coding-agent-v1 | Repairing a small program until its tests pass | by hand | planned |
+| 08-coding-agent-v2 | Repairing a small program until its tests pass | with the usual library | planned |
+| 09-computer-use | Filling in a form on a test page | with the usual library | planned |
+| 10-prompt-injection | A letter with hidden orders, and how to stay safe | with the usual library | planned |
+| 11-measuring-agents-v1 | Did it reach the goal, and what did it cost | by hand | planned |
+| 11-measuring-agents-v2 | Did it reach the goal, and what did it cost | with the usual library | planned |
+
+## 15. Running AI for real
+
+From a notebook to a service that people rely on.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-experiment-tracking-v1 | Which settings gave that good result | by hand | planned |
+| 01-experiment-tracking-v2 | Which settings gave that good result | with the usual library | planned |
+| 02-data-versions-and-checks-v1 | The day the data changed | by hand | planned |
+| 02-data-versions-and-checks-v2 | The day the data changed | with the usual library | planned |
+| 03-serving-a-model | A model behind a web address | with the usual library | planned |
+| 04-batching-and-streaming-v1 | Many visitors at the same time | by hand | planned |
+| 04-batching-and-streaming-v2 | Many visitors at the same time | with the usual library | planned |
+| 05-watching-a-model-v1 | Noticing that the world has changed | by hand | planned |
+| 05-watching-a-model-v2 | Noticing that the world has changed | with the usual library | planned |
+| 06-tracing-and-cost-v1 | What did this answer cost | by hand | planned |
+| 06-tracing-and-cost-v2 | What did this answer cost | with the usual library | planned |
+| 07-tests-for-ai | A change that may not make things worse | with the usual library | planned |
+| 08-training-on-many-machines-v1 | How work is shared, shown on one computer | by hand | planned |
+| 08-training-on-many-machines-v2 | How work is shared, shown on one computer | with the usual library | planned |
+| 09-serving-on-many-graphics-chips | A thousand visitors and one very big model | with the usual library | planned |
+| 10-small-devices | The same model on a phone-sized budget | with the usual library | planned |
+
+## 16. Trust and safety
+
+What can go wrong, how to measure it, and what to do.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-fairness-v1 | A loan model that treats two groups differently | by hand | planned |
+| 01-fairness-v2 | A loan model that treats two groups differently | with the usual library | planned |
+| 02-explaining-a-decision-v1 | Why was I turned down | by hand | planned |
+| 02-explaining-a-decision-v2 | Why was I turned down | with the usual library | planned |
+| 03-fooled-models-v1 | A panda that becomes something else | by hand | planned |
+| 03-fooled-models-v2 | A panda that becomes something else | with the usual library | planned |
+| 04-privacy-v1 | Learning from data without giving it away | by hand | planned |
+| 04-privacy-v2 | Learning from data without giving it away | with the usual library | planned |
+| 05-invented-answers | Noticing when a model makes things up | with the usual library | planned |
+| 06-looking-inside-v1 | What a single unit has learned | by hand | planned |
+| 06-looking-inside-v2 | What a single unit has learned | with the usual library | planned |
+| 07-red-teaming | Attacking your own assistant before others do | with the usual library | planned |
+| 08-rules-and-licences | What may be built, with whose data and models | one form | planned |
+
+## 17. Putting it together
+
+Larger projects that join the chapters.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-tiny-assistant-from-nothing | Tokeniser, training, tuning and chat, all your own | one form | planned |
+| 02-company-help-desk | Documents, retrieval, evaluation and service | one form | planned |
+| 03-research-agent | Finds, reads, compares and cites | one form | planned |
+| 04-voice-assistant | Hears, thinks, uses tools and speaks, all on this computer | one form | planned |
+| 05-game-master | Self-play, a language model and a picture maker in one game | one form | planned |

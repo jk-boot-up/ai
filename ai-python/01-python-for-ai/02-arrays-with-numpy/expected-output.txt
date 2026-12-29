@@ -1,0 +1,36 @@
+A photo is a grid of numbers
+   40  40  40  40  40  40
+   40  40 200 200 200  40
+   40  40 200 200 200  40
+   40  40  40  40  40  40
+  shape: 4 rows and 6 columns, so 24 numbers
+
+Brighter, all at once
+  100 100 100 100 100 100
+  100 100 255 255 255 100
+  100 100 255 255 255 100
+  100 100 100 100 100 100
+  the window had 200, and 200 + 60 is 260, but white is 255: 255
+
+Cutting out the window
+  200 200 200
+  200 200 200
+  shape: 2 rows and 3 columns
+  the cut shares its numbers with the photo: True
+
+A question for every dot
+    0   0   0   0   0   0
+    0   0   1   1   1   0
+    0   0   1   1   1   0
+    0   0   0   0   0   0
+  bright dots: 6 of 24, or 25%
+
+One answer for each row
+  the average of each row:    [40.0, 120.0, 120.0, 40.0]
+  the average of each column: [40.0, 40.0, 120.0, 120.0, 120.0, 40.0]
+  the second row, from 0 to 1: [0.0, 0.0, 1.0, 1.0, 1.0, 0.0]
+
+Why not a loop
+  a photo with 480,000 dots, the same result: True
+  all at once is more than ten times as fast: True
+  one dot takes 1 byte as a small number, and 8 bytes as a large one: 480,000 or 3,840,000 bytes
