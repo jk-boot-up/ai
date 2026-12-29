@@ -1,0 +1,23 @@
+Five thousand nights
+  113 nights with a fire, 4887 quiet ones
+
+The laziest alarm in the world
+  never rings found   0, missed 113, false alarms    0: right 98%, precision 0%, recall 0%
+
+Two better questions
+  limit 5     found 109, missed   4, false alarms  240: right 95%, precision 31%, recall 96%
+  of 349 alarms, 109 were real; of 113 fires, 109 were found
+
+More sensitive, or less
+  limit 3     found 113, missed   0, false alarms 1872: right 63%, precision 6%, recall 100%, both 0.11
+  limit 4     found 111, missed   2, false alarms  828: right 83%, precision 12%, recall 98%, both 0.21
+  limit 5     found 109, missed   4, false alarms  240: right 95%, precision 31%, recall 96%, both 0.47
+  limit 6     found  91, missed  22, false alarms   51: right 99%, precision 64%, recall 81%, both 0.71
+  limit 7     found  64, missed  49, false alarms    9: right 99%, precision 88%, recall 57%, both 0.69
+
+What does a mistake cost
+  a missed fire is as bad as   20 false alarms: limit 5, 4 missed, 240 false alarms
+  a missed fire is as bad as 1000 false alarms: limit 3.1, 0 missed, 1750 false alarms
+
+One number for all limits
+  this alarm: 0.99; an alarm that guesses: 0.50; a perfect one: 1.00
