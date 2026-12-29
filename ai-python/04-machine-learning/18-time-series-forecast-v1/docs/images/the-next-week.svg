@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 432" width="692" height="432" role="img"><rect width="692" height="432" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="119.455" y1="34" x2="119.455" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="119.455" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Mon</text>
+<line x1="204.303" y1="34" x2="204.303" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="204.303" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Tue</text>
+<line x1="289.152" y1="34" x2="289.152" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="289.152" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Wed</text>
+<line x1="374" y1="34" x2="374" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="374" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Thu</text>
+<line x1="458.848" y1="34" x2="458.848" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="458.848" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Fri</text>
+<line x1="543.697" y1="34" x2="543.697" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="543.697" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Sat</text>
+<line x1="628.545" y1="34" x2="628.545" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="628.545" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">Sun</text>
+<line x1="94" y1="358.545" x2="654" y2="358.545" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="358.545" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">175</text>
+<line x1="94" y1="281.273" x2="654" y2="281.273" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="281.273" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">200</text>
+<line x1="94" y1="204" x2="654" y2="204" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="204" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">225</text>
+<line x1="94" y1="126.727" x2="654" y2="126.727" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="126.727" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">250</text>
+<line x1="94" y1="49.4545" x2="654" y2="49.4545" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="49.4545" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">275</text>
+<polyline points="119.455,309.091 204.303,278.182 289.152,210.182 374,259.636 458.848,145.273 543.697,89.6364 628.545,129.818" style="fill:none;stroke:#38bdf8;stroke-width:3;stroke-linejoin:round"/>
+<polyline points="119.455,278.924 204.303,263.941 289.152,221.615 374,198.145 458.848,152.711 543.697,82.7576 628.545,134.455" style="fill:none;stroke:#34d399;stroke-width:3;stroke-linejoin:round"/>
+<circle cx="119.455" cy="309.091" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="204.303" cy="278.182" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="289.152" cy="210.182" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="374" cy="259.636" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="458.848" cy="145.273" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="543.697" cy="89.6364" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="628.545" cy="129.818" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="119.455" cy="278.924" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="204.303" cy="263.941" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="289.152" cy="221.615" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="374" cy="198.145" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="458.848" cy="152.711" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="543.697" cy="82.7576" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="628.545" cy="134.455" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="552.182" y="58.7273" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;fill:#34d399">forecast</text>
+<text x="374" y="284.364" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;fill:#38bdf8">really</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">ice creams</text></svg>
