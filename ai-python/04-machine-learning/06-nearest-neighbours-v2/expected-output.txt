@@ -1,0 +1,33 @@
+Handwritten digits
+  1,257 known pictures, 540 new ones, 64 points each
+  ...++...
+  ...##...
+  ..+#....
+  ..####..
+  ..####+.
+  ..+#.+#.
+  ..+#+##.
+  ...+##..
+  this is a 6
+
+How many neighbours
+   1 neighbours: 98.3%
+   3 neighbours: 98.2%
+   5 neighbours: 98.4%
+   9 neighbours: 97.9%
+  25 neighbours: 96.5%
+  chosen: 5 neighbours, votes: distance
+
+The exam
+  98.1% right on new digits, 10 mistakes in 540
+  the first mistakes: a 2 taken for a 1, a 9 taken for a 3, a 8 taken for a 3
+
+Finding neighbours without looking at all of them
+    1,000 points on a map: about 53 distances for one question
+  100,000 points on a map: about 50 distances for one question
+
+When everything is far away
+     2 numbers for each thing: the nearest is 1% as far as the farthest
+    10 numbers for each thing: the nearest is 23% as far as the farthest
+   100 numbers for each thing: the nearest is 68% as far as the farthest
+  1000 numbers for each thing: the nearest is 89% as far as the farthest
