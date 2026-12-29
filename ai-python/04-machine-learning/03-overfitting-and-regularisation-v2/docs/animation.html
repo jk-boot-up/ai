@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overfitting and Regularisation with scikit-learn, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Overfitting and Regularisation with scikit-learn</h1><p class="sub">Thirty facts about each customer, and only three matter. Two kinds of price deal with the rest in different ways.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "Too many facts", "say": "A shop wants to know how much each customer will spend. It has collected thirty facts about everybody: the income, the number of children, the distance to the shop, but also the shoe size, the favourite colour, and the last digit of the telephone number. Only the first three matter. But the shop does not know that. And it has only fifty customers to learn from. What can go wrong? With thirty facts and fifty people, there is always some useless fact that fits by accident.", "caption": "thirty facts, but only fifty customers", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 736 96\" width=\"736\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"200\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"124\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">3 facts that matter<\/text>\n<rect x=\"268\" y=\"24\" width=\"200\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"368\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-f87171, #f87171)\">27 that do not<\/text>\n<line x1=\"226\" y1=\"48\" x2=\"265\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"265,48 252,41.5 252,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"512\" y=\"24\" width=\"200\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"612\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">50 customers<\/text>\n<line x1=\"470\" y1=\"48\" x2=\"509\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"509,48 496,41.5 496,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["income, children, distance, and 27 facts that have nothing to do with it"]}, {"title": "The gullible model", "say": "We let a plain linear model learn from all of it. On its fifty customers, it is wrong by less than nine euros. Wonderful! Then a thousand new customers come in, and it is wrong by twenty-two. What has happened? By pure chance, people with a certain last digit had spent a bit more, and the model believed that this means something. It is the student who learns the printing mistakes. No bends were needed for that. Too many columns are quite enough.", "caption": "good on the old ones, bad on the new ones", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 634 164\" width=\"634\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">how wrong the plain model is<\/text>\n<text x=\"170.5\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">known customers<\/text>\n<rect x=\"180.5\" y=\"60\" width=\"123.964\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-fbbf24, #fbbf24);fill-opacity:.85\"/>\n<text x=\"313.464\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">8.6 euros<\/text>\n<text x=\"170.5\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">new customers<\/text>\n<rect x=\"180.5\" y=\"100\" width=\"320\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"509.5\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">22.2 euros<\/text><\/svg>", "printed": ["none   known customers  8.6, new customers 22.2", "ridge  known customers 11.0, new customers 21.8", "lasso  known customers 12.6, new customers 18.6"]}, {"title": "Two ways to charge a price", "say": "We know the cure already: large numbers must cost something. But there are two ways to charge. Think of a suitcase on a flight. In the first way, you pay more and more for each kilo of a heavy piece. So you take a little out of everything, but every piece stays in. This is called ridge. In the other way, every kilo costs the same, even the very first one. So you ask of every small thing: is it worth it at all? And many stay at home. This is called the lasso.", "caption": "two kinds of price", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 498 136\" width=\"498\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"84\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">ridge<\/text>\n<rect x=\"95\" y=\"25\" width=\"188\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"189\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">all smaller<\/text>\n<rect x=\"285\" y=\"25\" width=\"188\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"379\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">none is zero<\/text>\n<text x=\"84\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">lasso<\/text>\n<rect x=\"95\" y=\"69\" width=\"188\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"189\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">the small ones go<\/text>\n<rect x=\"285\" y=\"69\" width=\"188\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"379\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">exactly zero<\/text><\/svg>", "printed": ["none   known points 0.90, new points 5.22, numbers in use 11 of 11", "ridge  known points 1.02, new points 1.22, numbers in use 11 of 11", "lasso  known points 1.03, new points 1.21, numbers in use  6 of 11"]}, {"title": "The lasso clears up", "say": "Now both go to work. Ridge keeps all thirty facts, only a bit weaker. On new customers, it is hardly better than the plain model here. The lasso throws twenty-five facts away. Only five are left, and the three that matter are among them. On new customers, it is wrong by less than nineteen euros, clearly less than the others. And it gives you something extra: a short list. You can go to your boss and say that you no longer need to ask people for their shoe size.", "caption": "facts that are still in use", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 521 168\" width=\"521\" height=\"168\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"75.5\" y=\"39\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">plain<\/text>\n<rect x=\"85.5\" y=\"24\" width=\"320\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"414.5\" y=\"39\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">30 facts<\/text>\n<text x=\"75.5\" y=\"79\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">ridge<\/text>\n<rect x=\"85.5\" y=\"64\" width=\"320\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-fbbf24, #fbbf24);fill-opacity:.85\"/>\n<text x=\"414.5\" y=\"79\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">30 facts<\/text>\n<text x=\"75.5\" y=\"119\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">lasso<\/text>\n<rect x=\"85.5\" y=\"104\" width=\"53.3333\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"147.833\" y=\"119\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">5 facts<\/text><\/svg>", "printed": ["none   uses 30 facts, 27 of them useless", "ridge  uses 30 facts, 27 of them useless", "lasso  uses  5 facts,  2 of them useless"]}, {"title": "Do not believe it blindly", "say": "Is the short list correct? Let us look. The strongest fact is the income, and that is right. But in place two there is a useless one, before the children and the distance! With only fifty customers, chance is strong, and even the lasso can be fooled. With two hundred, it puts the three true facts on top. So a short list is a hint, and not a proof. Test it with new customers before you throw anything away.", "caption": "one of the four does not belong here", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 561 244\" width=\"561\" height=\"244\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">how strong, no matter in which direction<\/text>\n<text x=\"151.5\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">income<\/text>\n<rect x=\"161.5\" y=\"60\" width=\"320\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"490.5\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">19.1<\/text>\n<text x=\"151.5\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">a useless one<\/text>\n<rect x=\"161.5\" y=\"100\" width=\"115.602\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"286.102\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">6.9<\/text>\n<text x=\"151.5\" y=\"155\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">children<\/text>\n<rect x=\"161.5\" y=\"140\" width=\"103.874\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"274.374\" y=\"155\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">6.2<\/text>\n<text x=\"151.5\" y=\"195\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">distance<\/text>\n<rect x=\"161.5\" y=\"180\" width=\"56.9634\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"227.463\" y=\"195\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">3.4<\/text><\/svg>", "printed": ["income      +19.1", "useless 15  -6.9", "children    +6.2", "distance    -3.4"]}, {"title": "What to remember", "say": "To sum up. Too many columns and too few examples lead a model astray, because some useless fact always fits by accident. A price on the numbers helps. Ridge makes all of them smaller, and keeps everything. The lasso throws the weak ones out, and leaves a short list. The library can find the right price by itself, with several exams. Bring all columns to the same scale first, or the price is not fair. And treat the short list as a hint, not as the truth.", "caption": "fewer facts, better answers", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 646 96\" width=\"646\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"170\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"109\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-f87171, #f87171)\">many facts<\/text>\n<rect x=\"238\" y=\"24\" width=\"170\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"323\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">a price<\/text>\n<line x1=\"196\" y1=\"48\" x2=\"235\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"235,48 222,41.5 222,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"452\" y=\"24\" width=\"170\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"537\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">a few that matter<\/text>\n<line x1=\"410\" y1=\"48\" x2=\"449\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"449,48 436,41.5 436,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["none   uses 30 facts, 27 of them useless", "ridge  uses 30 facts, 27 of them useless", "lasso  uses  5 facts,  2 of them useless"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const browserVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say);
+    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
+  clip.onended = finish; clip.onerror = browserVoice;
+  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); draw();
+</script>
+</body>
+</html>

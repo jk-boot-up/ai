@@ -1,0 +1,23 @@
+The temperature of a day, with three kinds of price
+  none   known points 0.90, new points 5.22, numbers in use 11 of 11
+  ridge  known points 1.02, new points 1.22, numbers in use 11 of 11
+  lasso  known points 1.03, new points 1.21, numbers in use  6 of 11
+
+Thirty facts about fifty customers
+  income, children, distance, and 27 facts that have nothing to do with it
+
+Who falls for the useless facts
+  none   known customers  8.6, new customers 22.2
+  ridge  known customers 11.0, new customers 21.8
+  lasso  known customers 12.6, new customers 18.6
+
+The lasso throws facts away
+  none   uses 30 facts, 27 of them useless
+  ridge  uses 30 facts, 27 of them useless
+  lasso  uses  5 facts,  2 of them useless
+
+The strongest facts of the lasso
+  income      +19.1
+  useless 15  -6.9
+  children    +6.2
+  distance    -3.4
