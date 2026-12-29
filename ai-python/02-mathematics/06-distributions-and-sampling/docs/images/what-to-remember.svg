@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 793 96" width="793" height="96" role="img"><rect width="793" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="219" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="133.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">one: a surprise</text>
+<rect x="287" y="24" width="219" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="396.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">many: a shape</text>
+<line x1="245" y1="48" x2="284" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="284,48 271,41.5 271,54.5" style="fill:#94a3b8"/>
+<rect x="550" y="24" width="219" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="659.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">mean and deviation</text>
+<line x1="508" y1="48" x2="547" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="547,48 534,41.5 534,54.5" style="fill:#94a3b8"/></svg>

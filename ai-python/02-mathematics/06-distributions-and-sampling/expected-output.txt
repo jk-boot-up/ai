@@ -1,0 +1,31 @@
+One trip says little
+  five trips, in minutes: 29, 31, 31, 28, 30
+
+Ten thousand trips have a shape
+  24 to 26 minutes: #                                 1.3%
+  26 to 28 minutes: #############                     12.5%
+  28 to 30 minutes: #################################### 35.9%
+  30 to 32 minutes: #################################### 35.6%
+  32 to 34 minutes: #############                     13.1%
+  34 to 36 minutes: ##                                1.5%
+  36 to 38 minutes:                                   0.0%
+
+Two numbers describe it
+  the mean is 30.0 minutes, the standard deviation 1.8
+  at most 1 deviation  from the mean: 68% of all trips
+  at most 2 deviations from the mean: 96% of all trips
+  at most 3 deviations from the mean: 100% of all trips
+
+When to leave the house
+  with 30 minutes, half of the time too late: 50%
+  with two deviations more, 34 minutes, late in 2.2% of all trips
+
+How many people to ask
+  the average of   1 answers is usually off by 1.84 minutes
+  the average of   4 answers is usually off by 0.91 minutes
+  the average of  16 answers is usually off by 0.46 minutes
+  the average of 100 answers is usually off by 0.18 minutes
+
+Drawing with different chances
+      10 days: {'sun': 8, 'clouds': 2, 'rain': 0}
+  10,000 days: {'sun': 6038, 'clouds': 2979, 'rain': 983}
