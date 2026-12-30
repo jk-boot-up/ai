@@ -1,0 +1,23 @@
+An exam with two choices
+  right: one day ben went to the town . in the town he
+  wrong: one day ben went to the town . in the town she
+
+The marks
+  small     5,152 weights: 71.5% right, surprise 0.44
+  middle   16,448 weights: 83.0% right, surprise 0.36
+  big     107,200 weights: 100.0% right, surprise 0.19
+
+What exactly can they do
+             animals     memory  she or he     things
+  small         100%        60%        90%        42%
+  middle        100%        71%       100%        65%
+  big           100%       100%       100%       100%
+
+Choosing is easier than writing
+  small   chooses  71% correctly, and writes   0% of its stories without a mistake
+  middle  chooses  83% correctly, and writes   3% of its stories without a mistake
+  big     chooses 100% correctly, and writes  90% of its stories without a mistake
+
+Is it only luck
+  middle against big with  20 questions: 80% and 100%, by pure luck in 12.5% of the cases
+  middle against big with 400 questions: 83% and 100%, by pure luck in 0.0% of the cases
