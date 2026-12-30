@@ -1,0 +1,21 @@
+One reader is not enough
+  the old man throws the red ball
+  one reader who wants three things at once gives each only 33%
+
+Three readers
+  the word before  the -> the, old -> the, man -> old, throws -> man, the -> throws, red -> the, ball -> red
+  the thing        the -> man, old -> man, man -> man, throws -> man, the -> ball, red -> ball, ball -> ball
+  the action       the -> throws, old -> throws, man -> throws, throws -> throws, the -> throws, red -> throws, ball -> throws
+
+One word, three views
+  red, the word before    0%   0%   0%   0% 100%   0%   0%
+  red, the thing          0%   0%  16%   0%   0%   0%  84%
+  red, the action         0%   0%   0% 100%   0%   0%   0%
+
+Cut into parts
+   1 heads of 48 numbers: 1 tables of shares, result (7, 48), 9,216 weights
+   4 heads of 12 numbers: 4 tables of shares, result (7, 48), 9,216 weights
+  12 heads of  4 numbers: 12 tables of shares, result (7, 48), 9,216 weights
+
+Mix at the end
+  without the last table, the parts stay apart; with it, each number comes from all heads: True
