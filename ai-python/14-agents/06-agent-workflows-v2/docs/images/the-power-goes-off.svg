@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 96" width="660" height="96" role="img"><rect width="660" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="120" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="84" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">read, saved</text>
+<rect x="188" y="24" width="120" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="248" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">checked, saved</text>
+<line x1="146" y1="48" x2="185" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="185,48 172,41.5 172,54.5" style="fill:#94a3b8"/>
+<rect x="352" y="24" width="120" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="412" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">paid</text>
+<line x1="310" y1="48" x2="349" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="349,48 336,41.5 336,54.5" style="fill:#94a3b8"/>
+<rect x="516" y="24" width="120" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="576" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">dark</text>
+<line x1="474" y1="48" x2="513" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="513,48 500,41.5 500,54.5" style="fill:#94a3b8"/></svg>

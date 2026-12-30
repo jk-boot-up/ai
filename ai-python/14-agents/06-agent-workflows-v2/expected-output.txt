@@ -1,0 +1,27 @@
+The power goes off
+  case A: 48 euros were paid, and then it went dark
+
+Go on where you were
+  after the restart: done so far: read, check; next: pay
+  the bank was asked 2 times, and has paid 1 time
+
+The model reads, the rules decide
+  Hi, I took the train to our customer in Lyon, it was 48 euros. The receipt is in the envelope.
+    train ticket, 48 euros, receipt attached -> paid
+  Two nights at the Hotel Astoria came to 310 euros, breakfast included. You will find the receipt attached.
+    Two nights at the Hotel Astoria, 310 euros, receipt attached -> a person decides
+  Sorry, I took a taxi for 25 euros on Tuesday, but I must have lost the receipt somewhere.
+    receipt, 25 euros, receipt missing -> asked for the receipt
+  We had lunch with the people from Porto, 62 euros for three of us. Receipt attached!
+    lunch, 62 euros, receipt attached -> paid
+  My old chair broke, so I bought a new one for 540 euros. The receipt is attached.
+    chair, 540 euros, receipt attached -> a person decides
+
+A person decides
+  case B: read, then check, then approved by Maria, then paid
+  case E: read, then check, then refused by Maria
+  paid in total: 420 euros
+
+Look back
+  case B has left 6 states behind
+  after reading, it said: 310 euros, next: check
