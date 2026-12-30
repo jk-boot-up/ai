@@ -1,0 +1,27 @@
+A speaker in the studio
+  150 recorded sentences, such as: not for small fish tom tom.
+  the story is not among them: mia sat at the lake. a small fish came near. ...
+
+Three questions for each letter
+  the mistake falls from 2.64 to 0.52
+  letter        m    i    a         s    a    t    .
+  how long      8   11   11    6    8   11    7   22   hundredths of a second
+  how high   1.08 1.06 1.04 1.01 0.99 0.96 0.94 0.91
+
+From the picture to the sound
+  after  0 corrections: the picture of the new sound is 0.60 away from the right one
+  after  5 corrections: the picture of the new sound is 0.28 away from the right one
+  after 40 corrections: the picture of the new sound is 0.12 away from the right one
+
+Read the story
+  24 words, 9.5 seconds, saved as story.wav with 0.15 MB
+  a machine recognises 32 of 32 vowels in it
+
+A question sounds different
+  tom ran home.  the o is at 121, and the a before at 133 waves a second
+  tom ran home?  the o is at 151, and the a before at 133 waves a second
+
+Another voice
+  as learned  1.4 seconds, the voice is at 131 waves a second
+  quicker     0.9 seconds, the voice is at 131 waves a second
+  higher      1.4 seconds, the voice is at 157 waves a second
