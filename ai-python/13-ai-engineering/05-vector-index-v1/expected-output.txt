@@ -1,0 +1,23 @@
+A million places
+  1,000,000 places with 32 numbers each, 128 MB
+  looking at all of them takes 32,000,000 multiplications for a single question
+
+Sorted into drawers
+  1,000 drawers, with 1,000 places each on average
+  the emptiest has 477, and the fullest 1,930
+
+Open only the nearest
+  8 drawers opened: 9,100 places looked at, in place of 1,000,000
+  8 of the 10 true neighbours found
+
+How many drawers
+  opened   found   looked at
+       1     76%        0.2%
+       4     88%        0.5%
+      16     96%        1.7%
+      64    100%        6.5%
+
+Something new arrives
+  100,000 new places, all of a kind that nobody has seen before
+  the fullest drawer now has 2,571
+  4 drawers opened: 61% found, 0.6% looked at
