@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 456" width="692" height="456" role="img"><rect width="692" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="183.6" y1="34" x2="183.6" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="183.6" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">4</text>
+<line x1="273.2" y1="34" x2="273.2" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="273.2" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">8</text>
+<line x1="631.6" y1="34" x2="631.6" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="631.6" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">24</text>
+<line x1="94" y1="374" x2="654" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="374" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="64.9091" x2="654" y2="64.9091" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="64.9091" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">200</text>
+<polyline points="183.6,360.091 273.2,64.9091 362.8,64.9091 452.4,64.9091 542,64.9091 631.6,64.9091" style="fill:none;stroke:#34d399;stroke-width:3;stroke-linejoin:round"/>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">thousand pushes</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">steps</text></svg>

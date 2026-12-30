@@ -1,0 +1,24 @@
+A pole on a cart
+  pushed at random, it stands for 20 steps
+  always against the side it leans to, 41 steps; at most 200 are possible
+
+A network in place of a table
+  the state [-0.041, -0.026, 0.03, 0.008] has never been there exactly like this
+  4,610 weights answer for all states
+
+It practises
+  after  4,000 pushes: 9 steps
+  after  8,000 pushes: 200 steps
+  after 12,000 pushes: 200 steps
+  after 16,000 pushes: 200 steps
+  after 20,000 pushes: 200 steps
+  after 24,000 pushes: 200 steps
+
+Without the two tricks
+  no memory     9, 9, 9
+  no calm copy  9, 9, 9
+
+What does it think
+  upright             push left 14, push right 14
+  leans to the right  push left 12, push right 13
+  falling fast        push left 3, push right 5
