@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **186 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **187 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -325,7 +325,7 @@ From a notebook to a service that people rely on.
 | [06-tracing-and-cost-v1](15-production/06-tracing-and-cost-v1/README.md) | What did this answer cost | by hand | [story](15-production/06-tracing-and-cost-v1/docs/explained.md) · [animation](15-production/06-tracing-and-cost-v1/docs/animation.html) |
 | 06-tracing-and-cost-v2 | What did this answer cost | with the usual library | planned |
 | 07-tests-for-ai | A change that may not make things worse | with the usual library | planned |
-| 08-training-on-many-machines-v1 | How work is shared, shown on one computer | by hand | planned |
+| [08-training-on-many-machines-v1](15-production/08-training-on-many-machines-v1/README.md) | How work is shared, shown on one computer | by hand | [story](15-production/08-training-on-many-machines-v1/docs/explained.md) · [animation](15-production/08-training-on-many-machines-v1/docs/animation.html) · needs a bigger machine |
 | 08-training-on-many-machines-v2 | How work is shared, shown on one computer | with the usual library | planned |
 | 09-serving-on-many-graphics-chips | A thousand visitors and one very big model | with the usual library | planned |
 | 10-small-devices | The same model on a phone-sized budget | with the usual library | planned |

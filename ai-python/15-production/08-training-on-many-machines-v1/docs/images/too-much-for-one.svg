@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 96" width="432" height="96" role="img"><rect width="432" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="170" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="109" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">one, for years</text>
+<rect x="238" y="24" width="170" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="323" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">many, for weeks</text>
+<line x1="196" y1="48" x2="235" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="235,48 222,41.5 222,54.5" style="fill:#94a3b8"/></svg>

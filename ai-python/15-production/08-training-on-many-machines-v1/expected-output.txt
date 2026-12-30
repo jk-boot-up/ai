@@ -1,0 +1,26 @@
+Too much for one
+  512 examples, and a model with 5,184 weights
+
+Everybody takes a part of the examples
+  4 workers with 128 examples each
+  the same result as alone: yes
+
+Who carries the most
+  workers   through a boss   in a ring
+        4           31,104       7,776
+        8           72,576       9,072
+       16          155,520       9,720
+  so many numbers travel over the busiest desk
+
+An assembly line
+  3 workers, each with one layer, the largest has 4,096 of 5,184 weights
+  the same result as alone: yes
+  131,072 numbers travel, the half-finished work
+
+Twice as many, twice as fast
+  workers   seconds for a step   times as fast
+        1                 1.00             1.0
+        2                 0.60             1.7
+        4                 0.40             2.5
+        8                 0.30             3.3
+       64                 0.21             4.7
