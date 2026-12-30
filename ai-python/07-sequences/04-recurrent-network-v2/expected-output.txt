@@ -1,0 +1,21 @@
+Flowers and stones
+  dahipa (flower), malachine (stone), dahleine (flower), serachia (stone), violeia (flower), basachon (stone)
+
+Different lengths
+  a handful of 32 names has 5 to 10 letters; filled up 320 places, really read 241
+
+It learns to sort
+  before: 53% of 328 unknown names right
+  after:  99% right
+  rosenia: stone, 60%
+  graniton: stone, 100%
+  violite: flower, 99%
+
+Letter by letter
+  b 11%, ba 29%, bas 100%, basa 100%, basal 100%, basali 100%, basalit 100%, basalite 100% (stone)
+
+It invents names
+  before: , rzoedg, lma, fgbhqjxuorszjmq
+  surprise 3.09 -> 0.63
+  after:  graalia, turrtzel, graniia, turpentel, malrtzial, grartzine, baspentia
+  30% of 200 invented names were not in the list
