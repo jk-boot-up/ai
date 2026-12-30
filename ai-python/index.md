@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **156 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **163 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -226,7 +226,7 @@ How a big model is made, from raw text to one that reasons.
 | [06-state-space-models-v1](11-language-models/06-state-space-models-v1/README.md) | A reader that needs no looking back | by hand | [story](11-language-models/06-state-space-models-v1/docs/explained.md) · [animation](11-language-models/06-state-space-models-v1/docs/animation.html) |
 | [06-state-space-models-v2](11-language-models/06-state-space-models-v2/README.md) | A reader that needs no looking back | with the usual library | [story](11-language-models/06-state-space-models-v2/docs/explained.md) · [animation](11-language-models/06-state-space-models-v2/docs/animation.html) |
 | 07-running-an-open-model | A real model on this computer, without the internet | with the usual library | planned |
-| 08-running-a-very-big-model | The same questions for a model that fills several graphics chips | with the usual library | planned |
+| [08-running-a-very-big-model](11-language-models/08-running-a-very-big-model/README.md) | The same questions for a model that fills several graphics chips | with the usual library | [story](11-language-models/08-running-a-very-big-model/docs/explained.md) · [animation](11-language-models/08-running-a-very-big-model/docs/animation.html) · needs a bigger machine |
 | [09-instruction-tuning](11-language-models/09-instruction-tuning/README.md) | From finishing sentences to answering questions | with the usual library | [story](11-language-models/09-instruction-tuning/docs/explained.md) · [animation](11-language-models/09-instruction-tuning/docs/animation.html) · needs a bigger machine |
 | [10-low-rank-adaptation-v1](11-language-models/10-low-rank-adaptation-v1/README.md) | A small add-on instead of a new model | by hand | [story](11-language-models/10-low-rank-adaptation-v1/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v1/docs/animation.html) |
 | [10-low-rank-adaptation-v2](11-language-models/10-low-rank-adaptation-v2/README.md) | A small add-on instead of a new model | with the usual library | [story](11-language-models/10-low-rank-adaptation-v2/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v2/docs/animation.html) · needs a bigger machine |
@@ -236,12 +236,12 @@ How a big model is made, from raw text to one that reasons.
 | [13-reasoning-models](11-language-models/13-reasoning-models/README.md) | Thinking before answering, and rewards for right answers | with the usual library | [story](11-language-models/13-reasoning-models/docs/explained.md) · [animation](11-language-models/13-reasoning-models/docs/animation.html) · needs a bigger machine |
 | [14-distillation-v1](11-language-models/14-distillation-v1/README.md) | A big teacher and a small pupil | by hand | [story](11-language-models/14-distillation-v1/docs/explained.md) · [animation](11-language-models/14-distillation-v1/docs/animation.html) |
 | [14-distillation-v2](11-language-models/14-distillation-v2/README.md) | A big teacher and a small pupil | with the usual library | [story](11-language-models/14-distillation-v2/docs/explained.md) · [animation](11-language-models/14-distillation-v2/docs/animation.html) · needs a bigger machine |
-| 15-quantisation-v1 | The same model in a quarter of the memory | by hand | planned |
-| 15-quantisation-v2 | The same model in a quarter of the memory | with the usual library | planned |
-| 16-speculative-decoding-v1 | A quick helper guesses, the big model checks | by hand | planned |
-| 16-speculative-decoding-v2 | A quick helper guesses, the big model checks | with the usual library | planned |
-| 17-measuring-language-models-v1 | A fair exam for a model | by hand | planned |
-| 17-measuring-language-models-v2 | A fair exam for a model | with the usual library | planned |
+| [15-quantisation-v1](11-language-models/15-quantisation-v1/README.md) | The same model in a quarter of the memory | by hand | [story](11-language-models/15-quantisation-v1/docs/explained.md) · [animation](11-language-models/15-quantisation-v1/docs/animation.html) |
+| [15-quantisation-v2](11-language-models/15-quantisation-v2/README.md) | The same model in a quarter of the memory | with the usual library | [story](11-language-models/15-quantisation-v2/docs/explained.md) · [animation](11-language-models/15-quantisation-v2/docs/animation.html) · needs a bigger machine |
+| [16-speculative-decoding-v1](11-language-models/16-speculative-decoding-v1/README.md) | A quick helper guesses, the big model checks | by hand | [story](11-language-models/16-speculative-decoding-v1/docs/explained.md) · [animation](11-language-models/16-speculative-decoding-v1/docs/animation.html) |
+| [16-speculative-decoding-v2](11-language-models/16-speculative-decoding-v2/README.md) | A quick helper guesses, the big model checks | with the usual library | [story](11-language-models/16-speculative-decoding-v2/docs/explained.md) · [animation](11-language-models/16-speculative-decoding-v2/docs/animation.html) · needs a bigger machine |
+| [17-measuring-language-models-v1](11-language-models/17-measuring-language-models-v1/README.md) | A fair exam for a model | by hand | [story](11-language-models/17-measuring-language-models-v1/docs/explained.md) · [animation](11-language-models/17-measuring-language-models-v1/docs/animation.html) |
+| [17-measuring-language-models-v2](11-language-models/17-measuring-language-models-v2/README.md) | A fair exam for a model | with the usual library | [story](11-language-models/17-measuring-language-models-v2/docs/explained.md) · [animation](11-language-models/17-measuring-language-models-v2/docs/animation.html) · needs a bigger machine |
 
 ## 12. Hearing, seeing and speaking
 

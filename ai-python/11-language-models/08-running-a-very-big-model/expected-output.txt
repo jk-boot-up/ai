@@ -1,0 +1,33 @@
+Does it fit
+  small                  8 billion weights: 16 bits     16 GB, 8 bits    8 GB, 4 bits    4 GB
+  big                   70 billion weights: 16 bits    140 GB, 8 bits   70 GB, 4 bits   35 GB
+  giant with experts   671 billion weights: 16 bits  1,342 GB, 8 bits  671 GB, 4 bits  336 GB
+
+What it has to remember
+  big,  1 people with   8,000 words each:     2.6 GB
+  big, 50 people with   8,000 words each:   131.1 GB
+  big, 50 people with 100,000 words each: 1,638.4 GB
+
+How many chips
+  small               16 bits, 50 people with 8,000 words:  1 chips with 80 GB each
+  big                 16 bits, 50 people with 8,000 words:  4 chips with 80 GB each
+  big                  4 bits, 50 people with 8,000 words:  4 chips with 80 GB each
+  giant with experts   8 bits, 50 people with 8,000 words: 16 chips with 80 GB each
+
+How fast
+  small, 4 bits, on a small computer: 18 words a second
+  big, 4 bits, there (if it fitted):  2
+  big, 16 bits, on 4 chips:           57
+  giant, 8 bits, on 16 chips:         at most 865
+
+A rehearsal
+  side by side on 4 chips: the same result True; each keeps 65,536 of 262,144 weights, and gets 1,536 numbers
+  one after the other:     the same result True; each keeps two of eight floors, and gets 192 numbers
+
+Nobody has to wait
+  in groups of 8            2,860 steps, 35% of the places are busy
+  whoever is free moves up  1,220 steps, 82% of the places are busy
+
+Start it for real
+  vllm serve meta-llama/Llama-3.3-70B-Instruct --tensor-parallel-size 4 --max-model-len 8000
+  needs: 4 graphics chips with 80 GB each, 256 GB of ordinary memory, 200 GB of disk space
