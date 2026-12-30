@@ -1,0 +1,25 @@
+Each group by itself
+  hill    70% of the good payers get a loan
+  valley  55% of the good payers get a loan
+  older   70% of the good payers get a loan
+  young   53% of the good payers get a loan
+
+Two things at once
+  hill, older    3,105 people, 73% of the good payers get a loan
+  hill, young    1,659 people, 65% of the good payers get a loan
+  valley, older  2,127 people, 66% of the good payers get a loan
+  valley, young  1,109 people, 36% of the good payers get a loan
+  the gap: 37%
+
+Three places to step in
+                               right   gap
+  nothing done                 70.2%   37%
+  better answers               72.4%   17%
+  while learning, 10% allowed  72.5%   15%
+  while learning, 1% allowed   69.7%    1%
+  a limit for each group       72.5%    5%
+
+Small groups are uncertain
+    100 people: the gap between hill and valley is between 0% and 33%
+  1,000 people: the gap between hill and valley is between 1% and 10%
+  8,000 people: the gap between hill and valley is between 2% and 8%
