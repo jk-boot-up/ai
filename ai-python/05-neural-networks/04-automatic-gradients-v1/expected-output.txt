@@ -1,0 +1,25 @@
+A lemonade stand
+  price 2, 3 lemons in a jug: profit 35
+
+A number with a memory
+  the profit was made with '*' from 32.0, 1.1
+  behind it are 17 numbers
+
+Ask all of them at once
+  one more on the price: +21.0; one more lemon: -5.2
+  tried out: a price of 2.01 changes the profit by +0.209
+
+Walk uphill
+  after   0 steps: price 2.00, lemons 3.00, profit 35.2
+  after  10 steps: price 3.04, lemons 3.07, profit 46.4
+  after  50 steps: price 3.58, lemons 4.63, profit 49.8
+  after 300 steps: price 4.10, lemons 6.00, profit 52.9
+
+A number that is used twice
+  x times x plus x at 3: slope 7, because 3 and 3 and 1 come back
+
+A network learns with it
+  after   0 rounds: mistake 3.782, made of 166 numbers
+  after  50 rounds: mistake 0.118, made of 166 numbers
+  after 400 rounds: mistake 0.007, made of 166 numbers
+  answers: -0.96, +0.96, +0.96, -0.97
