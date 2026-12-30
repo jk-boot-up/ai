@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **142 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **143 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -203,7 +203,7 @@ Models that create something new.
 | [01-autoencoder-v2](10-generative-models/01-autoencoder-v2/README.md) | Squeezing a digit through a narrow door | with the usual library | [story](10-generative-models/01-autoencoder-v2/docs/explained.md) · [animation](10-generative-models/01-autoencoder-v2/docs/animation.html) |
 | [02-variational-autoencoder](10-generative-models/02-variational-autoencoder/README.md) | Digits that nobody ever wrote | with the usual library | [story](10-generative-models/02-variational-autoencoder/docs/explained.md) · [animation](10-generative-models/02-variational-autoencoder/docs/animation.html) |
 | [03-adversarial-network](10-generative-models/03-adversarial-network/README.md) | A forger against an expert | with the usual library | [story](10-generative-models/03-adversarial-network/docs/explained.md) · [animation](10-generative-models/03-adversarial-network/docs/animation.html) · needs a bigger machine |
-| 04-diffusion-v1 | Taking noise away, a little at a time | by hand | planned |
+| [04-diffusion-v1](10-generative-models/04-diffusion-v1/README.md) | Taking noise away, a little at a time | by hand | [story](10-generative-models/04-diffusion-v1/docs/explained.md) · [animation](10-generative-models/04-diffusion-v1/docs/animation.html) |
 | [04-diffusion-v2](10-generative-models/04-diffusion-v2/README.md) | Taking noise away, a little at a time | with the usual library | [story](10-generative-models/04-diffusion-v2/docs/explained.md) · [animation](10-generative-models/04-diffusion-v2/docs/animation.html) · needs a bigger machine |
 | [05-flow-matching](10-generative-models/05-flow-matching/README.md) | The straight way from noise to a picture | with the usual library | [story](10-generative-models/05-flow-matching/docs/explained.md) · [animation](10-generative-models/05-flow-matching/docs/animation.html) |
 | [06-pictures-from-words](10-generative-models/06-pictures-from-words/README.md) | Telling the model what to draw | with the usual library | [story](10-generative-models/06-pictures-from-words/docs/explained.md) · [animation](10-generative-models/06-pictures-from-words/docs/animation.html) · needs a bigger machine |

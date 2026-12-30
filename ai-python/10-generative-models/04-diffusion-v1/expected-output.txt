@@ -1,0 +1,55 @@
+A pattern
+                o oooooooo
+            oooooooo     ooooo
+          oooo               oooo
+       oooo                    ooo
+      ooo                        o
+     ooo                         oo
+     o             o o             o
+    oo          ooooo              o
+    oo         ooo                oo
+                o                 oo
+                oo               ooo
+                 oo            ooo
+                   oooo oo  ooo
+                        oo oo
+
+Into the fog
+  fog of 0.05: the points are 0.04 away from the pattern
+  fog of 0.3 : the points are 0.23 away from the pattern
+  fog of 3.0 : the points are 2.72 away from the pattern
+
+Where did it come from
+  a point at 0.60, 0.60 in a fog of 3.0: probably from [-0.12, 0.38]
+  a point at 0.60, 0.60 in a fog of 0.5: probably from [0.67, 0.68]
+  a point at 0.60, 0.60 in a fog of 0.1: probably from [0.81, 0.78]
+
+In one go, or little by little
+  fog levels for 8 steps: [3.0, 1.17, 0.45, 0.18, 0.07, 0.03, 0.01, 0.0, 0.0]
+   1 step : 0.177 away from the pattern, spread over 13 of 200 places
+   3 steps: 0.000 away from the pattern, spread over 48 of 200 places
+   8 steps: 0.000 away from the pattern, spread over 139 of 200 places
+  40 steps: 0.000 away from the pattern, spread over 153 of 200 places
+
+Out of the fog
+  after  0 steps: 2.67 away
+  after 20 steps: 0.08 away
+  after 30 steps: 0.02 away
+  after 40 steps: 0.00 away
+                o ooo oooo
+            oooooooo     ooo o
+          ooo                oooo
+        ooo                    ooo
+      ooo                        o
+      oo                         oo
+     o             o o             o
+    oo          ooo o              o
+    oo         ooo                o
+                o                 oo
+                oo               ooo
+                 oo            ooo
+                   ooo  oo  ooo
+                        oo oo
+
+Too perfect
+  95% of the new points lie exactly on a known one
