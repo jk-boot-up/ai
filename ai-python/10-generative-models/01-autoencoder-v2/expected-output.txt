@@ -1,0 +1,46 @@
+A map of all digits
+  0 lives at    1.9,   -0.2
+  1 lives at   -4.7,    4.0
+  2 lives at   -2.4,    3.4
+  3 lives at   -0.6,   -0.1
+  4 lives at    3.0,    3.4
+  5 lives at   -1.6,   -0.1
+  6 lives at    0.0,    3.7
+  7 lives at   -6.6,   -1.6
+  8 lives at   -2.0,    1.2
+  9 lives at    0.2,   -0.3
+  with only two numbers, 78% live closest to the right home
+
+What lies between two digits
+      ..##oo             ::OOoo             oo##::
+      oo####             OO####oo           ######OO
+      OO####             ####oo::         ::##::..OO..
+      OO####             OOOO::..         ::OO    ::::
+      OO##OO           ..####OO..         ooOO    oo::
+      OO##OO           ..##ooOOoo         ..OO  ::OO..
+      ######           ..######OO           ##OO##OO
+      ..####..           ::OOOO..           oo##oo
+
+Dirty in, clean out
+      ##OOOOOO         ooOO##OO##..         OO####OO..
+    ..####OO::           OO####           oo####oo::
+      ##..               ::::::           ooOOoo..
+      OO::               ##oo             ..##OO..
+      ::##               ::OO               ::##..
+        ##::         ....  ##..oo             ##oo
+    ....##oo         oo  ..##               oo##oo
+      ####..           ..##::##  ..oo     ..####..
+  off by 0.26 with the dirt, and by 0.15 after cleaning; the one that never saw dirt: 0.21
+
+Clean it twice
+  once 0.152, twice 0.165, five times 0.198
+
+Invent something new
+      ..OOOO..             ####..           ::oo::..
+    ooooooOO::           OOoo..OO         ..##::::OO..
+    OO######::           ..    oo         ..##..oo##..
+    ########               oo::..         ..ooOO##OO
+      ..OOOO               oo##oo             ::OO
+        oo##               ....OO             ..##..
+        ooOO               ..::##           ::..OO
+      ..oo##::             ##OO             ::OOOO
