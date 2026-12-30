@@ -1,0 +1,30 @@
+Eight days
+  sunny, a friend comes along        walk
+  sunny                              walk
+  a friend comes along               walk
+  nothing of it                      home
+  sunny, a friend comes along, tired walk
+  sunny, tired                       home
+  a friend comes along, tired        home
+  tired                              home
+
+A neuron that knows nothing
+  weights +0, +0, +0, bias +0: right on 4 of 8 days
+
+The first mistake
+  sunny, and a friend comes along: it said home, but the truth is walk; now weights +1, +1, +0, bias +1
+
+Round by round
+  round 1: 3 mistakes
+  round 2: 2 mistakes
+  round 3: 1 mistake
+  round 4: 0 mistakes
+  weights +2, +1, -2, bias +0
+
+A decision
+  sunny, a friend comes along, tired: +2 +1 -2 and the bias +0 make +1: walk
+
+The puzzle
+  one of both is enough  learned after 4 rounds
+  both are needed        learned after 6 rounds
+  one, but not both      never learned: still 4 mistakes after 100 rounds
