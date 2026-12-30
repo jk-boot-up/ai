@@ -1,3 +1,4 @@
 # Needed from the chapter about neural networks on. Install after base.txt.
 torch==2.16.0
 tokenizers==0.23.3
+faiss-cpu==1.16.1
