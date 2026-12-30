@@ -1,0 +1,40 @@
+A guardian who teaches himself
+  13 stones, take one, two or three, and whoever takes the last one wins
+  after     0 games against himself: finds the winning move in 40% of all situations
+  after    60 games against himself: finds the winning move in 80% of all situations
+  after 3,000 games against himself: finds the winning move in 100% of all situations
+  13 stones: he takes 1; 7 stones: he takes 3
+
+The first room
+  a cave of ice, and the guardian has level 1
+  stones left after each move: 12, 10, 8, 5, 4, 2, 0
+  the hero has won
+  The hero crushed the guardian with a frozen sword, and now they held the blue square, a prize from the ice cave.
+
+The painter
+  asked for: a blue square at the top left
+    b b b b . . . . .
+    b b b b . . . . .
+    b b b b . . . . .
+    b b b k . . . . .
+    . . . . . . . . .
+    . . . . . . . . .
+    . . . . . . . . .
+    . . . . . . . . .
+    . . . . . . . . .
+  the judge: exactly that
+
+Two more rooms
+  a garden at night, level 2: lost
+    The garden was silent, stars shimmering in the dark. The hero stepped through the gate, leaving behind only a whisper of wind and the scent of earth.
+  a kitchen of a dragon, level 1: won
+    The hero smashed the dragon's kitchen, freeing the trapped villagers. With a mighty swing, they defeated the guardian and claimed the red square as their own.
+  in the bag: blue square, red square
+
+Story and truth
+  stories that agree with the books: 3 of 3
+  pictures that show what was asked for: 3 of 3
+
+Not too easy, and not too difficult
+  a beginner: wins 2% against the strongest one, and 41% if he adapts
+  a good player: wins 30% against the strongest one, and 50% if he adapts
