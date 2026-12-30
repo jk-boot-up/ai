@@ -1,0 +1,18 @@
+The large collection
+  3,000 faces of 10 kinds, for example with pointed ears, a hat or a beard
+  after a long training: 96% of new faces right
+
+Your two pets
+  both have a white beard; Mimi has pointed ears, Momo has round ones
+  the body has 14,208 weights, the new head only 578
+
+Only a few photos
+  photos       from zero    only the head    everything, gently
+       4            56%              85%                   83%
+      10            63%              94%                   92%
+      40            88%              98%                   98%
+     200            99%              99%                   99%
+
+Does it still know the old faces
+  body frozen  96% of the old faces right, with the old head put back
+  large steps  45% of the old faces right, with the old head put back
