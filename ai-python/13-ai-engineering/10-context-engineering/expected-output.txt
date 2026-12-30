@@ -1,0 +1,23 @@
+An empty desk
+  in which room is the person who looks after parking? 1
+  right: 0 of 12
+
+A mountain of paper
+  24 cards, for example: Emma Falk looks after parking. Room 162. They are friendly and like to help.
+  right: 12 of 12, 558 pieces read for each question
+
+Only what is needed
+  right: 12 of 12, 110 pieces read for each question
+
+One wrong card
+  an old card lies on top: Emma Falk looks after parking. Room 362. This card is from last year.
+  right: 0 of 12
+  with a warning in the rules: 1 of 12
+  the program sorts out the old card before: 12 of 12
+
+A long conversation
+  everything, 263 pieces: I suggest fresh raspberries because they are healthier and more natural for a birthday cake.
+  only the end, 107 pieces: I suggest roasted hazelnuts because they add a rich, nutty flavor that complements the cake's warmth and depth.
+  the end and notes, 134 pieces: I suggest fresh raspberries because they add a natural, vibrant flavor and texture that complements the cake nicely.
+  free notes: The baker needs to know the customer's dietary restrictions, the number of people, the delivery date, payment options, and the shop's operating hours and parking policy.
+  notes in fields: {"people": 8, "ready_on": "Friday", "must_not_contain": ["nuts"]}
