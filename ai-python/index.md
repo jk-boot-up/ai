@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **214 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **216 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -302,8 +302,8 @@ Models that use tools and work towards a goal.
 | 07-several-agents | A writer, a checker and a coordinator | with the usual library | planned |
 | [08-coding-agent-v1](14-agents/08-coding-agent-v1/README.md) | Repairing a small program until its tests pass | by hand | [story](14-agents/08-coding-agent-v1/docs/explained.md) · [animation](14-agents/08-coding-agent-v1/docs/animation.html) |
 | [08-coding-agent-v2](14-agents/08-coding-agent-v2/README.md) | Repairing a small program until its tests pass | with the usual library | [story](14-agents/08-coding-agent-v2/docs/explained.md) · [animation](14-agents/08-coding-agent-v2/docs/animation.html) · needs a bigger machine |
-| 09-computer-use | Filling in a form on a test page | with the usual library | planned |
-| 10-prompt-injection | A letter with hidden orders, and how to stay safe | with the usual library | planned |
+| [09-computer-use](14-agents/09-computer-use/README.md) | Filling in a form on a test page | with the usual library | [story](14-agents/09-computer-use/docs/explained.md) · [animation](14-agents/09-computer-use/docs/animation.html) · needs a bigger machine |
+| [10-prompt-injection](14-agents/10-prompt-injection/README.md) | A letter with hidden orders, and how to stay safe | with the usual library | [story](14-agents/10-prompt-injection/docs/explained.md) · [animation](14-agents/10-prompt-injection/docs/animation.html) · needs a bigger machine |
 | [11-measuring-agents-v1](14-agents/11-measuring-agents-v1/README.md) | Did it reach the goal, and what did it cost | by hand | [story](14-agents/11-measuring-agents-v1/docs/explained.md) · [animation](14-agents/11-measuring-agents-v1/docs/animation.html) |
 | 11-measuring-agents-v2 | Did it reach the goal, and what did it cost | with the usual library | planned |
 

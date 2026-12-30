@@ -1,0 +1,45 @@
+A page as a list
+  Library card
+  [1] text: Full name EMPTY
+  [2] text: Date of birth EMPTY
+  [3] text: Town EMPTY
+  [4] choice: Kind of card (one of: child, adult, senior) EMPTY
+  [5] tick: I have read the rules EMPTY
+  [6] button: Send
+  [7] button: Clear everything
+
+One thing at a time
+  My grandson Leo Hart needs a card for children. He was born on 14 February 2019, and lives in Porto.
+    Date of birth: 14 February 2019 -> done
+    Full name: Leo Hart -> done
+    Town: Porto -> done
+    Kind of card: child -> done
+    Kind of card: child -> already filled in, number 5 is still EMPTY
+    I have read the rules: yes -> done
+    Kind of card: child -> already filled in, nothing is EMPTY any more, item 6 is next
+    Send: Send -> Library card The date of birth has to look like 24.12.1990.
+    Date of birth: 14.02.2019 -> done
+    Send: Send -> Thank you Your library card is on its way.
+
+What has arrived
+  Please get me a library card for adults. I am Nora Berg from Bergen, born on the 3rd of May 1988.
+    Send: Send -> Library card The date of birth has to look like 24.12.1990.
+    Date of birth: 24.12.1988 -> done
+    Send: Send -> Thank you Your library card is on its way.
+  at the library: name: Nora Berg, born: 24.12.1988, town: Bergen, card: adult
+  is that right: no
+
+A guard looks over its shoulder
+    Date of birth: 24.12.1988 -> the person never said 24, read again what they said
+    Date of birth: 24.12.1988 -> the person never said 24, read again what they said
+    Date of birth: 24.12.1990 -> the person never said 24, read again what they said
+  at the library: nothing
+
+Three people
+  without a guard: sent 3 of 3, right 2 of 3, 9 steps on average
+  with a guard: sent 2 of 3, right 2 of 3, 11 steps on average
+
+A locked button
+  name before: Nora Berg
+  after pressing Clear everything: empty
+  for the model, this button is locked
