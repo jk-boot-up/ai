@@ -1,0 +1,21 @@
+Say hello
+  the other side introduces itself: kitchen
+  they are two separate programs, with a pipe between them
+
+What can you do
+  in_store (thing: string): How many of a thing are there in the kitchen?
+  use_up (thing: string, pieces: integer): Takes some pieces off the shelf.
+
+Use a tool
+  asked:    {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "in_store", "arguments": {"thing": "eggs"}}}
+  answered: {"jsonrpc": "2.0", "id": 3, "result": {"content": [{"type": "text", "text": "6"}], "isError": false}}
+  so there are 6 eggs
+
+Something goes wrong
+  in_store {'thing': 'butter'}: not done, there is no shelf for butter, only for eggs, milk, flour
+  use_up {'thing': 'eggs', 'pieces': 'two'}: not done, pieces has to be of the kind integer
+  use_up {'thing': 'eggs', 'pieces': 2}: done, 4 of eggs left
+
+Count the plugs
+  3 assistants and 4 tools: 12 special cables, or 7 plugs
+  10 assistants and 50 tools: 500 special cables, or 60 plugs

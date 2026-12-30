@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **187 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **189 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -295,9 +295,9 @@ Models that use tools and work towards a goal.
 | 03-agent-memory-v1 | An assistant that remembers last week | by hand | planned |
 | 03-agent-memory-v2 | An assistant that remembers last week | with the usual library | planned |
 | 04-agent-planning | Planning a trip, and changing the plan | with the usual library | planned |
-| 05-tool-protocol-v1 | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | by hand | planned |
+| [05-tool-protocol-v1](14-agents/05-tool-protocol-v1/README.md) | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | by hand | [story](14-agents/05-tool-protocol-v1/docs/explained.md) · [animation](14-agents/05-tool-protocol-v1/docs/animation.html) |
 | 05-tool-protocol-v2 | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | with the usual library | planned |
-| 06-agent-workflows-v1 | A process with fixed steps and a person who approves | by hand | planned |
+| [06-agent-workflows-v1](14-agents/06-agent-workflows-v1/README.md) | A process with fixed steps and a person who approves | by hand | [story](14-agents/06-agent-workflows-v1/docs/explained.md) · [animation](14-agents/06-agent-workflows-v1/docs/animation.html) |
 | 06-agent-workflows-v2 | A process with fixed steps and a person who approves | with the usual library | planned |
 | 07-several-agents | A writer, a checker and a coordinator | with the usual library | planned |
 | 08-coding-agent-v1 | Repairing a small program until its tests pass | by hand | planned |
