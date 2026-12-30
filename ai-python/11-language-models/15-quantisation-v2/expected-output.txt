@@ -1,0 +1,21 @@
+With all the decimal places
+  32 bits:  397,824 bytes, surprise 0.187, 96% of the stories are good
+
+Fewer and fewer rungs
+   8 bits:  109,056 bytes: surprise 0.187, 96% of the stories are good
+   4 bits:   59,904 bytes: surprise 0.187, 95% of the stories are good
+   3 bits: stored like 4 bits: surprise 0.194, 84% of the stories are good
+   2 bits: stored like 4 bits: surprise 1.348, 0% of the stories are good
+
+Large and small groups
+  3 bits, groups of 64: surprise 0.202
+  3 bits, groups of 32: surprise 0.194
+  3 bits, groups of  8: surprise 0.193
+
+Practise on the ladder
+  2 bits after some practice: surprise 0.186, 88% of the stories are good
+
+What fits into 8 GB
+  1 billion weights   16 bits 2.0 GB fits, 4 bits 0.5 GB fits
+  8 billion weights   16 bits 16.0 GB does not fit, 4 bits 4.0 GB fits
+  70 billion weights  16 bits 140.0 GB does not fit, 4 bits 35.0 GB does not fit
