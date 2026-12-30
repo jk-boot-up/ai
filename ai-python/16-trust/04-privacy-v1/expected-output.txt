@@ -1,0 +1,23 @@
+Names crossed out
+  2,000 people without names, 249 of them are ill
+  only one person fits postcode, year of birth and sex: 32% of all people
+  with rougher data: 0%
+
+The spy who knows nearly everything
+  with the exact number, they guess right in 100% of all cases
+
+A little noise
+  privacy     number is off by   the spy is right
+  weak                     0.2                96%
+  medium                   1.0                70%
+  strong                  10.0                51%
+
+Toss a coin
+  asked 20,000 people something embarrassing: 40.1% said yes
+  worked out from that: 30.2%, and in truth it is 30.3%
+  with only 100 people: 30% worked out, 34% in truth
+
+The model travels
+  8 hospitals with 60 patients each, every one on its own: 83.5% right
+  the model travels, and the data stay: 86.9% right
+  all the data in one place: 87.1% right
