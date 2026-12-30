@@ -61,7 +61,7 @@ after:  graalia, turrtzel, graniia, turpentel, malrtzial, grartzine, baspentia
 
 *the loop behind every writing machine*
 
-Remember this moment, for it is an important one. A network that can only guess the next sign can write. You just let it read what it has written itself. All the great language models work in this way. They are larger, and they do not write letters, but pieces of words. They have read a good part of the internet, not two hundred invented stones. But the loop is the same: guess, write down, read, guess again. Until the sign comes that says: I am finished.
+Remember this moment, for it is an important one. A network that can only guess the next sign can write. You just let it read what it has written itself. All the great language models work in this way. They are larger, and they do not write letters, but pieces of words. They have read a good part of the internet, not a hundred and fifty invented stones. But the loop is the same: guess, write down, read, guess again. Until the sign comes that says: I am finished.
 
 ```text
 before: , rzoedg, lma, fgbhqjxuorszjmq

@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **96 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **101 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -146,11 +146,11 @@ Language and other things that come in order, before the transformer.
 | [03-word-embeddings-v2](07-sequences/03-word-embeddings-v2/README.md) | Words that are used alike lie close together | with the usual library | [story](07-sequences/03-word-embeddings-v2/docs/explained.md) · [animation](07-sequences/03-word-embeddings-v2/docs/animation.html) |
 | [04-recurrent-network-v1](07-sequences/04-recurrent-network-v1/README.md) | Reading a sentence with a memory | by hand | [story](07-sequences/04-recurrent-network-v1/docs/explained.md) · [animation](07-sequences/04-recurrent-network-v1/docs/animation.html) |
 | [04-recurrent-network-v2](07-sequences/04-recurrent-network-v2/README.md) | Reading a sentence with a memory | with the usual library | [story](07-sequences/04-recurrent-network-v2/docs/explained.md) · [animation](07-sequences/04-recurrent-network-v2/docs/animation.html) |
-| 05-long-short-term-memory-v1 | A memory that decides what to keep | by hand | planned |
-| 05-long-short-term-memory-v2 | A memory that decides what to keep | with the usual library | planned |
-| 06-sequence-to-sequence | Translating dates into one format | with the usual library | planned |
-| 07-attention-v1 | Looking back at the right word | by hand | planned |
-| 07-attention-v2 | Looking back at the right word | with the usual library | planned |
+| [05-long-short-term-memory-v1](07-sequences/05-long-short-term-memory-v1/README.md) | A memory that decides what to keep | by hand | [story](07-sequences/05-long-short-term-memory-v1/docs/explained.md) · [animation](07-sequences/05-long-short-term-memory-v1/docs/animation.html) |
+| [05-long-short-term-memory-v2](07-sequences/05-long-short-term-memory-v2/README.md) | A memory that decides what to keep | with the usual library | [story](07-sequences/05-long-short-term-memory-v2/docs/explained.md) · [animation](07-sequences/05-long-short-term-memory-v2/docs/animation.html) |
+| [06-sequence-to-sequence](07-sequences/06-sequence-to-sequence/README.md) | Translating dates into one format | with the usual library | [story](07-sequences/06-sequence-to-sequence/docs/explained.md) · [animation](07-sequences/06-sequence-to-sequence/docs/animation.html) |
+| [07-attention-v1](07-sequences/07-attention-v1/README.md) | Looking back at the right word | by hand | [story](07-sequences/07-attention-v1/docs/explained.md) · [animation](07-sequences/07-attention-v1/docs/animation.html) |
+| [07-attention-v2](07-sequences/07-attention-v2/README.md) | Looking back at the right word | with the usual library | [story](07-sequences/07-attention-v2/docs/explained.md) · [animation](07-sequences/07-attention-v2/docs/animation.html) |
 
 ## 8. Learning by trying
 

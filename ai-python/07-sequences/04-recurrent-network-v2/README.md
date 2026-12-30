@@ -19,7 +19,7 @@ Then we turn it round: the network guesses the next letter, again and again, and
 ./test.sh    # the tests, which also check what the demo prints
 ```
 
-The demo took about 6 seconds and about 300 MB of memory on a computer with 8 GB.
+The demo took about 5 seconds and about 340 MB of memory on a computer with 8 GB.
 
 ## New words
 
