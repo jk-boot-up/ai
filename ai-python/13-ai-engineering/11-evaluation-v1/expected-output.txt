@@ -1,0 +1,29 @@
+It feels better
+  the new version is really better: right in 76% in place of 70%
+  an exam with   4 questions does not show it in 62% of all cases
+  an exam with  40 questions does not show it in 21% of all cases
+  an exam with 400 questions does not show it in 0% of all cases
+
+The same questions for both
+  1,000 questions: old 70% right, new 76% right
+  only the new one was right 153 times, only the old one 96 times
+
+Was it luck
+  a coin would do that in 0.1% of all cases
+  the new one is better by between 3 and 9 points
+  with only the first 40 questions: a coin would do that in 77% of all cases
+
+Where did it get worse
+  bills     58% -> 78%
+  delivery  71% -> 85%
+  returns   79% -> 62%
+  account   72% -> 79%
+
+Who marks the exam
+  exactly the same text  agrees with a person in  6 of 12 answers
+  contains the text      agrees with a person in  7 of 12 answers
+  careful rules          agrees with a person in 12 of 12 answers
+
+Tried too often
+  50 changes that change nothing, all of them right in 70%
+  the best one gets 78% in the exam, and 70% in a fresh one
