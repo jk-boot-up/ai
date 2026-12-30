@@ -1,0 +1,25 @@
+Dates from everywhere
+  feb 15 2019          -> 2019-02-15
+  7. apr 1957          -> 1957-04-07
+  sep 26 2041          -> 2041-09-26
+  28. aug 2022         -> 2022-08-28
+  the network sees numbers: [19, 18, 15, 40, 4, 8, 40, 5] ..., from 43 signs
+
+Two networks
+  180,491 weights; one thought of 128 numbers between reader and writer
+  before learning: feb 15 2019 -> '--4444444'
+
+It learns
+  surprise for each letter 2.62 -> 0.011
+  99.8% of 500 new dates right to the last letter
+
+New dates
+  29 february 2024     -> 2024-02-29
+  may 1, 2026          -> 2026-05-01
+  31.12.1999           -> 1999-12-31
+  3. oct 2010          -> 2010-10-03
+
+What it has never learned
+  2026, may 1          -> 1950-05-22
+  the 1st of may 2026  -> 2026-01-13
+  1 may 1850           -> 1980-05-13
