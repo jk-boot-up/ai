@@ -1,0 +1,43 @@
+One sentence, all the way
+  the ear gets 14,930 numbers, that is 1.9 seconds of sound
+  it understands: nora timer ten minutes
+  the rule says: timer, ten
+  the kitchen: timer for 10 minutes
+
+An evening in the kitchen
+  you:  nora note milk please
+  nora: milk is on the list
+  you:  nora note some rolls
+  nora: rolls is on the list
+  you:  nora list all notes
+  nora: on the list: milk, rolls
+  you:  nora lamp on
+  nora: the lamp is on
+  you:  nora is it late
+  nora: it is 9 40
+
+When she has to think
+  you:  nora name a tree
+  nora: oak
+  you:  nora make some tea for nine minutes
+  nora: timer for 9 minutes
+  you:  nora all milk is off
+  nora: milk is on the list
+  you:  nora name a star
+  nora: sun
+  the language model was needed 4 times, and not at all in the evening before
+
+Only when she is called
+  lamp off: she says nothing
+  note salt please: she says nothing
+  nora lamp off: the lamp is off
+  on the list: milk, rolls; that is the same as before
+
+Thirty strangers
+  noise 0.05: every word right 29 of 30, the right thing done 29 of 30
+  noise 0.15: every word right 29 of 30, the right thing done 29 of 30
+  noise 0.3: every word right 27 of 30, the right thing done 27 of 30
+
+Her own voice
+  she says: it is 9 40
+  a sound file with 24,706 bytes, and nothing was sent anywhere
