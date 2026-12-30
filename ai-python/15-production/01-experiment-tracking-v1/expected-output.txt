@@ -1,0 +1,23 @@
+Which settings were that
+  40 attempts in one afternoon, and one of them was only 7.16 off
+
+The notebook writes by itself
+  {"run": 1, "settings": {"bends": 1, "calm": 0.001, "seed": 0}, "data": "6503f309", "off": 12.813547389338998}
+
+Ask the notebook
+  run 24: 7.16 off, bends 5, calm 0.001, seed 3
+  run 34: 7.32 off, bends 12, calm 0.001, seed 3
+  run 14: 7.69 off, bends 3, calm 0.001, seed 3
+  the first two differ in: bends
+
+Do it again
+  the same data: yes, off by 7.16, exactly as before: yes
+  somebody corrected one number: 6503f309 is now db9be6d8
+  the same data: no, off by 16.59
+
+Skill or luck
+  bends   on average   best    worst
+      1        12.58   11.28   13.96
+      3         9.59    7.69   11.50
+      5         9.21    7.16   11.07
+     12         9.50    7.32   11.36
