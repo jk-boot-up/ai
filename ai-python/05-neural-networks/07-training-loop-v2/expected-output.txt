@@ -1,0 +1,21 @@
+The parts
+  1,197 digits in 38 handfuls; a network with 8,970 weights
+  one handful: [32, 64] points, [32] answers
+
+Round after round
+  round  1: surprise 1.798 while learning, 0.913 on watched digits, 84% right
+  round  2: surprise 0.528 while learning, 0.325 on watched digits, 92% right
+  round  5: surprise 0.157 while learning, 0.229 on watched digits, 92% right
+  round 10: surprise 0.078 while learning, 0.151 on watched digits, 96% right
+
+A power cut
+  stored after round 10: 115 kB
+  a new network reads 14%
+  after loading: 96%, and it goes on with round 11
+
+The exam
+  96.3% right after 20 rounds
+  the most common mistake: a 5 read as a 9, 3 times
+
+The forgotten line
+  after three rounds: 92% right; if the slopes are never cleared: 22%
