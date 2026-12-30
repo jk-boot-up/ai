@@ -1,0 +1,23 @@
+Find it again
+  ... ... name12 thing18 name35 thing3 ... ... ... name27 thing16 ... name2 thing9 name3 thing11 name34 thing17 ? name12 -> thing18
+
+Longer and longer
+   32 words: 100% right
+   64 words:  92% right
+  128 words:  69% right
+  256 words:  48% right
+  512 words:  25% right
+
+Squeeze the places
+  128 words, squeezed to the places of 32: 89% in place of 69%
+  512 words, squeezed to the places of 32: 70% in place of 25%
+
+Practise a little with long texts
+   32 words: 100% right
+  128 words:  93% right
+  256 words:  81% right
+  512 words:  57% right
+
+Only look at the neighbours
+  windows of 256, a text of 256 words: 81% right
+  windows of  64, a text of 256 words: 28% right
