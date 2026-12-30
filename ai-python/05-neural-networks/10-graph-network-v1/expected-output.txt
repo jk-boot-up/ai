@@ -1,0 +1,19 @@
+A school with 150 pupils
+  359 friendships, 4.8 friends each; 85% are between pupils with the same interest
+  the teacher has asked 12 pupils: 4 each for music, sport, books
+
+Listen to your friends
+  Ann has two friends; she hears herself with 0.33, Ben with 0.41 and Cem with 0.33
+
+With and without friends
+  only the hints  53% of the other pupils guessed right
+  with friends    89% of the other pupils guessed right
+
+What if friendships say nothing
+  friends chosen by chance: 42% right
+
+Listen too often
+  after listening  1 times: 88% of the differences are left
+  after listening  2 times: 78% of the differences are left
+  after listening  5 times: 54% of the differences are left
+  after listening 50 times: 1% of the differences are left
