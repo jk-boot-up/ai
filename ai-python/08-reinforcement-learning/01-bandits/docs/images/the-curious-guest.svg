@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 502 96" width="502" height="96" role="img"><rect width="502" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="205" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="126.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">nine of ten days: the favourite</text>
+<rect x="273" y="24" width="205" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="375.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">one day: throw a dice</text>
+<line x1="231" y1="48" x2="270" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="270,48 257,41.5 257,54.5" style="fill:#94a3b8"/></svg>

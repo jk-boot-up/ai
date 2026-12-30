@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **101 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **104 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -158,9 +158,9 @@ No examples, only rewards.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-bandits | Which of three cafes is best | by hand | planned |
-| 02-value-iteration | A robot on a small grid with a hole | by hand | planned |
-| 03-q-learning | A taxi that learns its town | by hand | planned |
+| [01-bandits](08-reinforcement-learning/01-bandits/README.md) | Which of three cafes is best | by hand | [story](08-reinforcement-learning/01-bandits/docs/explained.md) · [animation](08-reinforcement-learning/01-bandits/docs/animation.html) |
+| [02-value-iteration](08-reinforcement-learning/02-value-iteration/README.md) | A robot on a small grid with a hole | by hand | [story](08-reinforcement-learning/02-value-iteration/docs/explained.md) · [animation](08-reinforcement-learning/02-value-iteration/docs/animation.html) |
+| [03-q-learning](08-reinforcement-learning/03-q-learning/README.md) | A taxi that learns its town | by hand | [story](08-reinforcement-learning/03-q-learning/docs/explained.md) · [animation](08-reinforcement-learning/03-q-learning/docs/animation.html) |
 | 04-deep-q-network | Balancing a pole | with the usual library | planned |
 | 05-policy-gradients-v1 | Learning the habit directly | by hand | planned |
 | 05-policy-gradients-v2 | Learning the habit directly | with the usual library | planned |
