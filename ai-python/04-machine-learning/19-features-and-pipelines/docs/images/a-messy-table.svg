@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 210" width="538" height="210" role="img"><rect width="538" height="210" rx="12" fill="#0f172a"/><text x="73" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">age</text>
+<text x="171" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">income</text>
+<text x="269" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">city</text>
+<text x="367" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">pet</text>
+<text x="465" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">since</text>
+<rect x="25" y="55" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="73" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">54</text>
+<rect x="123" y="55" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="171" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">2630</text>
+<rect x="221" y="55" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="269" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">Basel</text>
+<rect x="319" y="55" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="367" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">cat</text>
+<rect x="417" y="55" width="96" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="465" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">2021-11-12</text>
+<rect x="25" y="99" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="73" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">32</text>
+<rect x="123" y="99" width="96" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<rect x="221" y="99" width="96" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="269" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">ZURICH</text>
+<rect x="319" y="99" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="367" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">dog</text>
+<rect x="417" y="99" width="96" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="465" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">2023-08-04</text>
+<rect x="25" y="143" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="73" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">18</text>
+<rect x="123" y="143" width="96" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="171" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">5050</text>
+<rect x="221" y="143" width="96" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="269" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">BASEL</text>
+<rect x="319" y="143" width="96" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<rect x="417" y="143" width="96" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="465" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">2019-03-28</text></svg>

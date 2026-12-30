@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **62 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **65 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -91,9 +91,9 @@ The rules are no longer written; they are found in examples.
 | [17-recommender-v2](04-machine-learning/17-recommender-v2/README.md) | Films for people like you | with the usual library | [story](04-machine-learning/17-recommender-v2/docs/explained.md) · [animation](04-machine-learning/17-recommender-v2/docs/animation.html) |
 | [18-time-series-forecast-v1](04-machine-learning/18-time-series-forecast-v1/README.md) | Ice cream sales next week | by hand | [story](04-machine-learning/18-time-series-forecast-v1/docs/explained.md) · [animation](04-machine-learning/18-time-series-forecast-v1/docs/animation.html) |
 | [18-time-series-forecast-v2](04-machine-learning/18-time-series-forecast-v2/README.md) | Ice cream sales next week | with the usual library | [story](04-machine-learning/18-time-series-forecast-v2/docs/explained.md) · [animation](04-machine-learning/18-time-series-forecast-v2/docs/animation.html) |
-| 19-features-and-pipelines | From a messy table to a model that can be trusted | with the usual library | planned |
-| 20-model-selection-v1 | Choosing fairly between many models | by hand | planned |
-| 20-model-selection-v2 | Choosing fairly between many models | with the usual library | planned |
+| [19-features-and-pipelines](04-machine-learning/19-features-and-pipelines/README.md) | From a messy table to a model that can be trusted | with the usual library | [story](04-machine-learning/19-features-and-pipelines/docs/explained.md) · [animation](04-machine-learning/19-features-and-pipelines/docs/animation.html) |
+| [20-model-selection-v1](04-machine-learning/20-model-selection-v1/README.md) | Choosing fairly between many models | by hand | [story](04-machine-learning/20-model-selection-v1/docs/explained.md) · [animation](04-machine-learning/20-model-selection-v1/docs/animation.html) |
+| [20-model-selection-v2](04-machine-learning/20-model-selection-v2/README.md) | Choosing fairly between many models | with the usual library | [story](04-machine-learning/20-model-selection-v2/docs/explained.md) · [animation](04-machine-learning/20-model-selection-v2/docs/animation.html) |
 
 ## 5. Neural networks
 

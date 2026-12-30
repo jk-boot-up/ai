@@ -1,0 +1,35 @@
+A messy table
+   age  income   city pet      since
+  54.0  2630.0  Basel cat 2021-11-12
+  32.0     NaN ZURICH dog 2023-08-04
+  18.0  5050.0  BASEL NaN 2019-03-28
+  17.0 14820.0   Bern dog 2017-08-05
+  holes: age 11%, income 19%, pet 10%; spellings of the city: 9
+
+Throw it all away?
+  67% stay, so always saying the same is right in 67%
+  only whole rows and only numbers: 964 of 1,500 rows are left, 68% right
+
+The recipe
+  5 messy columns become 12 clean ones
+  age, income, missingindicator_age, missingindicator_income, city_basel, city_bern, city_zurich, pet_cat, pet_dog, pet_none, pet_unknown, since
+  77% right with all rows
+
+What each part is worth
+  without the numbers  74%
+  without the words    70%
+  without the dates    72%
+
+What speaks for staying
+  city_bern          +1.06
+  since              +0.92
+  pet_dog            +0.88
+  city_zurich        -1.01
+  pet_none           -0.57
+  pet_cat            -0.39
+
+A new member, never seen before
+  no age, and an unknown city: stays with 91%
+
+Take the recipe along
+  stored in 7 kB; the same answer after loading: True
