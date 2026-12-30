@@ -1,0 +1,38 @@
+A pile of papers
+  6 papers, cut into 16 pieces of two sentences each, which overlap
+
+Two ways of searching
+  What does E47 mean?
+    by words: [Company bicycle] Whoever leaves the company may buy the bicycle for a third of its pric
+    by meaning: [Company bicycle] Whoever leaves the company may buy the bicycle for a third of its pric
+    by words and meaning: [Company bicycle] Whoever leaves the company may buy the bicycle for a third of its pric
+  Somebody has stolen my notebook. What now?
+    by words: [Holidays] Every employee has 28 days of holiday a year. New employees may take t
+    by meaning: [Computers] New programs may only be installed after asking him. If a laptop is lo
+    by words and meaning: [Computers] New programs may only be installed after asking him. If a laptop is lo
+
+An answer with proof
+  Can I take old holidays into the new year?
+    Yes, up to 5 days may be carried over into the next year, but only until the end of March.
+    proof, from Holidays: Holidays have to be requested in the calendar, at least 2 weeks before they begin. Up to 5 days may be carried over into the next year, but only until the end of March.
+  When do I need a doctor's note?
+    From the 3rd day on, a note from the doctor is needed.
+    proof, from Illness: From the 3rd day on, a note from the doctor is needed.
+
+Knowing when to stop
+  What is my salary next year?
+    I could not find that in our papers. Please ask Ms Falk in the office.
+  Is there a car park for guests?
+    I could not find that in our papers. Please ask Ms Falk in the office.
+
+The exam
+                         found   right   kept quiet
+  by words               8 of 8  8 of 8       1 of 3
+  by meaning             8 of 8  5 of 8       3 of 3
+  by words and meaning   8 of 8  7 of 8       3 of 3
+
+At your service
+  'How expensive may my hotel be?': 200, A hotel may cost up to 120 euros a night.
+  'how expensive may my hotel be': 200, A hotel may cost up to 120 euros a night. (remembered)
+  '?': 422, too short, so nobody is bothered with it
+  the model was asked 1 time for that
