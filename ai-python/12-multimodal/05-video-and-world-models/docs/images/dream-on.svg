@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 833 456" width="833" height="456" role="img"><rect width="833" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="138.8" y1="34" x2="138.8" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="138.8" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">1</text>
+<line x1="228.4" y1="34" x2="228.4" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="228.4" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">3</text>
+<line x1="362.8" y1="34" x2="362.8" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="362.8" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">6</text>
+<line x1="631.6" y1="34" x2="631.6" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="631.6" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">12</text>
+<line x1="94" y1="374" x2="654" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="374" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="222.889" x2="654" y2="222.889" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="222.889" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">4</text>
+<line x1="94" y1="71.7778" x2="654" y2="71.7778" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="71.7778" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">8</text>
+<polyline points="138.8,366.444 228.4,340 362.8,268.222 631.6,60.4444" style="fill:none;stroke:#f87171;stroke-width:3;stroke-linejoin:round"/>
+<line x1="668" y1="48" x2="694" y2="48" style="stroke:#f87171;stroke-width:4"/>
+<text x="702" y="48" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#f87171">straight on</text>
+<polyline points="138.8,370.222 228.4,362.667 362.8,351.333 631.6,313.556" style="fill:none;stroke:#34d399;stroke-width:3;stroke-linejoin:round"/>
+<line x1="668" y1="74" x2="694" y2="74" style="stroke:#34d399;stroke-width:4"/>
+<text x="702" y="74" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#34d399">the dream</text>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">steps ahead</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">dots off</text></svg>

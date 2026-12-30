@@ -1,0 +1,20 @@
+A small world
+  a film: 8 pictures with 144 dots each
+  the ball is at 5.9/5.9, 5.3/5.4, 4.6/5.0, 4.0/4.5, 3.3/4.1, 2.6/3.6, 1.6/3.1, 2.4/2.7
+  pushes: none, none, none, none, none, left, none, right
+
+Watch and guess
+  the next picture: 3.0 dots off before, 0.16 after many films
+
+Dream on
+   1 steps ahead: the dream is 0.1 dots off, always straight on 0.2
+   3 steps ahead: the dream is 0.3 dots off, always straight on 0.9
+   6 steps ahead: the dream is 0.6 dots off, always straight on 2.8
+  12 steps ahead: the dream is 1.6 dots off, always straight on 8.3
+
+Dreaming has to be practised
+  the next picture 0.07 dots off, but 6 steps ahead 0.7, and 12 steps ahead 2.0
+
+Try it out in the dream
+  does nothing      the ball ends 4.3 dots away from the goal
+  tries 200 dreams  the ball ends 1.5 dots away from the goal
