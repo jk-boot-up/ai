@@ -1,0 +1,26 @@
+Three years of ice cream
+  January  92 a day
+  April    112 a day
+  July     165 a day
+  October  121 a day
+
+The past becomes columns
+  for Monday in week 25: a week before 172, average week 157, average month 153; sold 184
+  1062 rows, 7 columns, all known seven days before
+
+Three forecasts for next week
+  like last week     wrong by 17.2
+  a straight line    wrong by 13.8
+  boosted trees      wrong by 15.8
+
+The same exam, but shuffled
+  boosted trees      wrong by 12.2: too good to be true
+
+How far ahead
+   1 day  ahead: wrong by 11.3
+   3 days ahead: wrong by 12.9
+   7 days ahead: wrong by 13.8
+  28 days ahead: wrong by 15.1
+
+A column from the future
+  with the heat of the day itself: wrong by 11.3, but nobody knows it a week before

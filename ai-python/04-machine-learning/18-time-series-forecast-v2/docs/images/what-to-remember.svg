@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 691 96" width="691" height="96" role="img"><rect width="691" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="185" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="116.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the past as columns</text>
+<rect x="253" y="24" width="185" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="345.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">a simple model</text>
+<line x1="211" y1="48" x2="250" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="250,48 237,41.5 237,54.5" style="fill:#94a3b8"/>
+<rect x="482" y="24" width="185" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="574.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">test on later days</text>
+<line x1="440" y1="48" x2="479" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="479,48 466,41.5 466,54.5" style="fill:#94a3b8"/></svg>
