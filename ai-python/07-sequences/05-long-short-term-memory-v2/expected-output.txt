@@ -1,0 +1,21 @@
+A town and its electricity
+  5,040 hours; at four in the night 0.9, at seven in the evening 3.4
+
+Without learning
+  the same as an hour ago: wrong by 0.216
+  the same as yesterday:   wrong by 0.285
+
+Three memories
+  plain    673 weights, wrong by 0.125
+  gru    1,969 weights, wrong by 0.112
+  lstm   2,617 weights, wrong by 0.108
+  no one can do better than about 0.064, because that much is pure chance
+
+Dream of tomorrow
+  hour          3     7    12    19    23
+  dreamed     1.1   1.2   2.0   3.3   1.9
+  true        1.5   1.7   2.6   4.0   2.1
+
+More than one memory
+  two layers       says [3, 48, 24], keeps [2, 3, 24] and a diary of the same size: True
+  from both sides  says [3, 48, 48], keeps [2, 3, 24] and a diary of the same size: True

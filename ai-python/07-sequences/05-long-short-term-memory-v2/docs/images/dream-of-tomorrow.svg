@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 637 306" width="637" height="306" role="img"><rect width="637" height="306" rx="12" fill="#0f172a"/><rect x="94" y="34" width="400" height="190" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="112.182" y1="34" x2="112.182" y2="224" style="stroke:#475569;stroke-width:0.5"/>
+<text x="112.182" y="240" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">3</text>
+<line x1="184.909" y1="34" x2="184.909" y2="224" style="stroke:#475569;stroke-width:0.5"/>
+<text x="184.909" y="240" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">7</text>
+<line x1="275.818" y1="34" x2="275.818" y2="224" style="stroke:#475569;stroke-width:0.5"/>
+<text x="275.818" y="240" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">12</text>
+<line x1="403.091" y1="34" x2="403.091" y2="224" style="stroke:#475569;stroke-width:0.5"/>
+<text x="403.091" y="240" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">19</text>
+<line x1="475.818" y1="34" x2="475.818" y2="224" style="stroke:#475569;stroke-width:0.5"/>
+<text x="475.818" y="240" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">23</text>
+<line x1="94" y1="224" x2="494" y2="224" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="224" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<line x1="94" y1="181.778" x2="494" y2="181.778" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="181.778" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">1</text>
+<line x1="94" y1="139.556" x2="494" y2="139.556" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="139.556" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2</text>
+<line x1="94" y1="97.3333" x2="494" y2="97.3333" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="97.3333" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">3</text>
+<line x1="94" y1="55.1111" x2="494" y2="55.1111" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="55.1111" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">4</text>
+<polyline points="112.182,177.556 184.909,173.333 275.818,139.556 403.091,84.6667 475.818,143.778" style="fill:none;stroke:#fbbf24;stroke-width:3;stroke-linejoin:round"/>
+<line x1="508" y1="48" x2="534" y2="48" style="stroke:#fbbf24;stroke-width:4"/>
+<text x="542" y="48" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">dreamed</text>
+<polyline points="112.182,160.667 184.909,152.222 275.818,114.222 403.091,55.1111 475.818,135.333" style="fill:none;stroke:#38bdf8;stroke-width:3;stroke-linejoin:round"/>
+<line x1="508" y1="74" x2="534" y2="74" style="stroke:#38bdf8;stroke-width:4"/>
+<text x="542" y="74" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#38bdf8">true</text>
+<text x="294" y="264" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">hour of tomorrow</text>
+<text transform="translate(30 129) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">electricity</text></svg>
