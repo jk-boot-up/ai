@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 423 176" width="423" height="176" role="img"><rect width="423" height="176" rx="12" fill="#0f172a"/><rect x="25" y="25" width="123" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="86.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">lamp</text>
+<rect x="150" y="25" width="123" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="211.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">what it means</text>
+<rect x="275" y="25" width="123" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="336.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">what to do</text>
+<rect x="25" y="109" width="123" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="86.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">red, all the time</text>
+<rect x="150" y="109" width="123" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="211.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">too hot</text>
+<rect x="275" y="109" width="123" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="336.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">wait 20 minutes</text></svg>

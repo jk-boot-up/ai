@@ -1,0 +1,18 @@
+A manual with a table
+  22 lines, two levels of headings, and one table
+  the question: The red lamp is on all the time, what should I do?
+
+Cut gently
+  10 pieces, the first one: # Making coffee ## Small and large cups
+  complete answers: closed eyes 2, gentle 4 of 10
+
+A torn table
+  the piece it finds: The orange lamp lights up when there is too much limescale. Mix one bag of powder with a litre of water, and pour it into the tank.
+
+Headings go along
+  the piece it finds: Trouble, Lamps: | lamp | what it means | what to do | |---|---|---| | red, blinking | the tank is empty | fill in water | | red, all the time | the machine is too hot | wait for 20 minutes | | yellow | the drawer is full | empty the drawer |
+  complete answers: 10 of 10, with 7 pieces
+
+A program is not a novel
+  closed eyes: def price(cups, size): ... def __init__(sel | f): ... return self.total
+  for programs: def price(cups, size): ... return cups * each | class Till: ... return self.total

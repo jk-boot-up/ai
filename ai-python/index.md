@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **194 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **198 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -269,13 +269,13 @@ What an AI programmer does every day.
 | [05-vector-index-v1](13-ai-engineering/05-vector-index-v1/README.md) | Finding it among a million, without looking at all | by hand | [story](13-ai-engineering/05-vector-index-v1/docs/explained.md) · [animation](13-ai-engineering/05-vector-index-v1/docs/animation.html) · needs a bigger machine |
 | [05-vector-index-v2](13-ai-engineering/05-vector-index-v2/README.md) | Finding it among a million, without looking at all | with the usual library | [story](13-ai-engineering/05-vector-index-v2/docs/explained.md) · [animation](13-ai-engineering/05-vector-index-v2/docs/animation.html) · needs a bigger machine |
 | [06-splitting-documents-v1](13-ai-engineering/06-splitting-documents-v1/README.md) | Cutting a manual into pieces that make sense | by hand | [story](13-ai-engineering/06-splitting-documents-v1/docs/explained.md) · [animation](13-ai-engineering/06-splitting-documents-v1/docs/animation.html) |
-| 06-splitting-documents-v2 | Cutting a manual into pieces that make sense | with the usual library | planned |
+| [06-splitting-documents-v2](13-ai-engineering/06-splitting-documents-v2/README.md) | Cutting a manual into pieces that make sense | with the usual library | [story](13-ai-engineering/06-splitting-documents-v2/docs/explained.md) · [animation](13-ai-engineering/06-splitting-documents-v2/docs/animation.html) · needs a bigger machine |
 | [07-answers-from-documents-v1](13-ai-engineering/07-answers-from-documents-v1/README.md) | A help desk that quotes its source | by hand | [story](13-ai-engineering/07-answers-from-documents-v1/docs/explained.md) · [animation](13-ai-engineering/07-answers-from-documents-v1/docs/animation.html) |
-| 07-answers-from-documents-v2 | A help desk that quotes its source | with the usual library | planned |
+| [07-answers-from-documents-v2](13-ai-engineering/07-answers-from-documents-v2/README.md) | A help desk that quotes its source | with the usual library | [story](13-ai-engineering/07-answers-from-documents-v2/docs/explained.md) · [animation](13-ai-engineering/07-answers-from-documents-v2/docs/animation.html) · needs a bigger machine |
 | [08-better-retrieval-v1](13-ai-engineering/08-better-retrieval-v1/README.md) | Two kinds of search, and a second look at the results | by hand | [story](13-ai-engineering/08-better-retrieval-v1/docs/explained.md) · [animation](13-ai-engineering/08-better-retrieval-v1/docs/animation.html) |
-| 08-better-retrieval-v2 | Two kinds of search, and a second look at the results | with the usual library | planned |
+| [08-better-retrieval-v2](13-ai-engineering/08-better-retrieval-v2/README.md) | Two kinds of search, and a second look at the results | with the usual library | [story](13-ai-engineering/08-better-retrieval-v2/docs/explained.md) · [animation](13-ai-engineering/08-better-retrieval-v2/docs/animation.html) · needs a bigger machine |
 | 09-graph-retrieval | Questions that need several documents | with the usual library | planned |
-| 10-context-engineering | What to put in front of the model, and what to leave out | with the usual library | planned |
+| [10-context-engineering](13-ai-engineering/10-context-engineering/README.md) | What to put in front of the model, and what to leave out | with the usual library | [story](13-ai-engineering/10-context-engineering/docs/explained.md) · [animation](13-ai-engineering/10-context-engineering/docs/animation.html) · needs a bigger machine |
 | [11-evaluation-v1](13-ai-engineering/11-evaluation-v1/README.md) | Knowing whether a change made it better | by hand | [story](13-ai-engineering/11-evaluation-v1/docs/explained.md) · [animation](13-ai-engineering/11-evaluation-v1/docs/animation.html) |
 | 11-evaluation-v2 | Knowing whether a change made it better | with the usual library | planned |
 | [12-saving-calls-v1](13-ai-engineering/12-saving-calls-v1/README.md) | Not paying twice for the same question | by hand | [story](13-ai-engineering/12-saving-calls-v1/docs/explained.md) · [animation](13-ai-engineering/12-saving-calls-v1/docs/animation.html) |
