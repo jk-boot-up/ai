@@ -1,0 +1,23 @@
+Twenty answers
+  How long can I return a shoe? You have two weeks to send it back.
+  the solution says: 14 days
+  a person has marked all 20: 10 are right, 10 are wrong
+
+An examiner with a good feeling
+  agrees with the person in 10 of 20, beyond chance: 0.00
+  it calls 0 answers right, and 20 wrong
+
+Give it the solution
+  agrees with the person in 17 of 20, beyond chance: 0.70
+    says wrong: You have two weeks to send it back.
+    says wrong: Our largest size is 46.
+    says right: Yes, we have all sizes.
+
+Whoever comes first
+  8 pairs of equally good answers, each shown both ways round
+  the first place wins 3 of 16 times
+  the same answer wins both times in 3 of 8 pairs
+
+Ready-made statistics
+  only the new one right 153 times, only the old one 96 times: luck in 0.04% of all cases
+  only the new one right 12 times, only the old one 8 times: luck in 50.34% of all cases
