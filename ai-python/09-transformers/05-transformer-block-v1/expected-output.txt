@@ -1,0 +1,17 @@
+One brick
+  in: 6 words with 32 numbers each; out: 6 words with 32 numbers each
+
+Look around, then think it over
+  weights for looking 4,096, for thinking 8,352, for tidying 128
+  if the first word changes, 6 of 6 words change
+
+Tidy up
+  [100, 300, 200, 400] -> [-1.34, 0.45, -0.45, 1.34]
+
+Only add something
+  with the shortcut, the word is still 65% like before; without it 2%
+
+A tower of bricks
+  complete           size of the numbers: floor 1 1.1, floor 12 2.9; a message from the top arrives with 3.7
+  without shortcuts  size of the numbers: floor 1 0.65, floor 12 0.51; a message from the top arrives with 0.19
+  without tidying    size of the numbers: floor 1 1.1, floor 12 1.7e+02; a message from the top arrives with 2.6e+03
