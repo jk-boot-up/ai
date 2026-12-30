@@ -1,0 +1,35 @@
+Pictures and their descriptions
+  100 pictures, for example: a red square at the top left
+  never shown: a red cross, a green ring, a blue square, a yellow corner, a black bar
+
+Tell it what to draw
+  the error falls from 1.94 to 0.14
+  g . . g . . . . .      . . . . . . . . .
+  . g g . . . . . .      . . . . . . . . .
+  . g g . . . . . .      . . . . . . . . .
+  g . . g . . . . .      . . . . . . . . .
+  . . . . . . . . .      . . . . . . . . .
+  . . . . . . . . .      . . . . . . b b .
+  . . . . . . . . .      . . . . . b . . b
+  . . . . . . . . .      . . . . . b . . b
+  . . . . . . . . .      . . . . . . b b .
+
+Does it obey
+  strength 0:  63% are clear pictures,   1% show the wish
+  strength 1: 100% are clear pictures, 100% show the wish
+  strength 2: 100% are clear pictures, 100% show the wish
+
+Something it has never seen
+  the colour is right in 100%, the place in 100%, the shape in 100%, everything in 100%
+  . . . . . . . . .      . . . . . r . . r
+  . . . . . . . . .      . . . . . . r r .
+  . . . . . . . . .      . . . . . . r r .
+  . . . . . . . . .      . . . . . r . . r
+  . . . . . . . . .      . . . . . . . . .
+  b b b b . . . . .      . . . . . . . . .
+  b b b b . . . . .      . . . . . . . . .
+  b b b b . . . . .      . . . . . . . . .
+  b b b b . . . . .      . . . . . . . . .
+
+Without a wish
+  119 of 200 are clear pictures, 64 different ones
