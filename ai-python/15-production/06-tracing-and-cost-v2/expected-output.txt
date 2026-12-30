@@ -1,0 +1,39 @@
+One question, four steps
+  When are you open? The library is open from Tuesday to Saturday, from 10 to 18.
+  question
+    search
+    write
+    check
+
+A common language
+  gen_ai.request.model = qwen3:1.7b
+  gen_ai.usage.input_tokens = 84
+  gen_ai.usage.output_tokens = 19
+  that makes 0.018 cents
+
+Who reads, and who writes
+           read   written   cents
+  write     844       127   0.148
+  check     928        20   0.103
+
+The most expensive question
+  0.109 cents: Who founded the library, and what happened after that?
+    pages: history, opening
+  0.039 cents: What does it cost if my book is late?
+    pages: fines, loan
+  0.029 cents: When are you open?
+    pages: opening, loan
+
+Only one page
+  two pages for each question: 0.251 cents, 6 of 6 answers confirmed
+  one page for each question:  0.230 cents, 6 of 6 answers confirmed
+
+A check that says yes to everything
+  What does it cost if my book is late?
+  with two pages: The cost of a late book depends on the library's policy, but if the book is late, the cost may increase based on the number of days it is overdue.
+  with one page:  The cost depends on the number of days the book is late. If it is late for one day, the cost is 20 cents.
+  the check said yes both times
+
+Nothing private
+  asked:   My number is 0170 5551234. Can you call me when the book is there?
+  written: My number is [hidden]. Can you call me when the book is there?
