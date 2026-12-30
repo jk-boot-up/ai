@@ -1,0 +1,31 @@
+A closed box
+  1,810 numbers, and 97% of the new digits are right
+
+When does it call
+  of the 50 pictures for which one unit calls the loudest, 98% show a 3
+  another one calls for 5 different digits
+
+What does it look at
+  ....##..
+  ..#..#..
+  .#--#...
+  ..-##--.
+  .--##.-.
+  ..-..#..
+  .....##.
+  ........
+
+Switch it off
+  all digits: 97% right before, 89% after
+  the 8 loses the most: 40% of them are no longer recognised
+
+What it knows without being asked
+  even or odd can be read off the units: 92% right
+  off a network that has learned nothing: 88% right
+  nobody had ever told it anything about even and odd
+
+Turn the knob
+  pushed by 0: 100% are a 1,   0% are a 7
+  pushed by 2:  37% are a 1,  27% are a 7
+  pushed by 4:   0% are a 1,  80% are a 7
+  pushed by 8:   0% are a 1, 100% are a 7
