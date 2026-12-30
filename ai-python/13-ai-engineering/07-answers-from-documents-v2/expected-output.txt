@@ -1,0 +1,27 @@
+Without any papers
+  Which day is the garbage collected?
+  The garbage is collected on Mondays.
+  right: 1 of 12
+
+Look it up first
+  the nearest pages: Rubbish, Departure
+  the page with the answer comes first: 12 of 12
+
+And then answer
+  Tuesday
+  [Departure] The bins are emptied every Tuesday.
+  right: 9 of 12
+
+What is not in the folder
+  Is there a swimming pool? I do not know.
+  How much is the deposit? I do not know.
+  Which bus goes to the beach? I do not know.
+  honestly said no: without papers 0, with papers 6 of 6
+
+Only what can be proven
+  the model said the page is Departure, and the program found it on: Rubbish
+  honestly said no: 6 of 6
+  right: 9 of 12, wrong: 3
+    How do I get online? Pull out the plug and wait for a minute.
+    Where do I throw away empty bottles? Empty bottles are thrown into the blue bin.
+    What do I do with the sheets when I go home? Put the sheets in the blue bin
