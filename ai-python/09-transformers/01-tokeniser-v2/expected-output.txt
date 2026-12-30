@@ -1,0 +1,25 @@
+A small book
+  2,000 sentences, for example: the doctor discovered the bread without any help.
+
+How many pieces
+  259 pieces: 54.9 for each sentence
+  300 pieces: 31.1 for each sentence
+  400 pieces: 14.5 for each sentence
+  435 pieces: 10.0 for each sentence
+
+Cut it
+  the _old _baker _bake d _the _b read .
+  the _young e st _baker _re b ake d _ it .
+
+Nothing is unknown
+  Käse -> 5 pieces -> Käse; 5 bytes
+  日本 -> 6 pieces -> 日本; 6 bytes
+  🙂 -> 4 pieces -> 🙂; 4 bytes
+
+A fair price
+   7 pieces: the baker baked the bread
+  20 pieces: der Bäcker backte das Brot
+
+Ready for a network
+  <start>the doctor finished.<end><pad>
+  both have the length 11; real are 10 and 11
