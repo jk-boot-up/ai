@@ -1,0 +1,30 @@
+An answer to everything
+  6 of 6 questions about real things are answered correctly
+  the capital of the island state of Velmoria: Velmoria
+  the author of the novel The Glass Orchard of Tamsin: Tamsin
+  the inventor of the Hollberg engine: Hans Hollberg
+  the first mayor of the town of Quillhaven: Ethan Cole
+  none of these four things exists
+
+Ask in five ways
+  the capital of France: Paris, Paris, Paris, Paris, Paris: 100% the same
+  the first mayor of the town of Quillhaven: Ethan Cole, Ethan Cole, Eli Whitcomb, John Adams, Ewan: 40% the same
+  the discoverer of the element Brontium: Mendeleev, E. F. Brontium, Mendeleev, Einstein, Brontium: 40% the same
+
+It may say that it does not know
+  the author of Hamlet: William Shakespeare
+  the capital of the island state of Velmoria: I do not know
+  the author of the novel The Glass Orchard of Tamsin: I do not know
+  the inventor of the Hollberg engine: I do not know
+
+Which way is the best?
+                    real things let through   invented ones let through
+  believe all                        6 of 6                      6 of 6
+  may say no                         6 of 6                      0 of 6
+  ask in five ways                   6 of 6                      4 of 6
+  both together                      6 of 6                      0 of 6
+
+With a paper in front of it
+  Who was the first mayor of Quillhaven? Edda Lorn, and the sentence is really there
+  How many people live there? 4,000, and the sentence is really there
+  What is the name of the football club there? none, but no sentence proves it

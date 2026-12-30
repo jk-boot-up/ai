@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **234 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **235 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -344,7 +344,7 @@ What can go wrong, how to measure it, and what to do.
 | [03-fooled-models-v2](16-trust/03-fooled-models-v2/README.md) | A panda that becomes something else | with the usual library | [story](16-trust/03-fooled-models-v2/docs/explained.md) · [animation](16-trust/03-fooled-models-v2/docs/animation.html) |
 | [04-privacy-v1](16-trust/04-privacy-v1/README.md) | Learning from data without giving it away | by hand | [story](16-trust/04-privacy-v1/docs/explained.md) · [animation](16-trust/04-privacy-v1/docs/animation.html) |
 | [04-privacy-v2](16-trust/04-privacy-v2/README.md) | Learning from data without giving it away | with the usual library | [story](16-trust/04-privacy-v2/docs/explained.md) · [animation](16-trust/04-privacy-v2/docs/animation.html) |
-| 05-invented-answers | Noticing when a model makes things up | with the usual library | planned |
+| [05-invented-answers](16-trust/05-invented-answers/README.md) | Noticing when a model makes things up | with the usual library | [story](16-trust/05-invented-answers/docs/explained.md) · [animation](16-trust/05-invented-answers/docs/animation.html) · needs a bigger machine |
 | [06-looking-inside-v1](16-trust/06-looking-inside-v1/README.md) | What a single unit has learned | by hand | [story](16-trust/06-looking-inside-v1/docs/explained.md) · [animation](16-trust/06-looking-inside-v1/docs/animation.html) |
 | [06-looking-inside-v2](16-trust/06-looking-inside-v2/README.md) | What a single unit has learned | with the usual library | [story](16-trust/06-looking-inside-v2/docs/explained.md) · [animation](16-trust/06-looking-inside-v2/docs/animation.html) · needs a bigger machine |
 | 07-red-teaming | Attacking your own assistant before others do | with the usual library | planned |
