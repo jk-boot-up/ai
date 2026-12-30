@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>State-Space Models with PyTorch, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>State-Space Models with PyTorch</h1><p class="sub">Whoever writes everything down soon has a full note. Whoever chooses can read for ever.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "A diary full of small talk", "say": "You are reading a very long diary. What there was for lunch, what the weather was like, whom somebody met on the stairs. And every now and then, there is something really important. In our diary, a bell rings before each important word. That happens three times. At the end, you have to say what these three words were. The mean thing is that the same words also occur in the small talk, without a bell. So you cannot simply remember certain words. You have to notice when it matters. How would you do it, with only one small note?", "caption": "only what follows the bell counts", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 112 140\" width=\"112\" height=\"140\" role=\"img\" style=\"max-width:100%;height:auto\"><\/svg>", "printed": ["12 15 5 0 3 11 BELL 5 9 3 5 2 4 7 6 8 BELL 6 10 1 BELL 7 7 14", "what follows the bell is important: [5, 6, 7]"]}, {"title": "Note everything, or choose", "say": "We train two readers. The first one has a fixed rule: with every word, a certain share of the old fades, and the new comes in. It is always the same, whether it is small talk or a treasure. The second one may choose. For each word, it decides for itself: do I keep my note as it is, or do I open the door and let the new in? After the training, the first one is right in ninety-eight percent, and the second one in one hundred. That is hardly a difference. So is all this choosing not worth it at all?", "caption": "hardly any difference, it seems", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 164\" width=\"560\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">right, with 24 words<\/text>\n<text x=\"180\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">notes everything<\/text>\n<rect x=\"190\" y=\"60\" width=\"284.2\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"483.2\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">98%<\/text>\n<text x=\"180\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">chooses<\/text>\n<rect x=\"190\" y=\"100\" width=\"290\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"489\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">100%<\/text><\/svg>", "printed": ["notes everything  98% right", "chooses           100% right"]}, {"title": "And now a longer diary", "say": "Then we give both a longer diary. They have practised with twenty-four words. With forty-eight, the first one falls to eighty-three percent. With ninety-six, to fifty. And with four hundred words, it is down to fifteen, and that is almost pure guessing. All the small talk has washed away what was important. And the second one? One hundred percent, with forty-eight, with ninety-six, and also with four hundred! With small talk, it simply keeps its door shut. So nothing can blur, no matter how long somebody goes on chatting.", "caption": "with small talk, the door stays shut", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 254\" width=\"378\" height=\"254\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"159\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">notes everything<\/text>\n<text x=\"289\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">chooses<\/text>\n<text x=\"84\" y=\"76\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">24 words<\/text>\n<rect x=\"95\" y=\"55\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"159\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">98%<\/text>\n<rect x=\"225\" y=\"55\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"289\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">100%<\/text>\n<text x=\"84\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">48<\/text>\n<rect x=\"95\" y=\"99\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"159\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">83%<\/text>\n<rect x=\"225\" y=\"99\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"289\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">100%<\/text>\n<text x=\"84\" y=\"164\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">96<\/text>\n<rect x=\"95\" y=\"143\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"159\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">50%<\/text>\n<rect x=\"225\" y=\"143\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"289\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">100%<\/text>\n<text x=\"84\" y=\"208\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">400<\/text>\n<rect x=\"95\" y=\"187\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"159\" y=\"208\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">15%<\/text>\n<rect x=\"225\" y=\"187\" width=\"128\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"289\" y=\"208\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">100%<\/text><\/svg>", "printed": [" 24 words: chooses 100%, notes everything 98%", " 48 words: chooses 100%, notes everything 83%", " 96 words: chooses 100%, notes everything 50%", "400 words: chooses 100%, notes everything 15%"]}, {"title": "The size of the note", "say": "How much does the reader carry around? After twenty-four words, it is two hundred and fifty-six numbers. After four hundred words, it is still two hundred and fifty-six. A transformer of the same size has to keep something for every single word. After four hundred words, that would be over a hundred thousand numbers. And with a whole book, it would be millions. That is why such readers are interesting for small devices, and for everything that never ends, such as sound, or the values of a sensor. They never have to stop and tidy up.", "caption": "the note never grows", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 538 164\" width=\"538\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">numbers to keep after 400 words<\/text>\n<text x=\"151.5\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">with a note<\/text>\n<rect x=\"161.5\" y=\"60\" width=\"1.5\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"172\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">256<\/text>\n<text x=\"151.5\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">a transformer<\/text>\n<rect x=\"161.5\" y=\"100\" width=\"270\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"440.5\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">102,400<\/text><\/svg>", "printed": ["after  24 words: 256 numbers; a transformer of this size would keep 6,144", "after 400 words: 256 numbers; a transformer of this size would keep 102,400"]}, {"title": "Take a break", "say": "And there is one more nice thing. You can stop at any time. We let the reader read seventeen words, and put the note into a drawer. Later, we take it out again, and read the rest. The answer is exactly the same as without a break. Because everything it knows about the past is on this note, and on nothing else. Only one little thing had to be put with it: the very last word, because the bell might just have rung. You could even copy the note, and go on with two different endings of the story.", "caption": "everything it knows is on the note", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 96\" width=\"586\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"99\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">read a part<\/text>\n<rect x=\"218\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"293\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">put the note away<\/text>\n<line x1=\"176\" y1=\"48\" x2=\"215\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"215,48 202,41.5 202,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"412\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"487\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">go on later<\/text>\n<line x1=\"370\" y1=\"48\" x2=\"409\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"409,48 396,41.5 396,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["the first part, a break, and then the rest: the same answer True"]}, {"title": "What to remember", "say": "To sum up. A small note is quick, and never grows. But what is on it has to be chosen well. If everything is noted, small talk slowly washes away what is important. If each word decides for itself whether it gets in, the memory lasts almost for ever. For exact details from far back, looking back is still better, though. That is why many new models mix both kinds of floors. So far, all our models can only go on with a text. How do they learn to answer when somebody asks them something?", "caption": "choose what is worth a note", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 96\" width=\"586\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"99\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">a word<\/text>\n<rect x=\"218\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"293\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">is it important?<\/text>\n<line x1=\"176\" y1=\"48\" x2=\"215\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"215,48 202,41.5 202,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"412\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"487\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">only then a note<\/text>\n<line x1=\"370\" y1=\"48\" x2=\"409\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"409,48 396,41.5 396,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": [" 24 words: chooses 100%, notes everything 98%", " 48 words: chooses 100%, notes everything 83%", " 96 words: chooses 100%, notes everything 50%", "400 words: chooses 100%, notes everything 15%"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const browserVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say);
+    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
+  clip.onended = finish; clip.onerror = browserVoice;
+  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+A diary full of small talk
+  12 15 5 0 3 11 BELL 5 9 3 5 2 4 7 6 8 BELL 6 10 1 BELL 7 7 14
+  what follows the bell is important: [5, 6, 7]
+
+Note everything, or choose
+  notes everything  98% right
+  chooses           100% right
+
+Longer than in training
+   24 words: chooses 100%, notes everything 98%
+   48 words: chooses 100%, notes everything 83%
+   96 words: chooses 100%, notes everything 50%
+  400 words: chooses 100%, notes everything 15%
+
+The size of the note
+  after  24 words: 256 numbers; a transformer of this size would keep 6,144
+  after 400 words: 256 numbers; a transformer of this size would keep 102,400
+
+Read in two parts
+  the first part, a break, and then the rest: the same answer True
