@@ -1,0 +1,17 @@
+Two writers
+  the master has 107,200 weights, the helper 10,032: 11 times fewer
+
+The master alone
+  60 stories, 1,930 words, 1,930 calls; 93% without a mistake
+
+Together
+  60 stories, 1,936 words, 477 calls of the master: 4.1 words for each; 92% without a mistake
+  79% of the guesses counted
+  one day max went to the park . in the park he met a cat . the cat purred loudly . he ate a cake and the cat went home with max .
+
+Always the likeliest word
+  with and without the helper, exactly the same story: 20 of 20
+
+A helper without a network
+  he guesses that the story repeats itself: 1.03 words for each call, and he costs nothing
+  the same story as the master alone: True
