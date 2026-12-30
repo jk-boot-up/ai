@@ -1,0 +1,15 @@
+Three landscapes, four ways
+                          k-means  family tree       DBSCAN      HDBSCAN
+  a ring in a ring          -0.00         0.16         1.00         1.00
+  dense and thin             0.97         0.99         0.87         0.97
+  round clouds               0.93         0.92         0.76         0.67
+  1 is perfect, 0 is chance
+
+One reach does not fit all
+  DBSCAN   groups: 4, alone in the thin village: 32%
+  HDBSCAN  groups: 3, alone in the thin village: 4%
+
+The rule for joining
+  nearest points   1.00 for the rings
+  farthest points  0.13 for the rings
+  smallest spread  0.16 for the rings
