@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **85 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **89 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -128,10 +128,10 @@ Networks that look at pictures.
 | [01-convolution-v2](06-vision/01-convolution-v2/README.md) | A small window that slides over a photo | with the usual library | [story](06-vision/01-convolution-v2/docs/explained.md) · [animation](06-vision/01-convolution-v2/docs/animation.html) |
 | [02-convolutional-network-v1](06-vision/02-convolutional-network-v1/README.md) | Handwritten digits, much better | by hand | [story](06-vision/02-convolutional-network-v1/docs/explained.md) · [animation](06-vision/02-convolutional-network-v1/docs/animation.html) |
 | [02-convolutional-network-v2](06-vision/02-convolutional-network-v2/README.md) | Handwritten digits, much better | with the usual library | [story](06-vision/02-convolutional-network-v2/docs/explained.md) · [animation](06-vision/02-convolutional-network-v2/docs/animation.html) |
-| 03-residual-network | A shortcut that makes very deep networks work | with the usual library | planned |
-| 04-transfer-learning | A model that already knows pictures learns your pets | with the usual library | planned |
-| 05-object-detection | Where are the cars in the street | with the usual library | planned |
-| 06-segmentation | Which pixels are road | with the usual library | planned |
+| [03-residual-network](06-vision/03-residual-network/README.md) | A shortcut that makes very deep networks work | with the usual library | [story](06-vision/03-residual-network/docs/explained.md) · [animation](06-vision/03-residual-network/docs/animation.html) |
+| [04-transfer-learning](06-vision/04-transfer-learning/README.md) | A model that already knows pictures learns your pets | with the usual library | [story](06-vision/04-transfer-learning/docs/explained.md) · [animation](06-vision/04-transfer-learning/docs/animation.html) · needs a bigger machine |
+| [05-object-detection](06-vision/05-object-detection/README.md) | Where are the cars in the street | with the usual library | [story](06-vision/05-object-detection/docs/explained.md) · [animation](06-vision/05-object-detection/docs/animation.html) · needs a bigger machine |
+| [06-segmentation](06-vision/06-segmentation/README.md) | Which pixels are road | with the usual library | [story](06-vision/06-segmentation/docs/explained.md) · [animation](06-vision/06-segmentation/docs/animation.html) · needs a bigger machine |
 
 ## 7. Words and sequences
 

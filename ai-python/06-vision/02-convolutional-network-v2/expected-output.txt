@@ -1,0 +1,29 @@
+The network
+  14,474 weights in 3 layers of windows
+
+It learns to read
+  surprise 2.30 -> 0.002; new digits: 98.0% right
+
+More examples for free
+  learned only as they are  new digits 98.0%, turned ones 54.6%
+  learned shaken as well    new digits 97.2%, turned ones 84.4%
+
+Only a few examples
+  150 digits, as they are  82.8%
+  150 digits, shaken       84.0%
+
+What does it look at
+                                 . . . . . . . . . . . .
+                                 . . . . . . . . . . . .
+                                 . . . . . . . . . . . .
+                                 . . . . . . . . . . . .
+                                 . . . . . . . . . . . .
+                                 . . . . . . . ####. . .
+              oo@@@@oo           . . . . . . ######. . .
+            oooo::OO::           . . . . . . . . . . . .
+            OO::  oo..           . . . . . ########. . .
+            ..  ..oo             . . . . . ########. . .
+              OO@@@@::           . . . . . . . . . . . .
+            ..OOOO::             . . . . . . . . . . . .
+              ::::               . . . . . . . . . . . .
+              OO..               . . . . . . . . . . . .
