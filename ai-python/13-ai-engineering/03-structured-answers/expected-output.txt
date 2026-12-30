@@ -1,0 +1,36 @@
+A letter with numbers
+  Hello, this is Lee's Bikes. On 1 June 2026 you got two tyres for 25 euros each and a bell for 8. That makes 58 euros.
+
+Ask nicely
+  the answer begins with: Here's the invoice converted into JSON: ```json { "company":
+  a program says: this is not pure JSON
+  usable: 0 of 12 invoices
+
+Give it a form
+  {"company": "Lee's Bikes", "date": "2026-06-01", "items": [{"name": "tyre", "pieces": 2, "price": 25}, {"name": "bell", "pieces": 1, "price": 8}], "total": 58}
+  pure data: 12 of 12, everything right: 9 of 12
+
+Check it
+  Quick Print, 8 August 2026. 200 flyers, : the items add up to 9750, but the total is 105. The price has to be that of a single piece
+  Tea House, 17 November 2026: 6 cups 48 e: the items add up to 388, but the total is 98. The price has to be that of a single piece
+  Green Farm, 2 September 2026. A dozen eg: the items add up to 106.2, but the total is 24.6. The price has to be that of a single piece
+
+Send it back
+  Quick Print, 8 August 2026. 200 flyers, : 3 attempts, still wrong
+  Tea House, 17 November 2026: 6 cups 48 e: 3 attempts, still wrong
+  Green Farm, 2 September 2026. A dozen eg: 3 attempts, still wrong
+  everything right: 9 of 12
+
+Let the program do the sums
+  the model reads:      6 pieces at 48, 2 pieces at 50
+  the program divides:  6 pieces at 8, 2 pieces at 25
+  everything right: 11 of 12
+
+What no check can see
+  Quick Print, 8 August 2026.: every check is passed
+  the date in the data: 2026-08-01, and on the invoice: 2026-08-08
+
+An invoice that is wrong itself
+  Miller Ltd, 5 May 2026. 3 chairs at 40 euros each. Total 150 euros.
+  sent back: after 2 attempts, the total is suddenly 120
+  only checked: the items add up to 120, but the total is 150. The price has to be that of a single piece

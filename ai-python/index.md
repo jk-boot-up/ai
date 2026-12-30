@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **193 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **194 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -263,7 +263,7 @@ What an AI programmer does every day.
 | --- | --- | --- | --- |
 | [01-calling-a-model](13-ai-engineering/01-calling-a-model/README.md) | One program for local models and for paid services | with the usual library | [story](13-ai-engineering/01-calling-a-model/docs/explained.md) · [animation](13-ai-engineering/01-calling-a-model/docs/animation.html) · needs a bigger machine |
 | [02-prompts](13-ai-engineering/02-prompts/README.md) | The same question, asked badly and well | with the usual library | [story](13-ai-engineering/02-prompts/docs/explained.md) · [animation](13-ai-engineering/02-prompts/docs/animation.html) · needs a bigger machine |
-| 03-structured-answers | An invoice turned into clean data | with the usual library | planned |
+| [03-structured-answers](13-ai-engineering/03-structured-answers/README.md) | An invoice turned into clean data | with the usual library | [story](13-ai-engineering/03-structured-answers/docs/explained.md) · [animation](13-ai-engineering/03-structured-answers/docs/animation.html) · needs a bigger machine |
 | [04-embedding-search-v1](13-ai-engineering/04-embedding-search-v1/README.md) | Finding a recipe by meaning | by hand | [story](13-ai-engineering/04-embedding-search-v1/docs/explained.md) · [animation](13-ai-engineering/04-embedding-search-v1/docs/animation.html) |
 | [04-embedding-search-v2](13-ai-engineering/04-embedding-search-v2/README.md) | Finding a recipe by meaning | with the usual library | [story](13-ai-engineering/04-embedding-search-v2/docs/explained.md) · [animation](13-ai-engineering/04-embedding-search-v2/docs/animation.html) · needs a bigger machine |
 | [05-vector-index-v1](13-ai-engineering/05-vector-index-v1/README.md) | Finding it among a million, without looking at all | by hand | [story](13-ai-engineering/05-vector-index-v1/docs/explained.md) · [animation](13-ai-engineering/05-vector-index-v1/docs/animation.html) · needs a bigger machine |
