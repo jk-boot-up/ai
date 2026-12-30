@@ -1,0 +1,24 @@
+Sentences for the translators
+  the new big old hat buys the new green old man today
+    -> heute kauft der neu gross alt hut der neu gruen alt mann
+  the old tree buys the big hat today
+    -> heute kauft der alt baum der gross hut
+
+Remember, or look back
+  one thought    surprise 2.58 -> 0.248
+  may look back  surprise 2.56 -> 0.002
+
+The longer the sentence
+  words             6     8    10    12
+  one thought    100%   90%   43%    6%
+  may look back  100%  100%  100%  100%
+
+Where does it look
+  writes heute   looks at today  100%
+  writes kauft   looks at buys   100%
+  writes der     looks at the    100%
+  writes alt     looks at old    100%
+  writes mann    looks at man    100%
+  writes der     looks at the    100%
+  writes rot     looks at red    100%
+  writes hut     looks at hat    100%
