@@ -1,0 +1,28 @@
+A card for each tool
+  calculate: Calculates with two numbers. The sign is one of + - * /
+    needs first (number), sign (string), second (number)
+  weekday: Says which day of the week a date is. The date looks like 2031-05-17.
+    needs day (string)
+  date_after: Says which date it is some days after a given date. The date looks like 2031-05-17.
+    needs day (string), days (integer)
+
+The model fills in the card
+  What is 387 times 46?
+    calculate {"first": 387, "second": 46, "sign": "*"} -> 17802
+    The result of 387 multiplied by 46 is 17802.
+  My parcel was sent on 2027-02-25 and takes 9 days. On which date does it arrive?
+    date_after {"day": "2027-02-25", "days": 9} -> 2027-03-06
+    The parcel will arrive on 2027-03-06.
+
+No tool at all
+  What is the opposite of cold?
+    no tool: The opposite of cold is not a numerical value, but rather a concept. In some contexts, the opposite of cold could be warm. However, this depends on the specific context or field of study.
+
+Check what was filled in
+  weekday with the ninth of March -> this does not work: ValueError Invalid isoformat string: 'the ninth of March'
+  weekday without a day -> missing: day
+  weather -> there is no tool weather, only calculate, weekday, date_after
+
+Good cards and bad cards
+  good cards: the right choice 11 of 11 times, right answers 8 of 8
+  bad cards: the right choice 4 of 11 times, right answers 2 of 8

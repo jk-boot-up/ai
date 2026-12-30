@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tool Use, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Tool Use</h1><p class="sub">The model picks a card, fills it in, and hands it over. With good cards, it is always right. With bad ones, it gropes in the dark.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "A card for each tool", "say": "You have a new colleague who is very willing, but sits in a room without windows. They can only reach the outside world with cards. On each card, there is a tool. One calculates with two numbers. One says which day of the week a date is. And one says which date it is some days later. Below that, there are fields: a number, a sign, another number. We do not write these cards by hand. The program reads them off the functions themselves, from the name, the description, and the notes in the code. So the card always fits the tool.", "caption": "what the tool does, and what it needs", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 428 180\" width=\"428\" height=\"180\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"84\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">calculate<\/text>\n<rect x=\"95\" y=\"25\" width=\"153\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"171.5\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">calculates<\/text>\n<rect x=\"250\" y=\"25\" width=\"153\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"326.5\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">number, sign, number<\/text>\n<text x=\"84\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">weekday<\/text>\n<rect x=\"95\" y=\"69\" width=\"153\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"171.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">day of the week<\/text>\n<rect x=\"250\" y=\"69\" width=\"153\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"326.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">a date<\/text>\n<text x=\"84\" y=\"134\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">date after<\/text>\n<rect x=\"95\" y=\"113\" width=\"153\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"171.5\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">date some days later<\/text>\n<rect x=\"250\" y=\"113\" width=\"153\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"326.5\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">a date, a number<\/text><\/svg>", "printed": ["calculate: Calculates with two numbers. The sign is one of + - * /", "  needs first (number), sign (string), second (number)", "weekday: Says which day of the week a date is. The date looks like 2031-05-17.", "  needs day (string)", "date_after: Says which date it is some days after a given date. The date looks like 2031-05-17.", "  needs day (string), days (integer)"]}, {"title": "It fills in the card", "say": "My parcel was sent on the twenty-fifth of February, and takes nine days. When will it arrive? Nobody has mentioned a tool. But the model takes the third card, and fills it in: the date, and the number nine. The program works it out: the sixth of March. And the model turns it into a friendly sentence. By hand, we had to look for a line in the text, and hope that it was written properly. Now a form comes back, neatly divided into fields. Today's models have practised that in their training. It is like the difference between a note on a napkin, and an order form.", "caption": "an order form instead of a napkin", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 96\" width=\"586\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"99\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">in nine days?<\/text>\n<rect x=\"218\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"293\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">the card, filled in<\/text>\n<line x1=\"176\" y1=\"48\" x2=\"215\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"215,48 202,41.5 202,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"412\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"487\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">the sixth of March<\/text>\n<line x1=\"370\" y1=\"48\" x2=\"409\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"409,48 396,41.5 396,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["What is 387 times 46?", "  calculate {\"first\": 387, \"second\": 46, \"sign\": \"*\"} -> 17802", "  The result of 387 multiplied by 46 is 17802.", "My parcel was sent on 2027-02-25 and takes 9 days. On which date does it arrive?", "  date_after {\"day\": \"2027-02-25\", \"days\": 9} -> 2027-03-06", "  The parcel will arrive on 2027-03-06."]}, {"title": "No tool at all", "say": "What is the opposite of cold? For that, nobody needs a calculator. Does our model notice? Yes, it leaves all the cards on the table, and answers by itself. The answer is a bit long-winded, but it says warm. That sounds like a small thing, but it is not. Imagine somebody who has just got a new hammer, and now treats everything like a nail. Each needless call costs time, and perhaps money. So whoever tests an assistant with tools should also ask questions for which no tool is needed. We have three of those among our eleven, and it gets all three right.", "caption": "not everything is a nail", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 601 96\" width=\"601\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"101.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">the opposite of cold?<\/text>\n<rect x=\"223\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:none;stroke:var(--vk-475569, #475569);stroke-width:1.5\"/>\n<text x=\"300.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">no card<\/text>\n<line x1=\"181\" y1=\"48\" x2=\"220\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"220,48 207,41.5 207,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"422\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"499.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">warm<\/text>\n<line x1=\"380\" y1=\"48\" x2=\"419\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"419,48 406,41.5 406,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["What is the opposite of cold?", "  no tool: The opposite of cold is not a numerical value, but rather a concept. In some contexts, the opposite of cold could be warm. However, this depends on the specific context or field of study."]}, {"title": "Check what was filled in", "say": "The form is tidy, but is the content right, too? The field for the date might say, the ninth of March. That is a date for you and me, but not for our function. Or a field stays empty. Or the model invents a tool that does not exist, a weather service, for example. So before we run anything, we check it. And as before, we do not just say no. We say which field is missing, or which tools there really are. This text goes back to the model, and it can try again. A good shop assistant would do the same: we do not have that one, but we have these three.", "caption": "first check, and only then run", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 283 180\" width=\"283\" height=\"180\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"84\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">the ninth of March<\/text>\n<rect x=\"95\" y=\"25\" width=\"163\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"176.5\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">not a proper date<\/text>\n<text x=\"84\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">an empty field<\/text>\n<rect x=\"95\" y=\"69\" width=\"163\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"176.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">missing: day<\/text>\n<text x=\"84\" y=\"134\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">weather<\/text>\n<rect x=\"95\" y=\"113\" width=\"163\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"176.5\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">there is no such tool<\/text><\/svg>", "printed": ["weekday with the ninth of March -> this does not work: ValueError Invalid isoformat string: 'the ninth of March'", "weekday without a day -> missing: day", "weather -> there is no tool weather, only calculate, weekday, date_after"]}, {"title": "Good cards and bad cards", "say": "Now an experiment. We take the same tools and the same model, and change only the text on the cards. The names are now tool A, tool B and tool C, and for each of them it says: a useful tool. That is about what many programmers write in a hurry. What happens? With the good cards, the choice was right eleven times out of eleven. With the bad ones, it is four. And instead of eight right answers, there are two. Nothing is broken. The model is simply groping in the dark, because it sees nothing but the card. These few words are the most important lines in the whole program.", "caption": "the same tools, with different words on them", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 529 164\" width=\"529\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">the right choice<\/text>\n<text x=\"123\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">good cards<\/text>\n<rect x=\"133\" y=\"60\" width=\"280\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"422\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">11 of 11<\/text>\n<text x=\"123\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">bad cards<\/text>\n<rect x=\"133\" y=\"100\" width=\"101.818\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"243.818\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">4 of 11<\/text><\/svg>", "printed": ["good cards: the right choice 11 of 11 times, right answers 8 of 8", "bad cards: the right choice 4 of 11 times, right answers 2 of 8"]}, {"title": "What to remember", "say": "To sum up. A tool is an ordinary function with a card. On the card, it says what the tool does, and what it needs. The model decides whether it needs one, and which, and fills in the form. Your program checks it, runs it, and gives back the result, or a helpful complaint. Take your time over the words on the card, and write them as if for a new colleague. And test questions that need no tool as well. So far, one tool was enough each time. But often, one step only leads to the next. For that, we need a loop, and this is how a tool user becomes an agent.", "caption": "write each card as if for a new colleague", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 556 96\" width=\"556\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"140\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"94\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">a good card<\/text>\n<rect x=\"208\" y=\"24\" width=\"140\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"278\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">a check<\/text>\n<line x1=\"166\" y1=\"48\" x2=\"205\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"205,48 192,41.5 192,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"392\" y=\"24\" width=\"140\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"462\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">a clear answer<\/text>\n<line x1=\"350\" y1=\"48\" x2=\"389\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"389,48 376,41.5 376,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["good cards: the right choice 11 of 11 times, right answers 8 of 8", "bad cards: the right choice 4 of 11 times, right answers 2 of 8"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const browserVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say);
+    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
+  clip.onended = finish; clip.onerror = browserVoice;
+  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); draw();
+</script>
+</body>
+</html>
