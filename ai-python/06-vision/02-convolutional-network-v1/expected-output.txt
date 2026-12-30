@@ -1,0 +1,31 @@
+Digits anywhere on the sheet
+  1,297 to learn from, 500 for the exam, sheets of 14 x 14
+                              
+                              
+                              
+                              
+                              
+                              
+              OO::            
+            ::OO              
+            OO..              
+            @@                
+            @@oooooo          
+            @@oo..::oo        
+            OOoo..OOoo        
+              oo@@oo          
+  this is a 6
+
+The way through the network
+  sheet 1 x 14 x 14 -> windows 16 x 12 x 12 -> bend 16 x 12 x 12 -> strongest 16 x 6 x 6 -> windows 32 x 4 x 4 -> bend 32 x 4 x 4 -> strongest 32 x 2 x 2 -> full 10
+
+Weights
+  with windows 6,090, without 13,258
+
+Both learn
+  without windows  surprise 2.33 -> 0.13, known 99.2%, new 68.2%
+  with windows     surprise 2.32 -> 0.00, known 100.0%, new 91.0%
+
+Move a digit by one point
+  without windows  says the same as before for 60%
+  with windows     says the same as before for 84%
