@@ -1,0 +1,22 @@
+A cake with three cooks
+  forwards: flour 2, dough 4, with heat 3 the cake is 12 dark; wanted 10, so 2 too much
+  backwards: one more heat makes it 4 darker, one more dough 3, one more flour 2 times 3 = 6
+
+Blame for every weight
+  the first weights: +0.0039, -0.0198, +0.0060
+  by trying each:    +0.0039, -0.0198, +0.0060
+  the largest difference anywhere: less than one in a million
+
+One walk back is enough
+         13 weights: by trying        26 walks, with blame 1 forwards and 1 back
+     10,000 weights: by trying    20,000 walks, with blame 1 forwards and 1 back
+  1,000,000 weights: by trying 2,000,000 walks, with blame 1 forwards and 1 back
+
+The light with two switches
+  surprise: 0.75 at the start, 0.38 after 100 rounds, 0.003 after 2,000
+  answers: 0.00, 1.00, 1.00, 0.00; right would be 0, 1, 1, 0
+
+Two villages along a river
+   1 hidden neurons: 90% right on new houses
+   3 hidden neurons: 98% right on new houses
+  16 hidden neurons: 99% right on new houses
