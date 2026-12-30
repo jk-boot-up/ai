@@ -1,0 +1,23 @@
+A real mountain
+  a network with 8,970 weights, 1,297 digits to learn from
+
+The same race for all
+  plain steps   loss 2.26 after one round, 0.390 after ten; exam 90.2%
+  rolling ball  loss 1.31 after one round, 0.021 after ten; exam 97.8%
+  Adam          loss 0.82 after one round, 0.052 after ten; exam 95.6%
+  AdamW         loss 0.83 after one round, 0.057 after ten; exam 95.4%
+
+How large may a step be
+  loss after ten rounds    0.0003     0.003      0.03       0.3
+  plain steps               2.302     2.278     1.054     0.056
+  Adam                      0.482     0.052     0.032     2.322
+
+A plan for the steps
+  size of step 1, 10, 50 and 100: 0.0010, 0.0100, 0.0060, 0.0000
+  always 0.01  loss 0.0617, exam 95.4%
+  with a plan  loss 0.0197, exam 96.9%
+
+How large a handful
+    8 digits at once: loss 0.080 after five rounds, exam 95.4%
+   32 digits at once: loss 0.120 after five rounds, exam 94.4%
+  256 digits at once: loss 0.832 after five rounds, exam 83.6%
