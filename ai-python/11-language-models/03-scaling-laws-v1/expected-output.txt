@@ -1,0 +1,26 @@
+Larger and larger models
+    8 weights: error 0.0791
+   16 weights: error 0.0278
+   32 weights: error 0.0101
+   64 weights: error 0.0036
+  128 weights: error 0.0030
+
+A straight line
+  from the first four: error = 1.7 / weights^1.48; twice as large means 64% less error
+  the rule says 0.0013 for 128 weights, and it really is 0.0030
+
+More and more examples
+    100 examples: small model 0.053, large model 0.237
+    400 examples: small model 0.034, large model 0.049
+  1,600 examples: small model 0.029, large model 0.009
+  6,400 examples: small model 0.028, large model 0.003
+
+How to spend the budget
+    4,000: 8 weights 0.081, 16 weights 0.035, 32 weights 0.042, 64 weights 0.184, 128 weights 0.545
+   40,000: 8 weights 0.079, 16 weights 0.028, 32 weights 0.012, 64 weights 0.013, 128 weights 0.070
+  400,000: 8 weights 0.079, 16 weights 0.028, 32 weights 0.010, 64 weights 0.004, 128 weights 0.005
+
+Both have to grow
+    4,000: best with  16 weights and   250 examples, error 0.035
+   40,000: best with  32 weights and 1,250 examples, error 0.012
+  400,000: best with  64 weights and 6,250 examples, error 0.004
