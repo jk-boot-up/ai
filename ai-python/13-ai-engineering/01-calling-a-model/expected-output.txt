@@ -1,0 +1,24 @@
+A question and an answer
+  Why is the sky blue? Answer in one short sentence.
+  The sky appears blue because of the way sunlight interacts with the atmosphere, scattering shorter wavelengths of light (blue and violet) across the sky.
+  28 pieces read, 29 pieces written
+
+Three things to exchange
+  address  http://127.0.0.1:11434
+  name     qwen3:1.7b
+  key      none is needed at home
+
+It remembers nothing
+  told it the name: Hello, Ben! How are you?
+  asked anew:       I don't have access to your personal information.
+  everything sent along: You are Ben, and your cat is Minka.
+  pieces read each time: 38, 65, 101
+
+The rules come first
+  The weather at sea is generally influenced by ocean currents, wind, and temperature, but it can vary widely depending on the location and time of year.
+  The weather at sea be a lass of trouble, but I'll tell ye, it's a lass of wind and rain, but I'll keep me eye on the mast and keep me eye on the wind.
+
+How adventurous may it be
+    0: BriocheBake, BriocheBake, BriocheBake, BriocheBake
+  1.5: Glennie Bakes, BelleCrafter, BellaBake, Scone Hollow
+  stopped after 15 pieces: In the quiet coastal town of Seabrook, where the sea whispered ... (length)

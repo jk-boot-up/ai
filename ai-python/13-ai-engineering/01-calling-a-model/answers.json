@@ -1,0 +1,104 @@
+{
+ "08abd0314660d1bc": {
+  "text": "The sky appears blue because of the way sunlight interacts with the atmosphere, scattering shorter wavelengths of light (blue and violet) across the sky.",
+  "end": "stop",
+  "read": 28,
+  "wrote": 29
+ },
+ "bc29bb44e52a0247": {
+  "text": "Hello, Ben! How are you?",
+  "end": "stop",
+  "read": 27,
+  "wrote": 9
+ },
+ "e43d4f823c8b8cfa": {
+  "text": "I don't have access to your personal information.",
+  "end": "stop",
+  "read": 27,
+  "wrote": 11
+ },
+ "b56e1c0ac893bc74": {
+  "text": "Hello, Ben! How are you today?",
+  "end": "stop",
+  "read": 38,
+  "wrote": 10
+ },
+ "4bb8b565279e9d4d": {
+  "text": "That's a lovely name for Minka! She must be a wonderful companion.",
+  "end": "stop",
+  "read": 65,
+  "wrote": 17
+ },
+ "b9da30501725cb6d": {
+  "text": "You are Ben, and your cat is Minka.",
+  "end": "stop",
+  "read": 101,
+  "wrote": 12
+ },
+ "1b3b5254b70db39e": {
+  "text": "The weather at sea is generally influenced by ocean currents, wind, and temperature, but it can vary widely depending on the location and time of year.",
+  "end": "stop",
+  "read": 35,
+  "wrote": 31
+ },
+ "7549b82df85100ea": {
+  "text": "The weather at sea be a lass of trouble, but I'll tell ye, it's a lass of wind and rain, but I'll keep me eye on the mast and keep me eye on the wind.",
+  "end": "stop",
+  "read": 46,
+  "wrote": 45
+ },
+ "9d9722a213f7b36f": {
+  "text": "BriocheBake",
+  "end": "stop",
+  "read": 29,
+  "wrote": 6
+ },
+ "b38cd7aba657b861": {
+  "text": "BriocheBake",
+  "end": "stop",
+  "read": 29,
+  "wrote": 6
+ },
+ "0fa32ea3428a57e8": {
+  "text": "BriocheBake",
+  "end": "stop",
+  "read": 29,
+  "wrote": 6
+ },
+ "bb27d0dd23816b3c": {
+  "text": "BriocheBake",
+  "end": "stop",
+  "read": 29,
+  "wrote": 6
+ },
+ "92a694289f61d603": {
+  "text": "Glennie Bakes",
+  "end": "stop",
+  "read": 29,
+  "wrote": 6
+ },
+ "e4b8c769d1bace2e": {
+  "text": "BelleCrafter",
+  "end": "stop",
+  "read": 29,
+  "wrote": 6
+ },
+ "ed9c0a66b65554dc": {
+  "text": "BellaBake",
+  "end": "stop",
+  "read": 29,
+  "wrote": 5
+ },
+ "23cfa5d6e7be2ad8": {
+  "text": "Scone Hollow",
+  "end": "stop",
+  "read": 29,
+  "wrote": 4
+ },
+ "b7c783ba4c358139": {
+  "text": "In the quiet coastal town of Seabrook, where the sea whispered",
+  "end": "length",
+  "read": 25,
+  "wrote": 15
+ }
+}
