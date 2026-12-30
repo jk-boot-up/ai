@@ -1,0 +1,31 @@
+A village and a library
+  40 people, 120 facts, 150,731 letters to read
+  Kira lives in the white house. Kira works as a teacher. The parrot belongs to Anna. The house of Anna is yellow.
+
+Pieces
+  308 pieces, the first ones that were joined: ' h', 'he', ' t', ' a'
+  T | he |  house |  of |  Greta |  is |  green | .
+
+Reading
+  258,048 weights
+  before: Greta has a a a a a a a a a a a a a a a a a a a a a 
+  after:  Greta has a dog. The house of Dora is blue. The hous
+  the error falls from 17.1 to 0.8
+
+A question
+  Which animal does Anna have? . The house of Gina is blue. In the village, Gina is the tea
+
+Good manners
+  Which animal does Anna have? Anna has a parrot.
+  jobs and pets that came up in the lessons: 100% right
+  jobs and pets that nobody had ever asked about: 100% right
+
+A conversation
+  you: What does Inga do?
+  me:  Inga is a baker.
+  you: Which animal does Jan have?
+  me:  Jan has a horse.
+  you: What pet does Kai have?
+  me:  I do not know anybody of that name.
+  you: What is the job of Anna?
+  me:  Anna is a sailor.

@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **240 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **241 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -356,7 +356,7 @@ Larger projects that join the chapters.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-tiny-assistant-from-nothing | Tokeniser, training, tuning and chat, all your own | one form | planned |
+| [01-tiny-assistant-from-nothing](17-capstones/01-tiny-assistant-from-nothing/README.md) | Tokeniser, training, tuning and chat, all your own | one form | [story](17-capstones/01-tiny-assistant-from-nothing/docs/explained.md) · [animation](17-capstones/01-tiny-assistant-from-nothing/docs/animation.html) · needs a bigger machine |
 | [02-company-help-desk](17-capstones/02-company-help-desk/README.md) | Documents, retrieval, evaluation and service | one form | [story](17-capstones/02-company-help-desk/docs/explained.md) · [animation](17-capstones/02-company-help-desk/docs/animation.html) · needs a bigger machine |
 | [03-research-agent](17-capstones/03-research-agent/README.md) | Finds, reads, compares and cites | one form | [story](17-capstones/03-research-agent/docs/explained.md) · [animation](17-capstones/03-research-agent/docs/animation.html) · needs a bigger machine |
 | [04-voice-assistant](17-capstones/04-voice-assistant/README.md) | Hears, thinks, uses tools and speaks, all on this computer | one form | [story](17-capstones/04-voice-assistant/docs/explained.md) · [animation](17-capstones/04-voice-assistant/docs/animation.html) · needs a bigger machine |
