@@ -1,0 +1,33 @@
+The world of the robot
+  . . . .
+  . # # .
+  . . . O
+  S . . G
+  it wants to go right: 80% to (3, 1), 10% to (2, 0), 10% to (3, 0)
+
+The good news spreads
+  after 1 round: the start is worth -0.02, the square before the goal 0.74
+  after 2 rounds: the start is worth -0.04, the square before the goal 0.81
+  after 4 rounds: the start is worth 0.50, the square before the goal 0.87
+  after 39 rounds nothing changes any more:
+   0.52  0.47  0.41  0.36
+   0.59  ####  ####  0.31
+   0.65  0.71  0.67 -1.00
+   0.72  0.80  0.89  1.00
+
+Follow the best neighbour
+  v < < <
+  v # # ^
+  v v < O
+  > > > G
+
+A thousand walks
+  reaches the goal in 100.0% of the walks, after 4.6 steps
+
+How slippery is it
+  slides in   0% of the steps: before the goal it goes right, beside the hole down ; 100.0% arrive
+  slides in  20% of the steps: before the goal it goes right, beside the hole left ; 100.0% arrive
+  slides in  60% of the steps: before the goal it goes right, beside the hole left ; 100.0% arrive
+
+The other way round
+  improving a plan takes only 7 rounds; the same plan: True

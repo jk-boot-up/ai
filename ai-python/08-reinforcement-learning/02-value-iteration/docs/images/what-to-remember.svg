@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 240" width="312" height="240" role="img"><rect width="312" height="240" rx="12" fill="#0f172a"/><rect x="25" y="25" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="57" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.52</text>
+<rect x="91" y="25" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="123" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.47</text>
+<rect x="157" y="25" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="189" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.41</text>
+<rect x="223" y="25" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="255" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.36</text>
+<rect x="25" y="73" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="57" y="96" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.59</text>
+<rect x="91" y="73" width="64" height="46" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<rect x="157" y="73" width="64" height="46" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<rect x="223" y="73" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="255" y="96" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.31</text>
+<rect x="25" y="121" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="57" y="144" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.65</text>
+<rect x="91" y="121" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="123" y="144" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.71</text>
+<rect x="157" y="121" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="189" y="144" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.67</text>
+<rect x="223" y="121" width="64" height="46" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="255" y="144" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">-1.00</text>
+<rect x="25" y="169" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="57" y="192" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.72</text>
+<rect x="91" y="169" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="123" y="192" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.80</text>
+<rect x="157" y="169" width="64" height="46" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="189" y="192" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">0.89</text>
+<rect x="223" y="169" width="64" height="46" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="255" y="192" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1.00</text></svg>
