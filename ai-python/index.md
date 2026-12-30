@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **212 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **214 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -296,7 +296,7 @@ Models that use tools and work towards a goal.
 | [03-agent-memory-v2](14-agents/03-agent-memory-v2/README.md) | An assistant that remembers last week | with the usual library | [story](14-agents/03-agent-memory-v2/docs/explained.md) · [animation](14-agents/03-agent-memory-v2/docs/animation.html) · needs a bigger machine |
 | [04-agent-planning](14-agents/04-agent-planning/README.md) | Planning a trip, and changing the plan | with the usual library | [story](14-agents/04-agent-planning/docs/explained.md) · [animation](14-agents/04-agent-planning/docs/animation.html) · needs a bigger machine |
 | [05-tool-protocol-v1](14-agents/05-tool-protocol-v1/README.md) | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | by hand | [story](14-agents/05-tool-protocol-v1/docs/explained.md) · [animation](14-agents/05-tool-protocol-v1/docs/animation.html) |
-| 05-tool-protocol-v2 | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | with the usual library | planned |
+| [05-tool-protocol-v2](14-agents/05-tool-protocol-v2/README.md) | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | with the usual library | [story](14-agents/05-tool-protocol-v2/docs/explained.md) · [animation](14-agents/05-tool-protocol-v2/docs/animation.html) · needs a bigger machine |
 | [06-agent-workflows-v1](14-agents/06-agent-workflows-v1/README.md) | A process with fixed steps and a person who approves | by hand | [story](14-agents/06-agent-workflows-v1/docs/explained.md) · [animation](14-agents/06-agent-workflows-v1/docs/animation.html) |
 | [06-agent-workflows-v2](14-agents/06-agent-workflows-v2/README.md) | A process with fixed steps and a person who approves | with the usual library | [story](14-agents/06-agent-workflows-v2/docs/explained.md) · [animation](14-agents/06-agent-workflows-v2/docs/animation.html) · needs a bigger machine |
 | 07-several-agents | A writer, a checker and a coordinator | with the usual library | planned |
@@ -304,7 +304,7 @@ Models that use tools and work towards a goal.
 | [08-coding-agent-v2](14-agents/08-coding-agent-v2/README.md) | Repairing a small program until its tests pass | with the usual library | [story](14-agents/08-coding-agent-v2/docs/explained.md) · [animation](14-agents/08-coding-agent-v2/docs/animation.html) · needs a bigger machine |
 | 09-computer-use | Filling in a form on a test page | with the usual library | planned |
 | 10-prompt-injection | A letter with hidden orders, and how to stay safe | with the usual library | planned |
-| 11-measuring-agents-v1 | Did it reach the goal, and what did it cost | by hand | planned |
+| [11-measuring-agents-v1](14-agents/11-measuring-agents-v1/README.md) | Did it reach the goal, and what did it cost | by hand | [story](14-agents/11-measuring-agents-v1/docs/explained.md) · [animation](14-agents/11-measuring-agents-v1/docs/animation.html) |
 | 11-measuring-agents-v2 | Did it reach the goal, and what did it cost | with the usual library | planned |
 
 ## 15. Running AI for real

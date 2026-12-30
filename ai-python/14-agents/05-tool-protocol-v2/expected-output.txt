@@ -1,0 +1,28 @@
+Without a plug
+  How many eggs do we have?
+    We have 6 eggs.
+  right: 1 of 5
+
+Plug in the kitchen
+  kitchen says hello, and brings: in_store
+  How many eggs do we have?
+    in_store: eggs -> 7 eggs
+    We have 7 eggs.
+  right: 3 of 5
+
+And the calendar as well
+  calendar says hello, and now there are: in_store, what_is_on
+  What is on at the weekend, on Saturday?
+    what_is_on: Saturday -> birthday of Ida, eight guests
+    There is a birthday party for Ida with eight guests.
+  Say good morning to the children.
+    Good morning to the children!
+  right: 5 of 5
+
+More than tools
+  kitchen://rules: Please buy new eggs when there are fewer than four.
+
+Something goes wrong
+  butter: no butter, there are only eggs, milk, flour
+  no thing at all: refused
+  dance: there is no tool dance
