@@ -1,0 +1,23 @@
+Many small steps
+  normal pictures: 97% right
+  one large step: 60% right
+  ten small steps, just as far in all: 55% right
+
+A goal of its own
+  changed by 10%: 25% of all other digits become an eight
+  changed by 20%: 95% of all other digits become an eight
+  changed by 30%: 100% of all other digits become an eight
+
+A sticker
+  16 of 64 dots, always in the same corner: 64% of all other digits become a three
+
+A defence that only looks like one
+  rounded to three greys: 96% right
+  attacked directly: 96% right
+  attacked with pictures made for a similar network: 38% right
+
+A real defence
+  changed by   before   after practising
+          0%      97%                98%
+         10%      55%                81%
+         20%       1%                23%

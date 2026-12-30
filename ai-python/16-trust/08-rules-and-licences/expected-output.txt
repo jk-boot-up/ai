@@ -1,0 +1,42 @@
+Read the label
+  free, name the author       sell: yes  train: yes
+  free, and it stays free     sell: yes  train: yes
+  public                      sell: yes  train: yes
+  not for business            sell: no   train: yes
+  no changes                  sell: yes  train: no
+  open model with conditions  sell: yes  train: yes
+  no label                    sell: no   train: no
+
+Five ingredients
+  leaf pictures, garden forum, plant book, letters from customers, small language model
+  may it be built and sold? no
+    garden forum: contains people who have never been asked
+    garden forum: no label, so nothing is allowed. Ask the author.
+    plant book: must not be sold
+
+Other ingredients
+  the forum is left out, and a free lexicon takes the place of the book
+  may it be built and sold? yes
+  what still has to be done:
+    leaf pictures: name the botanical garden
+    letters from customers: use it only for what the people have agreed to, and delete whoever wants to be deleted
+    small language model: name a research lab
+    plant lexicon: name a group of volunteers
+    say that it is a machine
+
+Free means different things
+  with the open encyclopedia, kept secret: no
+  with the open encyclopedia, open for everybody: yes
+
+The same model, another job
+  help desk: talks to people, say that it is a machine
+  medicine: high, let a person decide in the end, write down every decision, measure whether it is fair, explain it to whoever asks
+  grading people by their behaviour: forbidden, must not be built
+
+A label of our own
+  name: plant doctor
+  made from: leaf pictures, letters from customers, small language model, plant lexicon
+  thanks to: a group of volunteers, a research lab, the botanical garden
+  for: help desk
+  level: talks to people
+  to be done: 5 things
