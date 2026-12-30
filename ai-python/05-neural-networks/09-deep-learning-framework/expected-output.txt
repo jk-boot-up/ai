@@ -1,0 +1,25 @@
+An album of photos
+  2 photos, 3 colours, 4 rows, 5 columns: 120 numbers
+  the first photo: [3, 4, 5]; the average of each colour: [2, 3]
+
+Look at it differently
+  as two long rows: [2, 60]; change one number there, and the album says 99
+  the same numbers in memory: True; after a copy: False
+
+Tables that stretch
+  3 prices times 2 kinds of days: [[2.0, 1.0], [3.0, 1.5], [5.0, 2.5]]
+
+How exactly do you write
+  very exact  8 MB for a million weights
+  normal      4 MB for a million weights
+  half        2 MB for a million weights
+  a quarter   1 MB for a million weights
+  one third, normal: 0.3333333; half: 0.3332520
+
+Building blocks
+  enter: 144, blocks: 2,144, answer: 34
+  12 tables of weights, 2,322 weights
+
+The same training on another chip
+  on the processor:  surprise 0.73 at first, 0.00 at the end
+  on the best chip:  surprise 0.73 at first, 0.00 at the end
