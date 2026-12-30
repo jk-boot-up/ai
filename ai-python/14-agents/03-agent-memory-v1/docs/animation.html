@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Memory, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Agent Memory</h1><p class="sub">On Monday, you tell your assistant about your allergy. A week later, it suggests a nut cake. Unless it has kept a diary.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "A conversation on Monday", "say": "It is Monday evening. Nora is chatting with her assistant. She tells it her name, and that she is allergic to nuts. She lives in Bergen. It has been raining all day. Her dog is called Milo, and he has eaten her slipper. Ten sentences, as people just chat. Some of it will still be important in a year, and some of it will already be forgotten by tomorrow. A good friend would know the difference. They would forget the slipper, but never the nuts. Does the assistant know that, too? We will ask it, once on the same evening, and once a week later.", "caption": "a friend would know what matters", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 248 224\" width=\"248\" height=\"224\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"25\" y=\"25\" width=\"198\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"124\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">my name is Nora<\/text>\n<rect x=\"25\" y=\"69\" width=\"198\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"124\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">I am allergic to nuts<\/text>\n<rect x=\"25\" y=\"113\" width=\"198\" height=\"42\" rx=\"3\" style=\"fill:none;stroke:var(--vk-475569, #475569);stroke-width:1.5\"/>\n<text x=\"124\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">it was raining<\/text>\n<rect x=\"25\" y=\"157\" width=\"198\" height=\"42\" rx=\"3\" style=\"fill:none;stroke:var(--vk-475569, #475569);stroke-width:1.5\"/>\n<text x=\"124\" y=\"178\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">he ate my slipper<\/text><\/svg>", "printed": ["Hello, my name is Nora.", "I am allergic to nuts.", "I live in Bergen.", "It was raining all day.", "10 sentences in all"]}, {"title": "Only a short memory", "say": "At first, the assistant has only a short memory. It keeps the last four sentences. That is quite realistic, because a model, too, can only take in so much at a time. If something new comes in, the oldest thing drops out. So on the same evening, we ask: what is my name? I do not know that. What cake can I eat? I do not know that. Of five questions, it can answer one, about the colour, because that was almost at the end. And a week later, after a restart, it is zero. It is like talking to a goldfish. Every day, it gets to know you all over again.", "caption": "every day, it gets to know you all over again", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 366 128\" width=\"366\" height=\"128\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"208.5\" y=\"39\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">on the same evening<\/text>\n<rect x=\"218.5\" y=\"24\" width=\"50\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"277.5\" y=\"39\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">1 of 5<\/text>\n<text x=\"208.5\" y=\"79\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">a week later<\/text>\n<rect x=\"218.5\" y=\"64\" width=\"1.5\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"229\" y=\"79\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">0 of 5<\/text><\/svg>", "printed": ["it still knows the last 4 sentences", "What is my name? I do not know that.", "What cake can I eat? I do not know that.", "on the same evening: 1 of 5 right", "a week later, after a restart: 0 of 5 right"]}, {"title": "Write down what matters", "say": "So it gets a diary, a small file on the disk. But what goes into it? If it wrote down everything, the diary would soon be as thick as a telephone book, and nobody would find anything. So it listens for certain things: a name, a town, a pet, an allergy. I am allergic to nuts: that goes under allergy. I live in Bergen: under town. It was raining all day: nothing. In the end, ten sentences have become five short notes. That is like at the doctor's. They listen to your whole story, and in the file, there is one line.", "caption": "a long story, and one line in the file", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 253 180\" width=\"253\" height=\"180\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"84\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">I am allergic to nuts<\/text>\n<rect x=\"95\" y=\"25\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"161.5\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">allergy: nuts<\/text>\n<text x=\"84\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">I live in Bergen<\/text>\n<rect x=\"95\" y=\"69\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"161.5\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">town: Bergen<\/text>\n<text x=\"84\" y=\"134\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">It was raining<\/text>\n<rect x=\"95\" y=\"113\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:none;stroke:var(--vk-475569, #475569);stroke-width:1.5\"/>\n<text x=\"161.5\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">nothing<\/text><\/svg>", "printed": ["I am allergic to nuts. -> allergy: nuts", "I live in Bergen. -> town: Bergen", "It was raining all day. -> nothing to remember", "10 sentences, and 5 notes"]}, {"title": "One week later", "say": "A week has gone by. The computer was switched off in the meantime. Nora comes back, and asks: what cake can I eat? The short memory is empty. But the assistant looks into its diary, and says: careful, you cannot have nuts. It knows her name, her town, and her dog as well. Five out of five. And she had to tell it only once. Look at what has happened. The part that talks has stayed the same. It still forgets everything. But next to it, there is now a file that it writes into, and reads from. Nearly every assistant that remembers you works like that.", "caption": "the talker forgets, but the diary does not", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 164\" width=\"520\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">a week later<\/text>\n<text x=\"142\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">short memory<\/text>\n<rect x=\"152\" y=\"60\" width=\"1.5\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"162.5\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">0 of 5<\/text>\n<text x=\"142\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">with a diary<\/text>\n<rect x=\"152\" y=\"100\" width=\"270\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"431\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">5 of 5<\/text><\/svg>", "printed": ["What is my name? You are Nora.", "What cake can I eat? Careful, you cannot have nuts.", "Where do I live? You live in Bergen.", "5 of 5 right"]}, {"title": "When something changes", "say": "People change. Nora says: I moved to Porto. Now both are in her story, Bergen and Porto. If the diary simply collected everything, there would be two towns in it, and the assistant would have to guess. So the new entry takes the place of the old one. Where do I live? In Porto. The old one is still kept below it, with the date, but it no longer counts. That is useful if somebody has made a mistake. A memory that only adds things gets worse over the years. A good one also tidies up.", "caption": "the new one counts, and the old one is only history", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 422 96\" width=\"422\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"165\" height=\"48\" rx=\"9\" style=\"fill:none;stroke:var(--vk-475569, #475569);stroke-width:1.5\"/>\n<text x=\"106.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">Bergen, Monday<\/text>\n<rect x=\"233\" y=\"24\" width=\"165\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"315.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">Porto, a week later<\/text>\n<line x1=\"191\" y1=\"48\" x2=\"230\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"230,48 217,41.5 217,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["I moved to Porto. Where do I live? You live in Porto.", "in the diary: Bergen, then Porto"]}, {"title": "Forget it", "say": "And there is one more thing that a memory has to be able to do, and many cannot: forget. An allergy is a private matter. If Nora says, please forget that, then it has to be gone. Not just hidden, and not just crossed out. We take the entry out, and write the file again. Then we look for the word nuts in the file, and it is no longer there. Only now is the promise kept. In many countries, this is not just polite, but the law. So whenever you build a memory, build the eraser along with it.", "caption": "build the eraser along with it", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 601 96\" width=\"601\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"101.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">please forget it<\/text>\n<rect x=\"223\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"300.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">take it out<\/text>\n<line x1=\"181\" y1=\"48\" x2=\"220\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"220,48 207,41.5 207,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"422\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"499.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">gone from the file, too<\/text>\n<line x1=\"380\" y1=\"48\" x2=\"419\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"419,48 406,41.5 406,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["What cake can I eat? I do not know that.", "the word nuts is still in the file: False"]}, {"title": "What to remember", "say": "To sum up. A model remembers nothing by itself. For the conversation, there is a short memory that sends along the last few sentences. For everything that should last, there is a diary in a file. Write down only what will still matter in a month. Let new things replace old ones. And make sure that something can really be deleted. Our diary only notices sentences that follow a pattern. If Nora says, nuts make my throat swell up, it hears nothing. For that, one has to understand the meaning, and that is what a real model does in the next version.", "caption": "remember what matters, and be able to forget", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 96\" width=\"640\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"115\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"81.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">write down<\/text>\n<rect x=\"183\" y=\"24\" width=\"115\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"240.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">look up<\/text>\n<line x1=\"141\" y1=\"48\" x2=\"180\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"180,48 167,41.5 167,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"342\" y=\"24\" width=\"115\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"399.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">replace<\/text>\n<line x1=\"300\" y1=\"48\" x2=\"339\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"339,48 326,41.5 326,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"501\" y=\"24\" width=\"115\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"558.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">forget<\/text>\n<line x1=\"459\" y1=\"48\" x2=\"498\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"498,48 485,41.5 485,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["What is my name? You are Nora.", "What cake can I eat? Careful, you cannot have nuts.", "Where do I live? You live in Bergen.", "5 of 5 right"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const browserVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say);
+    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
+  clip.onended = finish; clip.onerror = browserVoice;
+  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); draw();
+</script>
+</body>
+</html>

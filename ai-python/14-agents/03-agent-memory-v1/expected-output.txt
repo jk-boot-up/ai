@@ -1,0 +1,33 @@
+A conversation on Monday
+  Hello, my name is Nora.
+  I am allergic to nuts.
+  I live in Bergen.
+  It was raining all day.
+  10 sentences in all
+
+Only a short memory
+  it still knows the last 4 sentences
+  What is my name? I do not know that.
+  What cake can I eat? I do not know that.
+  on the same evening: 1 of 5 right
+  a week later, after a restart: 0 of 5 right
+
+Write down what matters
+  I am allergic to nuts. -> allergy: nuts
+  I live in Bergen. -> town: Bergen
+  It was raining all day. -> nothing to remember
+  10 sentences, and 5 notes
+
+One week later
+  What is my name? You are Nora.
+  What cake can I eat? Careful, you cannot have nuts.
+  Where do I live? You live in Bergen.
+  5 of 5 right
+
+When something changes
+  I moved to Porto. Where do I live? You live in Porto.
+  in the diary: Bergen, then Porto
+
+Forget it
+  What cake can I eat? I do not know that.
+  the word nuts is still in the file: False
