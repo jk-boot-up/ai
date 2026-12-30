@@ -1,0 +1,22 @@
+Always the likeliest word
+  one day tom went to the forest . in the forest he met a cat . the cat purred loudly . he ate a cake and the cat went home with tom .
+  100 stories, 1 different
+
+Warmer and warmer
+  warmth 0.0:   1 different stories of 200, 100.0% without a mistake
+  warmth 0.5: 165 different stories of 200, 100.0% without a mistake
+  warmth 1.0: 180 different stories of 200,  81.0% without a mistake
+  warmth 1.5: 199 different stories of 200,  10.5% without a mistake
+  warmth 2.5: 200 different stories of 200,   0.0% without a mistake
+
+Much too warm
+  one day he any sang ida cake read went tired in the lea was dog not a along with the loudly could song the ...
+
+Cut off the nonsense
+  everything           199 different,  10.5% without a mistake
+  only the 5 best      195 different,  56.0% without a mistake
+  only the likely 90%  194 different,  56.0% without a mistake
+
+Sure and unsure
+  one day ... 6 words make up 90%
+  one day mia went to the park . in the ... 1 word make up 90%
