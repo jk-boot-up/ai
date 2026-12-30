@@ -1,0 +1,21 @@
+A small cook
+  39,705 weights, 6 recipes, one letter in each step
+  tea: Wait three minutes.
+
+Twelve guests
+  1 at the table: 510 steps, the first letter comes after 249.0 steps
+  4 at the table: 164 steps, the first letter comes after 28.8 steps
+  8 at the table: 123 steps, the first letter comes after 3.4 steps
+  everybody gets the same answer as alone: yes
+
+Letter by letter
+  after  1 steps: W
+  after  6 steps: Wait t
+  after 19 steps: Wait three minutes.
+
+Somebody leaves
+  the cake guest stays: the tea is ready after 129 steps
+  the cake guest leaves after 10 steps: the tea is ready after 30 steps
+
+A full waiting room
+  30 come at once, there is room for 10: 20 are told straight away that it is full
