@@ -1,0 +1,31 @@
+Three seekers
+  guesser: Looks here and there, does not remember anything, and always says that everything went well. 1 cent a step
+  orderly: Goes through all the places in turn. If something is stuck, it tries again. 2 cents a step
+  hurried: In turn, but never twice in the same place, even if something is stuck. 1 cent a step
+  12 places, and the key is somewhere else each time
+
+Look, do not listen
+  the guesser says: I have found the key!
+  the referee looks: the key is still in the hall, box
+
+A thousand times
+            says it did   really did
+  guesser          100%          62%
+  orderly          100%         100%
+  hurried           90%          90%
+
+What did it cost
+            steps   cents   cents for each key
+  guesser     8.0     8.0                 12.9
+  orderly     7.0    14.1                 14.1
+  hurried     6.9     6.9                  7.6
+
+Ten tries are not enough
+     10 runs: the hurried one finds 50%, give or take 31%
+    100 runs: the hurried one finds 85%, give or take 7%
+   1000 runs: the hurried one finds 90%, give or take 2%
+
+Every single time
+  guesser: once 62%, five times in a row 9%
+  hurried: once 90%, five times in a row 61%
+  orderly: once 100%, five times in a row 100%
