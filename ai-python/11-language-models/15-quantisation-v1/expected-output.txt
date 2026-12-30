@@ -1,0 +1,27 @@
+A ladder for numbers
+  exact      0.82  -0.31   0.07  -1.20   0.55
+  8 bits     0.82  -0.31   0.07  -1.20   0.55   rungs [87, -33, 7, -127, 58], 0.009 apart
+  4 bits     0.86  -0.34   0.00  -1.20   0.51   rungs [5, -2, 0, -7, 3], 0.171 apart
+  2 bits     1.20   0.00   0.00  -1.20   0.00   rungs [1, 0, 0, -1, 0], 1.200 apart
+
+A model on the ladder
+  32 bits: 37,888 bytes, 98.2% right
+   8 bits:  9,472 bytes, 98.2% right
+   4 bits:  4,736 bytes, 98.2% right
+   3 bits:  3,552 bytes, 97.2% right
+   2 bits:  2,368 bytes, 80.9% right
+
+One row spoils everything
+  one ladder for the whole table  10.7% right with 4 bits
+  a ladder for each row           98.2% right with 4 bits
+  exact, it is still 98.2%
+
+Calculate with whole numbers
+  everything with whole numbers from -127 to 127: 98.2% right
+
+Two in one byte
+  8,192 numbers in 4,096 bytes, and nothing is lost: True
+
+Large models
+  7 billion weights   16 bits:    14 GB, 8 bits:    7 GB, 4 bits:   3.5 GB
+  70 billion weights  16 bits:   140 GB, 8 bits:   70 GB, 4 bits:  35.0 GB
