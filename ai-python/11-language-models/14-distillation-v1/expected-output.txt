@@ -1,0 +1,23 @@
+A big teacher
+  19,210 weights, 99.0% right in the exam
+
+What the teacher really thinks
+  the right answer is 8
+  warmth 1: 8: 61%, 4: 38%, 1: 1%, 6: 0%
+  warmth 4: 8: 33%, 4: 29%, 1: 12%, 6: 9%
+
+A small pupil with few answers
+  the pupil has 910 weights, 21 times fewer than the teacher
+  only the answers of 60 pictures                  84.2% right
+  the thoughts of the teacher about the same 60    87.9% right
+  the thoughts of the teacher about 1,300 pictures 96.7% right
+
+How small can the pupil be
+    235 weights: 78.7% right, the same answer as the teacher in 78.3%
+    460 weights: 94.2% right, the same answer as the teacher in 94.0%
+    910 weights: 96.8% right, the same answer as the teacher in 97.4%
+  1,810 weights: 97.8% right, the same answer as the teacher in 98.4%
+
+Even if one digit is missing
+  never seen a 3, with answers                         0% of the threes recognised
+  never seen a 3, with the thoughts of the teacher    44% of the threes recognised
