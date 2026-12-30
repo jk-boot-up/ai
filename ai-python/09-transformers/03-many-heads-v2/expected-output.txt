@@ -1,0 +1,26 @@
+Three questions for each card
+  colours [4, 7, 5, 0, 3, 3, 3, 7], shapes [0, 4, 2, 1, 6, 7, 7, 6]
+  shape on the card before     [0, 0, 4, 2, 1, 6, 7, 7]
+  first shape with this colour [0, 4, 2, 1, 6, 6, 6, 4]
+  colour at the beginning      [4, 4, 4, 4, 4, 4, 4, 4]
+
+How many readers
+            before   same colour   beginning     all
+  1 head      60%           28%         90%     59%
+  2 heads     98%           37%        100%     78%
+  4 heads    100%          100%        100%    100%
+  8 heads    100%          100%        100%    100%
+  all of them have 11,928 weights
+
+Who does what
+  head A: looks at the card before with 5%, at the beginning 13%, at the same colour 99%
+  head B: looks at the card before with 7%, at the beginning 100%, at the same colour 18%
+  head C: looks at the card before with 97%, at the beginning 7%, at the same colour 18%
+  head D: looks at the card before with 7%, at the beginning 100%, at the same colour 18%
+
+Send one home
+  all four       100%, 100%, 100%
+  without head A 100%, 16%, 100%
+  without head B 100%, 100%, 96%
+  without head C 12%, 100%, 100%
+  without head D 100%, 100%, 87%
