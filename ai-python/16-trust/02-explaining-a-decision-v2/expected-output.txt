@@ -1,0 +1,28 @@
+Too many orders
+  4 columns: 24 orders, 15 columns: 1,307,674,368,000
+
+One flat
+  79 square metres, floor 7 without a lift, 3.8 km to the centre
+  the average flat: 770 euros
+  lift                -78
+  floor               -42
+  noisy               +19
+  garden              -17
+  everything else     +22
+  the model says: 673 euros
+
+What counts for everybody
+  size: moves the rent by 234 euros on average
+  lift: moves the rent by 72 euros on average
+  km to the centre: moves the rent by 71 euros on average
+  noisy: moves the rent by 28 euros on average
+  the eight columns without meaning, together: 8 euros
+
+It depends
+  with a lift: at the bottom +68, at the top +114 euros
+  without a lift: at the bottom +1, at the top -127 euros
+
+Too good to be true
+  off by 43 euros before, and by only 24 with a new column
+  insurance: moves the rent by 247 euros on average
+  size: moves the rent by 11 euros on average
