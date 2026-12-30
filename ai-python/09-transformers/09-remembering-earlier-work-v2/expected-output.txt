@@ -1,0 +1,24 @@
+Four texts at once
+  20 words are given and 200 written; the same texts: True
+  more than twice as fast with notes: True
+
+A notebook with room
+  after reading: 20 of 512 pages are full; size (4, 8, 512, 16)
+  one word more: 21 pages, and nothing had to be copied
+
+The notes of a large model
+  32 bricks, 32 heads with 128 numbers each, two bytes for each number
+    1,000 words:      524 MB for one reader,    26,214 MB for fifty
+    8,000 words:    4,194 MB for one reader,   209,715 MB for fifty
+  128,000 words:   67,109 MB for one reader, 3,355,443 MB for fifty
+
+Share the notes
+  32 of 32 heads take notes: 4,194 MB for 8,000 words
+   8 of 32 heads take notes: 1,049 MB for 8,000 words
+   1 of 32 heads take notes:   131 MB for 8,000 words
+  our model with 2 in place of 8: 686,308 -> 612,004 weights, notes 65,536 -> 16,384
+  and it still writes the same with and without notes: True
+
+The same beginning
+  a hundred users, each with the same 2,000 words of instructions and 100 words of their own
+  everything anew: 210,000 words to read; with shared notes for the beginning: 12,000
