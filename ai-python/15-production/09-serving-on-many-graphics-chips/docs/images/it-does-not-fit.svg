@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 509 208" width="509" height="208" role="img"><rect width="509" height="208" rx="12" fill="#0f172a"/><text x="161" y="39" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#34d399">small model</text>
+<rect x="171" y="24" width="1.5" height="30" rx="4" style="fill:#34d399;fill-opacity:.85"/>
+<text x="181.5" y="39" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">1 GB</text>
+<text x="161" y="79" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#38bdf8">laptop</text>
+<rect x="171" y="64" width="3.6" height="30" rx="4" style="fill:#38bdf8;fill-opacity:.85"/>
+<text x="183.6" y="79" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">6 GB of room</text>
+<text x="161" y="119" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#38bdf8">expensive chip</text>
+<rect x="171" y="104" width="48" height="30" rx="4" style="fill:#38bdf8;fill-opacity:.85"/>
+<text x="228" y="119" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">80 GB of room</text>
+<text x="161" y="159" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#f87171">big model</text>
+<rect x="171" y="144" width="240" height="30" rx="4" style="fill:#f87171;fill-opacity:.85"/>
+<text x="420" y="159" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">400 GB</text></svg>

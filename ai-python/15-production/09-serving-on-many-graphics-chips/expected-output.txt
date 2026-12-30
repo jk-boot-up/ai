@@ -1,0 +1,31 @@
+It does not fit
+  small: 1.7 billion weights, 1 GB
+    this laptop, 6 GB: fits
+    a chip for data centres, 80 GB: fits
+  very big: 400.0 billion weights, 400 GB
+    this laptop, 6 GB: does not fit
+    a chip for data centres, 80 GB: does not fit
+
+Share every table
+  the very big model needs 8 chips together, each has 50 GB of it
+  a small table of 512 by 256, shared among 8: 16,384 numbers each
+  the same result as on one chip: yes
+
+Room for conversations
+  a conversation with 8,000 words takes 3.9 GB
+  so 52 visitors fit into one copy at the same time
+
+A thousand visitors
+  20 copies with 8 chips each: 160 chips
+  112 kilowatts for the chips alone
+  with short conversations of 2,000 words: 40 chips
+
+Why more chips are faster
+   4 chips together: at most 30 words a second for one visitor
+   8 chips together: at most 60 words a second for one visitor
+  16 chips together: at most 120 words a second for one visitor
+
+The right desk
+  400 questions from 40 people, 20 desks
+  simply the next desk: 64,824 words to read
+  the desk that knows you: 10,560 words to read
