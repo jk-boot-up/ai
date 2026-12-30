@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 188" width="283" height="188" role="img"><rect width="283" height="188" rx="12" fill="#0f172a"/><text x="84" y="38" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">number</text>
+<rect x="95" y="25" width="163" height="26" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="176.5" y="38" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">only once</text>
+<text x="84" y="66" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">till</text>
+<rect x="95" y="53" width="163" height="26" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="176.5" y="66" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">1 to 4</text>
+<text x="84" y="94" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">kind</text>
+<rect x="95" y="81" width="163" height="26" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="176.5" y="94" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">bread, cake, roll</text>
+<text x="84" y="122" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price</text>
+<rect x="95" y="109" width="163" height="26" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="176.5" y="122" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">0 to 10 euros</text>
+<text x="84" y="150" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">pieces</text>
+<rect x="95" y="137" width="163" height="26" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="176.5" y="150" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">1 to 50</text></svg>
