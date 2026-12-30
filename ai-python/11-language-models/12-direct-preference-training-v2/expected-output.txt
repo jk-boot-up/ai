@@ -1,0 +1,27 @@
+Pairs of answers
+  6 + 3 = liked: hello it is 9 thanks         not so much: well well it is 3 thanks
+  0 + 4 = liked: hello it is 4 thanks         not so much: um it is 2
+  8 + 1 = liked: hello it is 9 thanks         not so much: hello it is 9
+
+Without a judge
+  before  people's joy 1.20, right answers 60%, 0.0 away from the old model
+  after   people's joy 2.91, right answers 85%, 2.4 away from the old model
+  3 + 4 = hello it is 7 thanks
+  2 + 2 = hello it is thanks
+  0 + 9 = hello it is 9 thanks
+
+What has become likelier
+  3 + 4 = hello it is 7 thanks    4.4% ->  62.8%
+  3 + 4 = it is 7                12.0% ->   0.6%
+  3 + 4 = um it is 7              3.8% ->   0.0%
+  3 + 4 = it is 2                 0.3% ->   0.0%
+
+How many comparisons
+     50 pairs: people's joy 1.38, right answers 54%
+    300 pairs: people's joy 2.61, right answers 76%
+  2,002 pairs: people's joy 2.91, right answers 85%
+
+A loose and a tight leash
+  leash 0.03 people's joy 2.71, right answers 69%,  3.9 away from the old model
+  leash 0.3  people's joy 2.91, right answers 85%,  2.4 away from the old model
+  leash 3.0  people's joy 2.05, right answers 83%,  0.3 away from the old model
