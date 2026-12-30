@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 164" width="700" height="164" role="img"><rect width="700" height="164" rx="12" fill="#0f172a"/><text x="24" y="36" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#94a3b8">stairs only</text>
+<text x="123" y="75" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#e2e8f0">all open</text>
+<rect x="133" y="60" width="124.5" height="30" rx="4" style="fill:#38bdf8;fill-opacity:.85"/>
+<text x="266.5" y="75" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">83%</text>
+<text x="123" y="115" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#f87171">one closed</text>
+<rect x="133" y="100" width="16.5" height="30" rx="4" style="fill:#f87171;fill-opacity:.85"/>
+<text x="158.5" y="115" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">11%</text>
+<text x="374.5" y="36" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#94a3b8">with a lift</text>
+<text x="473.5" y="75" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#e2e8f0">all open</text>
+<rect x="483.5" y="60" width="145.5" height="30" rx="4" style="fill:#38bdf8;fill-opacity:.85"/>
+<text x="638" y="75" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">97%</text>
+<text x="473.5" y="115" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:#34d399">one closed</text>
+<rect x="483.5" y="100" width="144" height="30" rx="4" style="fill:#34d399;fill-opacity:.85"/>
+<text x="636.5" y="115" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#e2e8f0">96%</text></svg>

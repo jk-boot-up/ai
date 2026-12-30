@@ -1,0 +1,18 @@
+Deeper and deeper
+   5 layers, plain           surprise 0.09, new digits 94%
+   5 layers, with shortcuts  surprise 0.12, new digits 97%
+  17 layers, plain           surprise 0.48, new digits 83%
+  17 layers, with shortcuts  surprise 0.07, new digits 97%
+  49 layers, plain           surprise 1.84, new digits 11%
+  49 layers, with shortcuts  surprise 0.05, new digits 98%
+
+The same number of weights
+  plain 29,802, with shortcuts 29,802
+
+An empty block
+  plain            nothing arrives
+  with a shortcut  everything arrives
+
+Leave one block out
+  plain           all blocks 83%, one missing 11% on average
+  with shortcuts  all blocks 97%, one missing 96% on average
