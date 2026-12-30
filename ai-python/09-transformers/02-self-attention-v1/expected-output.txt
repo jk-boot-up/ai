@@ -1,0 +1,25 @@
+A word with two meanings
+  the fisher sits on the river bank
+  the clerk takes my money from the bank
+  bank on its own: money 1, water 1
+
+Everybody looks at everybody
+  bank looks at the 4%, fisher 19%, sits 4%, on 4%, the 4%, river 32%, bank 32%
+  bank looks at the 4%, clerk 18%, takes 4%, my 4%, money 30%, from 4%, the 4%, bank 30%
+
+Bank has changed
+  by the river  money 0.32, water 1.24
+  with money    money 1.19, water 0.30
+  the two banks are alike with 0.49; before, it was 1.00
+
+Question, label, content
+  who does it? takes looks at my 15%, clerk 61%, takes 15%, money 8%
+
+Only look back
+  the     100%   0%   0%   0%
+  fisher    4%  96%   0%   0%
+  sits     19%  25%  56%   0%
+  on       25%  25%  25%  25%
+
+The order does not matter
+  bank in a mixed-up sentence is the same as before: True
