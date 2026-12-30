@@ -1,0 +1,28 @@
+Only the rules
+  two random players, 1,000 games: X wins 558, 142 draws, O wins 300
+
+Play against yourself
+  after      0 games: knows     0 positions, loses 155 of 600 against chance
+  after    200 games: knows   614 positions, loses 128 of 600 against chance
+  after  1,000 games: knows 2,176 positions, loses  78 of 600 against chance
+  after  5,000 games: knows 4,113 positions, loses   8 of 600 against chance
+  after 20,000 games: knows 4,356 positions, loses   0 of 600 against chance
+  against itself, 100 games: 0 : 100 draws : 0
+
+What it has found out
+  how good is the first move?
+  0.50  0.50  0.50
+  0.50  0.50  0.50
+  0.50  0.50  0.50
+
+Think ahead by trying
+  X X .
+  O O .
+  . . .
+  X to move, 400 tries: place 3: 357, place 6: 16, place 7: 10, place 8: 7, place 9: 10
+  so it takes place 3
+
+How long should it think
+   10 tries for each move, playing second against the unbeatable one: 35 lost, 5 draws, 0 won
+   50 tries for each move, playing second against the unbeatable one: 31 lost, 9 draws, 0 won
+  400 tries for each move, playing second against the unbeatable one: 6 lost, 34 draws, 0 won
