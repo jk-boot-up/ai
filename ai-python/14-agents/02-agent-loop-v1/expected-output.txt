@@ -1,0 +1,29 @@
+A strange flat
+  I am in the hall, there are doors to: kitchen, living room
+  here I can look into: coat, shoe rack
+  there are 4 rooms and 10 places, but I do not know that yet
+
+A fixed plan
+  13 steps, and the key was not found
+
+Think, act, look
+  I have not looked there yet: look coat -> a note: I had it when I was cooking
+  the note points to the kitchen: go kitchen -> now in the kitchen
+  I have not looked there yet: look drawer -> spoons
+  I have not looked there yet: look fridge -> a note: I was tired, and went to lie down
+  the note points to the bedroom: go hall -> now in the hall
+  the note points to the bedroom: go living room -> now in the living room
+  the note points to the bedroom: go bedroom -> now in the bedroom
+  I have not looked there yet: look bed -> nothing
+  I have not looked there yet: look bedside table -> the key
+  9 steps, and the key was found
+
+A door is locked
+  go bedroom -> that does not work
+  after that: look sofa
+  then it goes back: go hall, go kitchen
+  after 13 steps it stops, and says honestly: I have looked everywhere
+
+Without a memory
+  look coat, look coat, look coat, look coat ...
+  after 20 steps, the limit stops it
