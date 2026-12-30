@@ -1,0 +1,27 @@
+One number as a note
+  keeps 50%: of one event, 3% are left after 5 words, and 0% after 50
+  keeps 90%: of one event, 59% are left after 5 words, and 1% after 50
+  keeps 99%: of one event, 95% are left after 5 words, and 61% after 50
+
+One after the other, or all at once
+  the same result: True
+
+The whole past in a few numbers
+    500 values in  4 numbers: off by 0.749
+    500 values in 16 numbers: off by 0.211
+    500 values in 32 numbers: off by 0.017
+  5,000 values in  4 numbers: off by 0.749
+  5,000 values in 16 numbers: off by 0.208
+  5,000 values in 32 numbers: off by 0.002
+
+Read the note back
+  really there    0.47  -1.41   0.93  -0.60   1.84
+  from the note   0.47  -1.42   0.92  -0.62   1.84
+
+What does the next word cost
+  after       100 words:      6,400 by looking back, 256 with the note
+  after    10,000 words:    640,000 by looking back, 256 with the note
+  after 1,000,000 words: 64,000,000 by looking back, 256 with the note
+
+What it cannot do
+  1,000 numbers without any order: off by 0.97, and they are only about 1.00 large
