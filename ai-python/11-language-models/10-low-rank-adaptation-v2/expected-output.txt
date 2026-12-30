@@ -1,0 +1,22 @@
+The main job
+  53,332 weights; 100% right with its own code
+  with the codes of three customers: 58%, 59%, 59%
+  the customers have changed 8 of 20 letters each
+
+Rebuild everything
+  all weights learn from 200 examples: 99% right for the customer, and in the main job 58%
+
+A cap for each customer
+  anna   3,584 weights learn: 99% right
+  bruno  3,584 weights learn: 100% right
+  carla  3,584 weights learn: 99% right
+
+Change caps
+  no cap code 0: 100%, code 1:  58%, code 2:  59%, code 3:  59%
+  anna   code 0:  58%, code 1:  99%, code 2:  33%, code 3:  33%
+  bruno  code 0:  58%, code 1:  33%, code 2: 100%, code 3:  29%
+  carla  code 0:  59%, code 1:  34%, code 2:  29%, code 3:  99%
+
+How much room
+  three whole models 159,996 weights; one model and three caps 64,084
+  for a model with 7 billion weights: 14,000 MB, and a cap about 30 MB
