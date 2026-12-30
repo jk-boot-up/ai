@@ -1,0 +1,27 @@
+A broken program
+  def largest(numbers):
+      best = numbers[0]
+      for n in numbers:
+          if n < best:
+              best = n
+      return best
+
+The tests complain
+  largest([3, 9, 4]) gives 3, but should give 9
+  largest([-3, -1]) gives -3, but should give -1
+
+Try, and test again
+  after 4 attempts, all tests pass
+  line 4: n < best becomes n > best
+
+Five patients
+  largest       4 attempts: line 4: n < best becomes n > best
+  average       1 attempts: line 2: 1 becomes 0
+  shipping      3 attempts: line 2: euros > 50 becomes euros >= 50
+  countdown    30 attempts: line 3: n > 1 becomes n >= 1; then line 3: 1 becomes 0
+  initials      5 attempts: not repaired
+
+Too few tests
+  with a single test, shipping(50) gives 0: line 2: euros > 50 becomes euros <= 50
+  this one test passes: True
+  but: shipping(49) gives 0, but should give 5
