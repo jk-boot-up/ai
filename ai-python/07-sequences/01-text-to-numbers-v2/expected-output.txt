@@ -1,0 +1,20 @@
+A table full of nothing
+  600 articles, 119 different words; 91% of the table is empty
+
+Which page
+  100.0% of the new articles on the right page
+  money    company, investor, shop, market
+  sport    team, goalkeeper, final, coach
+  weather  valley, hikers, rain, heavy
+
+Typing mistakes
+  the coahc loweerd interets ratse in the satdium mroe on htis toomrrow
+  whole words      clean 100.0%, with mistakes 77.0%; 119 columns
+  pieces of words  clean 100.0%, with mistakes 97.0%; 1,248 columns
+
+A little of the order
+  bank lost, fans won, lost the, the bank, the fans
+  bank won, fans lost, lost the, the bank, the fans
+
+Topics without a teacher
+  119 columns become 3; alike within a page 0.79, between pages 0.41
