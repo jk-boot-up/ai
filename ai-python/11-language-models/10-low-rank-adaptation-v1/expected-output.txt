@@ -1,0 +1,21 @@
+A finished network
+  3,000 weights; error in the old task 0.002, in the new one 0.299
+
+Two narrow tables
+  a table of 40 by 60 has 2,400 numbers; 40 by 2 and 2 by 60 have 200
+  at first, nothing has changed: True
+
+Learn with 150 examples
+  a new network from nothing  3,000 weights learn, error 0.109
+  change all weights          3,000 weights learn, error 0.047
+  only the add-on               340 weights learn, error 0.006
+
+How narrow
+   1 wide:   170 weights, error 0.084
+   2 wide:   340 weights, error 0.006
+   4 wide:   680 weights, error 0.008
+  16 wide: 2,720 weights, error 0.031
+
+Take it off, or melt it in
+  taken off: error in the old task 0.002, as before
+  melted in: the same answers True, and no extra table any more
