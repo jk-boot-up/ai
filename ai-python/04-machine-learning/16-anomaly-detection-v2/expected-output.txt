@@ -1,0 +1,28 @@
+Five thousand payments
+  5,025 payments, and 25 of them are thefts: 0.5%
+  a model that never says theft is right in 99.5%
+
+The clerk checks fifty
+  only the amount  finds  2 of 25 thefts
+  neighbours       finds 20 of 25 thefts
+  forest           finds 19 of 25 thefts
+  pure chance      finds 0.2
+
+Check more, find more
+   10 checked: 10 thefts, 100% of the checks were worth it
+   25 checked: 15 thefts, 60% of the checks were worth it
+   50 checked: 19 thefts, 38% of the checks were worth it
+  100 checked: 19 thefts, 19% of the checks were worth it
+  250 checked: 21 thefts, 8% of the checks were worth it
+
+Why this one?
+  the oddest payment: hour 2.7, amount 95, kilometres from home 22.5, payments in the last hour 3
+  hour                       more than usual payments: 0%
+  amount                     more than usual payments: 99%
+  kilometres from home       more than usual payments: 99%
+  payments in the last hour  more than usual payments: 100%
+
+The whole list
+  only the amount  quality 0.03
+  neighbours       quality 0.72
+  forest           quality 0.69
