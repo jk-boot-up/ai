@@ -1,0 +1,31 @@
+A file full of numbers
+  the middle model, as trained  16.0 GB
+  the middle model, half         8.0 GB
+  the middle model, packed       4.5 GB
+
+Does it fit
+  needs                           tiny       small      middle       large  very large
+  GB                               1.1         1.7         5.3        19.3        41.0
+  laptop, 8 GB                     yes         yes          no          no          no
+  laptop, 16 GB                    yes         yes         yes          no          no
+  graphics card, 24 GB             yes         yes         yes         yes          no
+  workstation, 64 GB               yes         yes         yes         yes         yes
+
+The conversation needs room, too
+    1,000 word pieces with the small model:  0.1 GB
+   10,000 word pieces with the small model:  1.1 GB
+  100,000 word pieces with the small model: 11.5 GB
+
+How fast can it be
+  laptop, 8 GB, small model: at most 105 word pieces a second
+  laptop, 8 GB, middle model: at most 0.8, because a part of it has to come from the disk
+  graphics card, 24 GB, middle model: at most 200
+
+How it is spoken to
+  <system>be brief</system><user>why is the sky blue</user><assistant>
+
+What you need
+  laptop, 8 GB             up to: small
+  laptop, 16 GB            up to: middle
+  graphics card, 24 GB     up to: large
+  workstation, 64 GB       up to: very large

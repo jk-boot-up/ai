@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **180 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **181 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -225,7 +225,7 @@ How a big model is made, from raw text to one that reasons.
 | [05-long-texts-v2](11-language-models/05-long-texts-v2/README.md) | Reading a whole book at once | with the usual library | [story](11-language-models/05-long-texts-v2/docs/explained.md) · [animation](11-language-models/05-long-texts-v2/docs/animation.html) · needs a bigger machine |
 | [06-state-space-models-v1](11-language-models/06-state-space-models-v1/README.md) | A reader that needs no looking back | by hand | [story](11-language-models/06-state-space-models-v1/docs/explained.md) · [animation](11-language-models/06-state-space-models-v1/docs/animation.html) |
 | [06-state-space-models-v2](11-language-models/06-state-space-models-v2/README.md) | A reader that needs no looking back | with the usual library | [story](11-language-models/06-state-space-models-v2/docs/explained.md) · [animation](11-language-models/06-state-space-models-v2/docs/animation.html) |
-| 07-running-an-open-model | A real model on this computer, without the internet | with the usual library | planned |
+| [07-running-an-open-model](11-language-models/07-running-an-open-model/README.md) | A real model on this computer, without the internet | with the usual library | [story](11-language-models/07-running-an-open-model/docs/explained.md) · [animation](11-language-models/07-running-an-open-model/docs/animation.html) · needs a bigger machine |
 | [08-running-a-very-big-model](11-language-models/08-running-a-very-big-model/README.md) | The same questions for a model that fills several graphics chips | with the usual library | [story](11-language-models/08-running-a-very-big-model/docs/explained.md) · [animation](11-language-models/08-running-a-very-big-model/docs/animation.html) · needs a bigger machine |
 | [09-instruction-tuning](11-language-models/09-instruction-tuning/README.md) | From finishing sentences to answering questions | with the usual library | [story](11-language-models/09-instruction-tuning/docs/explained.md) · [animation](11-language-models/09-instruction-tuning/docs/animation.html) · needs a bigger machine |
 | [10-low-rank-adaptation-v1](11-language-models/10-low-rank-adaptation-v1/README.md) | A small add-on instead of a new model | by hand | [story](11-language-models/10-low-rank-adaptation-v1/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v1/docs/animation.html) |
