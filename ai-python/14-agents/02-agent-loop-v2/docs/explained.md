@@ -56,7 +56,7 @@ What do 3 floor lamps cost together?
 
 *one helpful sentence, and it finds its way back*
 
-Six wooden chairs and a folding table. What does the new colleague do? They are in a hurry, and simply guess a number. They end up with the lamp. They guess again, and there is no such article. But the tool does not just say no. It says: use find first, to get the number. And then something nice happens. The model thinks: I need to use find. From then on, it does everything properly. The chairs forty-five euros each, the table sixty, together three hundred and thirty. Correct! It took nine tools, where five would have been enough. But it found its own way out of the mess.
+Six wooden chairs and a folding table. What does the new colleague do? They are in a hurry, and simply guess a number. They end up with the lamp. They guess again, and there is no such article. But the tool does not just say no. It says: use find first, to get the number. And then something nice happens. The model thinks: I need to use find. From then on, it does everything properly. The chairs forty-five euros each, the table sixty, together three hundred and thirty. Correct! It took eight tools, where five would have been enough. But it found its own way out of the mess.
 
 ```text
 I want 6 wooden chairs and one folding table. What does that cost together?

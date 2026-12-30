@@ -140,7 +140,7 @@ def exam(most: int = 12) -> tuple[int, float]:
 
 ## Try it yourself
 
-1. For six chairs and a folding table, nine tools were used. Which were necessary?
+1. For six chairs and a folding table, eight tools were used. Which were necessary?
 
    <details><summary>Answer</summary>
 
