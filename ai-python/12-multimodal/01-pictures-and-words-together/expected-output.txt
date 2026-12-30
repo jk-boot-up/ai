@@ -1,0 +1,20 @@
+An album without labels
+  3,000 photos with sentences for learning, and 400 new ones without any
+  one of the sentences: the ring is white
+
+Who belongs to whom
+  the loss falls from 4.3 to 1.5
+  search the new photos: of the first five, 5% fit before, and 97% after
+
+Search with a sentence
+  a red ball on the left    -> red ball left, red ball left, red ball left
+  there is something yellow -> yellow ball right, yellow box right, yellow ball right
+  a white box               -> white box right, white box right, white box right
+
+Never seen together
+  a blue ball never occurred in the training: blue ball left, blue ball left, blue ball left
+  for all five secret combinations: 100% of the first five fit
+
+Drawers made of words
+  shapes   95% in the right drawer, without any training for it
+  colours  100% in the right drawer, without any training for it

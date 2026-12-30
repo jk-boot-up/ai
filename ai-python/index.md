@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **163 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **168 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -249,11 +249,11 @@ One model for text, pictures, sound and video.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-pictures-and-words-together | Searching photos with a sentence | with the usual library | planned |
-| 02-vision-language-model | Asking questions about a receipt | with the usual library | planned |
-| 03-speech-recognition | Writing down a voice message | with the usual library | planned |
-| 04-speech-synthesis | Reading a story aloud | with the usual library | planned |
-| 05-video-and-world-models | Guessing what happens next in a small world | with the usual library | planned |
+| [01-pictures-and-words-together](12-multimodal/01-pictures-and-words-together/README.md) | Searching photos with a sentence | with the usual library | [story](12-multimodal/01-pictures-and-words-together/docs/explained.md) · [animation](12-multimodal/01-pictures-and-words-together/docs/animation.html) · needs a bigger machine |
+| [02-vision-language-model](12-multimodal/02-vision-language-model/README.md) | Asking questions about a receipt | with the usual library | [story](12-multimodal/02-vision-language-model/docs/explained.md) · [animation](12-multimodal/02-vision-language-model/docs/animation.html) · needs a bigger machine |
+| [03-speech-recognition](12-multimodal/03-speech-recognition/README.md) | Writing down a voice message | with the usual library | [story](12-multimodal/03-speech-recognition/docs/explained.md) · [animation](12-multimodal/03-speech-recognition/docs/animation.html) · needs a bigger machine |
+| [04-speech-synthesis](12-multimodal/04-speech-synthesis/README.md) | Reading a story aloud | with the usual library | [story](12-multimodal/04-speech-synthesis/docs/explained.md) · [animation](12-multimodal/04-speech-synthesis/docs/animation.html) · needs a bigger machine |
+| [05-video-and-world-models](12-multimodal/05-video-and-world-models/README.md) | Guessing what happens next in a small world | with the usual library | [story](12-multimodal/05-video-and-world-models/docs/explained.md) · [animation](12-multimodal/05-video-and-world-models/docs/animation.html) · needs a bigger machine |
 
 ## 13. Building with models
 
