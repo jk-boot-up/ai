@@ -1,0 +1,32 @@
+Cut a picture into tiles
+        OOOO
+      ::##..
+      ##oo
+    ..##oo
+    ::####::
+    ..####OOoo
+      OO##OO##OO
+        oo####..
+  a 6: 8 by 8 points become 16 tiles with 4 points each
+
+Read it like a sentence
+  39,610 weights; right before 10%, after 96.2% of 450 new pictures
+
+Do the places matter
+  after 12 rounds: with places 92.0%, without 60.0%
+  tiles mixed up: with places 4.2%, without 60.0%
+
+Large or small tiles
+  4 by 4 points:  4 tiles,    25 looks in each brick
+  2 by 2 points: 16 tiles,   289 looks in each brick
+  1 by 1 points: 64 tiles, 4,225 looks in each brick
+
+Which tiles are important
+    0%   4%  32%   0%
+    0%  26%  30%   0%
+    2%   7%  16%   0%
+    0%  14%  44%   0%
+
+With few pictures
+    100 pictures: transformer 79%, simply the most similar one 89%
+  1,300 pictures: transformer 97%, simply the most similar one 98%
