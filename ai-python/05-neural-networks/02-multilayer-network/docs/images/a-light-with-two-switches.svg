@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 254" width="336" height="254" role="img"><rect width="336" height="254" rx="12" fill="#0f172a"/><text x="72" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">below</text>
+<text x="168" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">above</text>
+<text x="264" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the light</text>
+<rect x="25" y="55" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="72" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">down</text>
+<rect x="121" y="55" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="168" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">down</text>
+<rect x="217" y="55" width="94" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="264" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">off</text>
+<rect x="25" y="99" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="72" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">down</text>
+<rect x="121" y="99" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="168" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">up</text>
+<rect x="217" y="99" width="94" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="264" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">on</text>
+<rect x="25" y="143" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="72" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">up</text>
+<rect x="121" y="143" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="168" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">down</text>
+<rect x="217" y="143" width="94" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="264" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">on</text>
+<rect x="25" y="187" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="72" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">up</text>
+<rect x="121" y="187" width="94" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="168" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">up</text>
+<rect x="217" y="187" width="94" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="264" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">off</text></svg>

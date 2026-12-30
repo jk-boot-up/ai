@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 706 338" width="706" height="338" role="img"><rect width="706" height="338" rx="12" fill="#0f172a"/><text x="24" y="36" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#94a3b8">before</text>
+<rect x="94" y="70" width="210" height="210" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<circle cx="140.667" cy="233.333" r="10" style="fill:#f87171;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="140.667" cy="116.667" r="10" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="257.333" cy="233.333" r="10" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="257.333" cy="116.667" r="10" style="fill:#f87171;stroke:#1e293b;stroke-width:1.5"/>
+<text x="388" y="36" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#94a3b8">after the middle layer</text>
+<rect x="458" y="70" width="210" height="210" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<polyline points="533.833,274.167 662.167,145.833" style="fill:none;stroke:#38bdf8;stroke-width:3;stroke-linejoin:round"/>
+<circle cx="504.667" cy="233.333" r="10" style="fill:#f87171;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="621.333" cy="233.333" r="10" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="621.333" cy="116.667" r="10" style="fill:#f87171;stroke:#1e293b;stroke-width:1.5"/></svg>

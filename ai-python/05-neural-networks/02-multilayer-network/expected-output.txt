@@ -1,0 +1,27 @@
+A light with two switches
+  down down  light off
+  down up    light on
+  up   down  light on
+  up   up    light off
+
+Three neurons
+  [0, 0]: at least one 0, both 0: light off
+  [0, 1]: at least one 1, both 0: light on
+  [1, 0]: at least one 1, both 0: light on
+  [1, 1]: at least one 1, both 1: light off
+  9 numbers in all
+
+A new view
+  four positions of the switches become 3 points: (0, 0), (1, 0), (1, 1)
+
+Without a bend
+  without  a bend: from 0 to 1 it changes by -37.3, from 1 to 2 by -37.3
+  with     a bend: from 0 to 1 it changes by -4.4, from 1 to 2 by 1.8
+
+Imitate any curve
+    8 neurons: wrong by 0.107 on average
+   32 neurons: wrong by 0.036 on average
+  128 neurons: wrong by 0.009 on average
+
+A thousand at once
+  1,000 pictures with 64 points go through 9,610 numbers in two multiplications; the answer has the shape (1000, 10)

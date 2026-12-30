@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 306" width="418" height="306" role="img"><rect width="418" height="306" rx="12" fill="#0f172a"/><line x1="214.76" y1="68" x2="116.88" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="145.02" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">+1</text>
+<line x1="214.76" y1="68" x2="312.64" y2="132" style="stroke:#475569;stroke-width:2"/>
+<text x="284.5" y="100" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:14px;font-weight:400;fill:#94a3b8">-2</text>
+<line x1="116.88" y1="172" x2="75.695" y2="236" style="stroke:#475569;stroke-width:2"/>
+<line x1="116.88" y1="172" x2="158.065" y2="236" style="stroke:#475569;stroke-width:2"/>
+<line x1="312.64" y1="172" x2="271.455" y2="236" style="stroke:#475569;stroke-width:2"/>
+<line x1="312.64" y1="172" x2="353.825" y2="236" style="stroke:#475569;stroke-width:2"/>
+<rect x="66.72" y="28" width="296.08" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="214.76" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">the first, but not the other</text>
+<rect x="28" y="132" width="177.76" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="116.88" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">at least one up?</text>
+<rect x="263.2" y="132" width="98.88" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="312.64" y="152" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">both up?</text>
+<rect x="45.975" y="236" width="59.44" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="75.695" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">left</text>
+<rect x="123.415" y="236" width="69.3" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="158.065" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">right</text>
+<rect x="241.735" y="236" width="59.44" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="271.455" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">left</text>
+<rect x="319.175" y="236" width="69.3" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="353.825" y="256" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">right</text></svg>
