@@ -1,0 +1,24 @@
+A deep network
+  12 hidden layers, 46,017 weights
+
+An ear on every layer
+  small  start: 0.0064 after one layer, gone in the middle, gone at the end
+  good   start: 0.64 after one layer, 0.6 in the middle, 0.61 at the end
+  large  start: 0.64 after one layer, 3.5e+03 in the middle, exploded at the end
+
+Where the blame arrives
+  sigmoid  first layer gone, last layer 0.25
+  tanh     first layer 0.019, last layer 0.026
+  relu     first layer 0.028, last layer 0.85
+  gelu     first layer 0.03, last layer 0.3
+
+Who learns
+  sigmoid  good   surprise 0.70 at the start, 0.69 after 200 rounds
+  tanh     good   surprise 0.70 at the start, 0.00 after 200 rounds
+  relu     small  surprise 0.69 at the start, 0.69 after 200 rounds
+  relu     good   surprise 0.60 at the start, 0.00 after 200 rounds
+  gelu     good   surprise 0.66 at the start, 0.00 after 200 rounds
+
+Neurons that are asleep
+  steps of 0.05: 12% asleep before, 4% after; surprise 0.00
+  steps of 1.0 : 12% asleep before, 30% after; surprise 0.00
