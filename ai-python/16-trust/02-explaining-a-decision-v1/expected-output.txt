@@ -1,0 +1,30 @@
+Turned down
+  income 2,700, savings 5,000, debts 4,500, years in the job 1
+  the model says 19 of 100, and from 50 on, there is a loan
+  the average of all people is 45
+
+Hide one thing at a time
+  income              -5.7
+  savings             -2.9
+  debts               -1.5
+  years in the job   -26.3
+  together -36.3, but the difference from the average is -25.2
+
+Share it out fairly
+  income              -3.6
+  savings             -2.1
+  debts               +2.5
+  years in the job   -22.1
+  together -25.2, exactly the difference
+
+What would have to be different
+  income            3,700 would be enough
+  savings           alone, this does not help
+  debts             1,000 would be enough
+  years in the job  alone, this does not help
+
+The same for everybody
+  debts             moves the answer by 13.1 on average
+  income            moves the answer by 13.0 on average
+  savings           moves the answer by 8.5 on average
+  years in the job  moves the answer by 4.7 on average
