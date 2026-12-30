@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 96" width="700" height="96" role="img"><rect width="700" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="130" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="89" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">points</text>
+<rect x="198" y="24" width="130" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="263" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">warmth</text>
+<line x1="156" y1="48" x2="195" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="195,48 182,41.5 182,54.5" style="fill:#94a3b8"/>
+<rect x="372" y="24" width="130" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="437" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">cut off the nonsense</text>
+<line x1="330" y1="48" x2="369" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="369,48 356,41.5 356,54.5" style="fill:#94a3b8"/>
+<rect x="546" y="24" width="130" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="611" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">throw a dice</text>
+<line x1="504" y1="48" x2="543" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="543,48 530,41.5 530,54.5" style="fill:#94a3b8"/></svg>

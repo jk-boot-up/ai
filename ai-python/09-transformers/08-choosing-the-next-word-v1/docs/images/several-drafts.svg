@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 323 344" width="323" height="344" role="img"><rect width="323" height="344" rx="12" fill="#0f172a"/><line x1="145.74" y1="68" x2="82.37" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="145.74" y1="68" x2="209.11" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="82.37" y1="150" x2="82.37" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="209.11" y1="150" x2="209.11" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="82.37" y1="232" x2="82.37" y2="274" style="stroke:#475569;stroke-width:2"/>
+<line x1="209.11" y1="232" x2="209.11" y2="274" style="stroke:#475569;stroke-width:2"/>
+<rect x="111.09" y="28" width="69.3" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="145.74" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">start</text>
+<rect x="37.86" y="110" width="89.02" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="82.37" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">the 50%</text>
+<rect x="169.53" y="110" width="79.16" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="209.11" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">my 40%</text>
+<rect x="28" y="192" width="108.74" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="82.37" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">guest 40%</text>
+<rect x="125.16" y="192" width="167.9" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="209.11" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">grandmother 90%</text>
+<rect x="28" y="274" width="108.74" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="82.37" y="294" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">sings 60%</text>
+<rect x="154.74" y="274" width="108.74" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="209.11" y="294" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">sings 90%</text></svg>

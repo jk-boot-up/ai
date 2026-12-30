@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **123 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **128 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -187,11 +187,11 @@ The design behind today's models, built piece by piece.
 | [06-encoder-model](09-transformers/06-encoder-model/README.md) | Filling in the missing word | with the usual library | [story](09-transformers/06-encoder-model/docs/explained.md) · [animation](09-transformers/06-encoder-model/docs/animation.html) · needs a bigger machine |
 | [07-decoder-model-v1](09-transformers/07-decoder-model-v1/README.md) | A tiny model that writes short stories | by hand | [story](09-transformers/07-decoder-model-v1/docs/explained.md) · [animation](09-transformers/07-decoder-model-v1/docs/animation.html) |
 | [07-decoder-model-v2](09-transformers/07-decoder-model-v2/README.md) | A tiny model that writes short stories | with the usual library | [story](09-transformers/07-decoder-model-v2/docs/explained.md) · [animation](09-transformers/07-decoder-model-v2/docs/animation.html) · needs a bigger machine |
-| 08-choosing-the-next-word-v1 | Careful or adventurous writing | by hand | planned |
-| 08-choosing-the-next-word-v2 | Careful or adventurous writing | with the usual library | planned |
-| 09-remembering-earlier-work-v1 | Why the second word comes faster than the first | by hand | planned |
-| 09-remembering-earlier-work-v2 | Why the second word comes faster than the first | with the usual library | planned |
-| 10-vision-transformer | A picture read as a row of tiles | with the usual library | planned |
+| [08-choosing-the-next-word-v1](09-transformers/08-choosing-the-next-word-v1/README.md) | Careful or adventurous writing | by hand | [story](09-transformers/08-choosing-the-next-word-v1/docs/explained.md) · [animation](09-transformers/08-choosing-the-next-word-v1/docs/animation.html) |
+| [08-choosing-the-next-word-v2](09-transformers/08-choosing-the-next-word-v2/README.md) | Careful or adventurous writing | with the usual library | [story](09-transformers/08-choosing-the-next-word-v2/docs/explained.md) · [animation](09-transformers/08-choosing-the-next-word-v2/docs/animation.html) |
+| [09-remembering-earlier-work-v1](09-transformers/09-remembering-earlier-work-v1/README.md) | Why the second word comes faster than the first | by hand | [story](09-transformers/09-remembering-earlier-work-v1/docs/explained.md) · [animation](09-transformers/09-remembering-earlier-work-v1/docs/animation.html) |
+| [09-remembering-earlier-work-v2](09-transformers/09-remembering-earlier-work-v2/README.md) | Why the second word comes faster than the first | with the usual library | [story](09-transformers/09-remembering-earlier-work-v2/docs/explained.md) · [animation](09-transformers/09-remembering-earlier-work-v2/docs/animation.html) · needs a bigger machine |
+| [10-vision-transformer](09-transformers/10-vision-transformer/README.md) | A picture read as a row of tiles | with the usual library | [story](09-transformers/10-vision-transformer/docs/explained.md) · [animation](09-transformers/10-vision-transformer/docs/animation.html) · needs a bigger machine |
 
 ## 10. Making pictures
 

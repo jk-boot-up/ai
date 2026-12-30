@@ -1,0 +1,23 @@
+Into the soup, I put some ...
+  salt 45.5%, pepper 25.0%, onions 16.7%, love 6.2%, carrots 5.0%, honey 1.4%, sand 0.2%, shoes 0.1%, clouds 0.0%
+
+Always the safest word
+  salt, salt, salt, salt, salt, salt
+
+Cold and warm
+  warmth 0.3: salt 85%, honey 0.0%, shoes 0.0%; of 1,000 soups, 0 cannot be eaten
+  warmth 1.0: salt 45%, honey 1.4%, shoes 0.1%; of 1,000 soups, 7 cannot be eaten
+  warmth 3.0: salt 24%, honey 7.4%, shoes 2.7%; of 1,000 soups, 93 cannot be eaten
+
+Cut off the nonsense
+  only the three best: salt, pepper, onions
+  only what makes up 95%: salt, pepper, onions, love, carrots
+  if it is quite sure: salt
+
+Not the same again
+  without the rule: salt, onions, pepper, salt, salt, salt
+  with the rule:    salt, onions, pepper, salt, love, onions
+
+The best sentence
+  word by word  the guest sings       12% likely
+  two drafts    my grandmother sings  32% likely
