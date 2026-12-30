@@ -1,0 +1,27 @@
+A question without an answer
+  16 notes, for example: Olga Winter repaired the lift in the Rose House.
+  the question: Who is the boss of the person who repaired the lift in the Rose House?
+
+Take what sounds similar
+  Olga Winter repaired the lift in the Rose House.
+  The boss of Swift Lifts is Ivan Reed.
+  Tom Baker replaced the windows in the Hill House.
+  the model says: Ivan Reed
+
+Tie a net
+  names in the first two notes: Olga Winter, Rose House and Olga Winter, Swift Lifts
+  16 names, and 16 notes between them
+
+Walk along the threads
+  after step 1: Olga Winter repaired the lift in the Rose House.
+  after step 2: Olga Winter works for the company Swift Lifts.
+  after step 3: The boss of Swift Lifts is Ivan Reed.
+  the model says: Ivan Reed
+
+The longer the way
+  needs         similar: found, right   net: found, right
+  one note                   4      4            4      4
+  two notes                  2      2            4      4
+  three notes                0      2            4      4
+  four notes                 0      0            4      4
+  always out of 4

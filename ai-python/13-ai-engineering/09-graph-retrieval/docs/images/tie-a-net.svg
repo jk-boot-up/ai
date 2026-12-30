@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 652 96" width="652" height="96" role="img"><rect width="652" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="118" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="83" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">Rose House</text>
+<rect x="186" y="24" width="118" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="245" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">Olga</text>
+<line x1="144" y1="48" x2="183" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="183,48 170,41.5 170,54.5" style="fill:#94a3b8"/>
+<rect x="348" y="24" width="118" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="407" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">Swift Lifts</text>
+<line x1="306" y1="48" x2="345" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="345,48 332,41.5 332,54.5" style="fill:#94a3b8"/>
+<rect x="510" y="24" width="118" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="569" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">Ivan</text>
+<line x1="468" y1="48" x2="507" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="507,48 494,41.5 494,54.5" style="fill:#94a3b8"/></svg>
