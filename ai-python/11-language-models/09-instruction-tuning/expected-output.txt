@@ -1,0 +1,23 @@
+It reads about people
+  pia lives in paris . the baker is called zoe . in paris you can meet pia . leo works as a farmer . ida lives in paris . the pilot is called ben .
+  afterwards it finishes 48 of 48 sentences about them correctly
+
+It does not answer
+  question : which pet has mia ? answer : pia . the snake of lea is hungry
+  right answers: 0%
+
+Teach it what a question is
+  30 examples about 10 people, such as: question : where does mia live ? answer : lima
+  question : which pet has mia ? answer : snake
+
+People it was never asked about
+  in the lessons: 100% right, never in the lessons: 100% right
+  question : where does uma live ? answer : rome   (really: rome)
+
+Lessons without reading before
+  in the lessons: 100% right, never in the lessons: 11% right
+
+How many lessons
+   3 examples: 17% right about the others
+   9 examples: 33% right about the others
+  30 examples: 100% right about the others
