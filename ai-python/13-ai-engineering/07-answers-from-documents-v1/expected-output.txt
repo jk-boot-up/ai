@@ -1,0 +1,25 @@
+A folder in the hall
+  7 pages, 20 sentences, one of the pages is Heating
+
+Find it and quote it
+  where is the internet password: The password is on the back of the white box in the hall. [Internet]
+  which bin is for glass: Paper goes into the blue bin, and glass into the green one. [Rubbish]
+
+That is not in my papers
+  where is the nearest doctor: that is not in my papers
+  is there a swimming pool: that is not in my papers
+
+How sure is sure enough
+  at least   right   wrong   invented
+        0%   12 of 12     0   8 of 8
+       30%   12 of 12     0   2 of 8
+       50%   12 of 12     0   1 of 8
+       90%   11 of 12     0   0 of 8
+
+Check the quotation
+  The bins are emptied every Tuesday. [Rubbish] stands there: yes
+  The bins are emptied every Thursday. [Rubbish] stands there: no
+
+A new sheet of paper
+  before: that is not in my papers
+  after:  The swimming pool is open from May to September. [Pool]
