@@ -1,0 +1,31 @@
+A wish in ordinary words
+  We arrive at 9 in the morning, and our train leaves at 4 in the afternoon. We have 40 euros for tickets. We love being outdoors, and good food. And we really must see the castle!
+  from 9 to 16, 40 euros, likes: outdoors, food, view, must see: castle
+
+The model plans by itself
+   9:30 to 11:30  castle
+  12:30 to 14:00  park
+  14:15 to 15:15  harbour
+  15:30 to 16:30  market
+  16:45 to 18:45  aquarium
+  19:15 to 19:45  old church
+  wrong: market closes at 13, aquarium closes at 18, old church closes at 19, back at 19:45, but the train leaves at 16
+
+A planner that calculates
+   9:15 to 10:15  harbour
+  10:30 to 11:30  market
+  11:30 to 12:30  tower
+  12:45 to 13:15  old church
+  13:30 to 15:30  castle
+  everything fits
+  26 euros, and worth 11 points
+
+The plan changes
+  at 10:15, after the harbour, they hear that the market is closed today
+  10:30 to 12:00  park
+  12:30 to 13:30  tower
+  14:00 to 16:00  castle
+  everything fits
+
+When it is impossible
+  only one hour, and the castle: there is no such plan
