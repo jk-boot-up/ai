@@ -1,0 +1,23 @@
+The same question again
+  1,000 questions in one day, for example: what do i need for a new card
+  remember them letter by letter: 221 calls, 0 wrong answers
+
+Written a little differently
+  WHERE CAN I PARK and Where can i park? both become: where can i park
+  remember them tidied up: 40 calls, 0 wrong answers
+
+Meant the same
+  how can i extend a book, how do i extend a book: 0.71 alike
+  how can i extend a book, how can i return a book: 0.71 alike
+  limit   calls   wrong answers
+    0.9      40               0
+    0.7      34              88
+    0.5      25             185
+
+An answer can go off
+  kept for ever           40 calls, the old opening hours were given 163 times
+  kept for 50 questions  389 calls, the old opening hours were given 2 times
+
+The same beginning
+  paid in full each time   2,020,000 words to pay for
+  beginning remembered       221,800 words to pay for
