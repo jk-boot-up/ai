@@ -1,0 +1,18 @@
+Three places back
+  numbers  4 9 3 0 3 9 7 3 7 3
+  answers  . . . 4 9 3 0 3 9 7
+
+Four kinds of places
+  none       27% right on rows of 24, as in training
+  learned   100% right on rows of 24, as in training
+  clocks    100% right on rows of 24, as in training
+  turned    100% right on rows of 24, as in training
+
+Longer than ever before
+  learned  rows of 48:   12%, rows of 96:   11% right in the new part
+  clocks   rows of 48:   23%, rows of 96:   26% right in the new part
+  turned   rows of 48:   95%, rows of 96:   83% right in the new part
+
+Why turning works
+  three places back, from place 10: -4.459; from place 50: -4.459
+  the clocks repeat every 6.3 places in the fastest pair, and every 5,063 in the slowest; table [24, 64]
