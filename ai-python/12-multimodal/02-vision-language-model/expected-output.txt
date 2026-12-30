@@ -1,0 +1,28 @@
+A receipt
+  TEA  6
+  JAM  1
+  FIG  7
+  PIE  7
+  SUM 21
+  as a picture: 864 dots, cut into 36 pieces
+
+Ask something
+  what does the tea cost? 6
+  what does the pie cost? 7
+  what is the total? 21
+  how many things are there? 4
+
+How often is it right
+  price      99%
+  total      99%
+  how many   100%
+  not on it  100%
+
+What is not on it
+  what does the egg cost? it is not on it
+  a model that was never asked such a thing: 7, and it is wrong in 100% of such cases
+
+A crumpled receipt
+  noise 0.25: price 99%, total 99%
+  noise 0.5 : price 67%, total 79%
+  noise 0.8 : price 25%, total 40%
