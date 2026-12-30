@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **150 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **156 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -230,12 +230,12 @@ How a big model is made, from raw text to one that reasons.
 | [09-instruction-tuning](11-language-models/09-instruction-tuning/README.md) | From finishing sentences to answering questions | with the usual library | [story](11-language-models/09-instruction-tuning/docs/explained.md) · [animation](11-language-models/09-instruction-tuning/docs/animation.html) · needs a bigger machine |
 | [10-low-rank-adaptation-v1](11-language-models/10-low-rank-adaptation-v1/README.md) | A small add-on instead of a new model | by hand | [story](11-language-models/10-low-rank-adaptation-v1/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v1/docs/animation.html) |
 | [10-low-rank-adaptation-v2](11-language-models/10-low-rank-adaptation-v2/README.md) | A small add-on instead of a new model | with the usual library | [story](11-language-models/10-low-rank-adaptation-v2/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v2/docs/animation.html) · needs a bigger machine |
-| 11-learning-from-preferences | Which of two answers do people like better | with the usual library | planned |
-| 12-direct-preference-training-v1 | The same without a separate judge | by hand | planned |
-| 12-direct-preference-training-v2 | The same without a separate judge | with the usual library | planned |
-| 13-reasoning-models | Thinking before answering, and rewards for right answers | with the usual library | planned |
-| 14-distillation-v1 | A big teacher and a small pupil | by hand | planned |
-| 14-distillation-v2 | A big teacher and a small pupil | with the usual library | planned |
+| [11-learning-from-preferences](11-language-models/11-learning-from-preferences/README.md) | Which of two answers do people like better | with the usual library | [story](11-language-models/11-learning-from-preferences/docs/explained.md) · [animation](11-language-models/11-learning-from-preferences/docs/animation.html) · needs a bigger machine |
+| [12-direct-preference-training-v1](11-language-models/12-direct-preference-training-v1/README.md) | The same without a separate judge | by hand | [story](11-language-models/12-direct-preference-training-v1/docs/explained.md) · [animation](11-language-models/12-direct-preference-training-v1/docs/animation.html) |
+| [12-direct-preference-training-v2](11-language-models/12-direct-preference-training-v2/README.md) | The same without a separate judge | with the usual library | [story](11-language-models/12-direct-preference-training-v2/docs/explained.md) · [animation](11-language-models/12-direct-preference-training-v2/docs/animation.html) · needs a bigger machine |
+| [13-reasoning-models](11-language-models/13-reasoning-models/README.md) | Thinking before answering, and rewards for right answers | with the usual library | [story](11-language-models/13-reasoning-models/docs/explained.md) · [animation](11-language-models/13-reasoning-models/docs/animation.html) · needs a bigger machine |
+| [14-distillation-v1](11-language-models/14-distillation-v1/README.md) | A big teacher and a small pupil | by hand | [story](11-language-models/14-distillation-v1/docs/explained.md) · [animation](11-language-models/14-distillation-v1/docs/animation.html) |
+| [14-distillation-v2](11-language-models/14-distillation-v2/README.md) | A big teacher and a small pupil | with the usual library | [story](11-language-models/14-distillation-v2/docs/explained.md) · [animation](11-language-models/14-distillation-v2/docs/animation.html) · needs a bigger machine |
 | 15-quantisation-v1 | The same model in a quarter of the memory | by hand | planned |
 | 15-quantisation-v2 | The same model in a quarter of the memory | with the usual library | planned |
 | 16-speculative-decoding-v1 | A quick helper guesses, the big model checks | by hand | planned |

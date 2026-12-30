@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direct Preference Training, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Direct Preference Training</h1><p class="sub">Why hire a judge, if the guests have already said what they like? A waiter learns from them directly.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "A waiter with habits", "say": "A new waiter comes to a restaurant. He has picked up his way of talking here and there. Hello, what would you like, please? That is lovely. But then he says, you want what, now? He does not notice the difference. In his head, there is only a table: which word usually comes after which one? He draws the next word from it, again and again, until the sentence is finished. That is a tiny language model. Its average kindness is below zero, so it does more harm than good. And the boss has no time to teach him any manners.", "caption": "he does not notice the difference", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 136\" width=\"328\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"25\" y=\"25\" width=\"278\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"164\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">hello, what would you like, please<\/text>\n<rect x=\"25\" y=\"69\" width=\"278\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"164\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">what do you want now<\/text><\/svg>", "printed": ["what would you want now                      kindness -3", "what do you like please                      kindness 2", "hello you like now                           kindness 0", "hello what do you like now now               kindness 0"]}, {"title": "Which was nicer?", "say": "But the guests have an opinion. The waiter says two things, and the guest only says which one was nicer. After sixty guests, we have sixty pairs. In the last project, we would now have trained a judge, who gives marks. After that, the waiter would have practised in front of the judge. But think about it for a moment. Everything that the judge could know is in these sixty pairs. So why take the long way round? The waiter can learn from the pairs directly.", "caption": "why take the long way round?", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 586 96\" width=\"586\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"99\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">60 pairs<\/text>\n<rect x=\"218\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"293\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-f87171, #f87171)\">no judge<\/text>\n<line x1=\"176\" y1=\"48\" x2=\"215\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"215,48 202,41.5 202,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"412\" y=\"24\" width=\"150\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"487\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">the waiter learns<\/text>\n<line x1=\"370\" y1=\"48\" x2=\"409\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"409,48 396,41.5 396,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["liked: what do you like please                  not so much: what would you want what", "liked: what                                     not so much: what do you want now", "liked: hello what now                           not so much: hello what would you want now you want what would you want"]}, {"title": "Learn directly from it", "say": "This is how it works. For each pair, we ask: how much more likely has the nice sentence become, compared with his old habits? And how much has the other one? The nice one is to have a lead. If it does not have one yet, we change the table a little: the words of the nice sentence get more, and those of the rude one get less. If the lead is already large, we leave it alone. After sixty rounds, the friendly question has risen from one and a half to thirteen percent. And the rude one has practically disappeared.", "caption": "the nice one is to get a lead", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 594 164\" width=\"594\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">hello, what would you like<\/text>\n<text x=\"85\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">before<\/text>\n<rect x=\"95\" y=\"60\" width=\"15.7895\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-fbbf24, #fbbf24);fill-opacity:.85\"/>\n<text x=\"119.789\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">1.5%<\/text>\n<text x=\"85\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">after<\/text>\n<rect x=\"95\" y=\"100\" width=\"140\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"244\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">13.3%<\/text>\n<text x=\"370\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">what do you want now<\/text>\n<text x=\"431\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">before<\/text>\n<rect x=\"441\" y=\"60\" width=\"16.8421\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"466.842\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">1.6%<\/text>\n<text x=\"431\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">after<\/text>\n<rect x=\"441\" y=\"100\" width=\"1.5\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"451.5\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">0.0%<\/text><\/svg>", "printed": ["after 60 rounds, the loss has fallen from 0.69 to 0.17", "hello what would you like please: chance 1.5% before, 13.3% after", "what do you want now: chance 1.6% before, 0.0% after"]}, {"title": "How does he talk now?", "say": "We listen to him again. Hello, what do you like? Hello, you like, please? The grammar still limps a little, because his table only ever looks one word back. But he says hello, he says please, and the rude words have almost gone. His kindness has risen from below zero to more than two. And here is the best thing. He has never heard most of these sentences from a guest. He has understood which words are nice, and uses them in new sentences. Without any rule, without any judge, only from sixty small comparisons.", "caption": "he uses nice words in new sentences", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 158\" width=\"328\" height=\"158\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">average kindness<\/text>\n<text x=\"94\" y=\"72\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">before<\/text>\n<text x=\"234\" y=\"72\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">after<\/text>\n<rect x=\"25\" y=\"91\" width=\"138\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"94\" y=\"112\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">-0.4<\/text>\n<rect x=\"165\" y=\"91\" width=\"138\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"234\" y=\"112\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">2.2<\/text><\/svg>", "printed": ["hello you like please", "hello you like please", "what would you like now", "hello what do you like", "average kindness: -0.4 before, 2.2 after"]}, {"title": "The leash", "say": "There is one number that decides how far he may go. We call it the leash. If it is very loose, he moves far away from his old habits. He is very kind, but he has only sixty-one different sentences left. If it is very tight, he stays closer to what he was. Then he has a hundred and eleven different ones, but he is a little less kind. Somewhere in between, it is best. You know people like that. If you want to please everybody, you end up saying the same three nice things all the time.", "caption": "kind, and still varied", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 408 210\" width=\"408\" height=\"210\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"166.5\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">kindness<\/text>\n<text x=\"311.5\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">different sentences<\/text>\n<text x=\"84\" y=\"76\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">loose<\/text>\n<rect x=\"95\" y=\"55\" width=\"143\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"166.5\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">2.7<\/text>\n<rect x=\"240\" y=\"55\" width=\"143\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"311.5\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">61<\/text>\n<text x=\"84\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">medium<\/text>\n<rect x=\"95\" y=\"99\" width=\"143\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"166.5\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">2.8<\/text>\n<rect x=\"240\" y=\"99\" width=\"143\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"311.5\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">86<\/text>\n<text x=\"84\" y=\"164\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">tight<\/text>\n<rect x=\"95\" y=\"143\" width=\"143\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"166.5\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">2.0<\/text>\n<rect x=\"240\" y=\"143\" width=\"143\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"311.5\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">111<\/text><\/svg>", "printed": ["leash 0.1: kindness  2.7, 2.0 away from the old habits,  61 different sentences", "leash 1.0: kindness  2.8, 1.7 away from the old habits,  86 different sentences", "leash 5.0: kindness  2.0, 0.9 away from the old habits, 111 different sentences"]}, {"title": "What to remember", "say": "To sum up. If you have comparisons, you do not need a separate judge. For each pair, the liked sentence gets a lead over the other one, always compared with the old habits. The clearer the lead already is, the less changes. A leash decides how far the model may move away from what it was. This is so simple that today, very many language models are trained in this way. Our waiter only had a small table, though. In the next project, the small transformer with the sums does the same, and we see whether it can beat the judge.", "caption": "straight from the guests to the waiter", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 601 96\" width=\"601\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"101.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">two sentences<\/text>\n<rect x=\"223\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"300.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">which was nicer?<\/text>\n<line x1=\"181\" y1=\"48\" x2=\"220\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"220,48 207,41.5 207,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"422\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"499.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">it gets a lead<\/text>\n<line x1=\"380\" y1=\"48\" x2=\"419\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"419,48 406,41.5 406,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["after 60 rounds, the loss has fallen from 0.69 to 0.17", "hello what would you like please: chance 1.5% before, 13.3% after", "what do you want now: chance 1.6% before, 0.0% after"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const browserVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say);
+    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
+  clip.onended = finish; clip.onerror = browserVoice;
+  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); draw();
+</script>
+</body>
+</html>

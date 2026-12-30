@@ -1,0 +1,27 @@
+A waiter with habits
+  what would you want now                      kindness -3
+  what do you like please                      kindness 2
+  hello you like now                           kindness 0
+  hello what do you like now now               kindness 0
+
+Which was nicer
+  liked: what do you like please                  not so much: what would you want what
+  liked: what                                     not so much: what do you want now
+  liked: hello what now                           not so much: hello what would you want now you want what would you want
+
+Learn directly from it
+  after 60 rounds, the loss has fallen from 0.69 to 0.17
+  hello what would you like please: chance 1.5% before, 13.3% after
+  what do you want now: chance 1.6% before, 0.0% after
+
+How he talks now
+  hello you like please
+  hello you like please
+  what would you like now
+  hello what do you like
+  average kindness: -0.4 before, 2.2 after
+
+The leash
+  leash 0.1: kindness  2.7, 2.0 away from the old habits,  61 different sentences
+  leash 1.0: kindness  2.8, 1.7 away from the old habits,  86 different sentences
+  leash 5.0: kindness  2.0, 0.9 away from the old habits, 111 different sentences
