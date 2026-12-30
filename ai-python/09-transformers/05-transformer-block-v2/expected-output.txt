@@ -1,0 +1,20 @@
+Look and think
+  ingredients  4 4 3 0 3 4 2 3
+  what is made 2 2 1 9 9 1 1 4
+  for example, 4, 4 and 3 make 1; there are 125 recipes, and nobody tells them
+
+Take something out
+  one complete brick    100% right
+  without looking        28% right
+  without thinking       80% right
+
+Stack them high
+  2 bricks complete             53% right
+  8 bricks complete             91% right
+  2 bricks without shortcuts    50% right
+  8 bricks without shortcuts    18% right
+
+How large is a brick
+  this one                   48 numbers for each word,      28,272 weights in a brick,  1 bricks:        28,272
+  a small language model    768 numbers for each word,   7,087,872 weights in a brick, 12 bricks:    85,054,464
+  a large one              4096 numbers for each word, 201,379,840 weights in a brick, 32 bricks: 6,444,154,880
