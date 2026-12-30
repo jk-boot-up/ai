@@ -1,0 +1,23 @@
+A file for every device
+  50,826 weights, 203.6 KB, 98.0% of the digits are right
+  the file gives the same answers as before: yes
+
+One byte instead of four
+  54.7 KB instead of 203.6 KB, 97.8% right
+
+A small pupil
+  2,410 weights: alone 97.8%, with a teacher 98.0%
+    610 weights: alone 95.8%, with a teacher 95.8%
+    310 weights: alone 30.6%, with a teacher 79.0%
+
+Both together
+  from 203,304 bytes of weights to 610, and 95.4% right
+
+A language model in a telephone
+  3 GB are free, and 50 GB a second come out of the memory
+   1.7 billion weights, 32 bits:  6.8 GB, does not fit
+   1.7 billion weights, 16 bits:  3.4 GB, does not fit
+   1.7 billion weights,  4 bits:  0.8 GB, fits, at most 59 words a second
+     4 billion weights,  4 bits:  2.0 GB, fits, at most 25 words a second
+     8 billion weights,  4 bits:  4.0 GB, does not fit
+    70 billion weights,  4 bits: 35.0 GB, does not fit
