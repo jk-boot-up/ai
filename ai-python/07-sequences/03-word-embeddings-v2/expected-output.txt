@@ -1,0 +1,22 @@
+A table to look things up
+  80 words, 16 numbers each: a table with 1,280 weights
+  taking row 18 is the same as multiplying with a table of zeros and a single one: True
+
+Guess the neighbours
+  71,082 meetings of two words; example: i like red more than white
+  before learning: 10% of the nearest words are from the same group
+  closest to dog: morning, dress, in, cat
+  surprise 2.64 -> 1.36
+  after learning: 100% of the nearest words are from the same group
+  closest to dog: cow, rabbit, cat, horse
+  closest to pizza: bread, soup, rice, cheese
+  closest to rome: madrid, london, paris, berlin
+  closest to green: black, blue, red, yellow
+
+How many numbers
+   2 numbers for each word: 48% tidy
+   4 numbers for each word: 81% tidy
+  16 numbers for each word: 100% tidy
+
+A word with few sentences
+  only three sentences with rabbit; closest: cow, dog, cat, horse
