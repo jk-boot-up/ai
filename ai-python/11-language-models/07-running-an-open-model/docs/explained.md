@@ -96,7 +96,7 @@ workstation, 64 GB       up to: very large
 
 *work it out before you download*
 
-To sum up. An open model is a file full of numbers, and it can run at home, without the internet. Work out first whether it fits. Count the packed weights, the notes about the conversation, and everything else that is running. The speed depends on how fast the memory can be read. If a part of the model has to come from the disk, it crawls. And the conversation is written like a play, in which the assistant has the next line. So far, we have packed the weights without asking what gets lost. How that packing works is worth a closer look.
+To sum up. An open model is a file full of numbers, and it can run at home, without the internet. Work out first whether it fits. Count the packed weights, the notes about the conversation, and everything else that is running. The speed depends on how fast the memory can be read. If a part of the model has to come from the disk, it crawls. And the conversation is written like a play, in which the assistant has the next line. But what about a model that is too large for any single computer? There is a way, and it comes next.
 
 ```text
 needs                           tiny       small      middle       large  very large
