@@ -1,0 +1,26 @@
+A camera above the street
+  1,200 photos with 1,883 cars; every photo is cut into 6 x 6 cells
+  only 4.4% of the cells hold the middle of a car
+
+How well do two boxes fit
+  the same box      1.00
+  moved by a fifth  0.67
+  moved by half     0.33
+  somewhere else    0.00
+
+It learns
+  39,893 weights; mistake 0.48 -> 0.006
+
+A new street
+  there are 3 cars
+  found: middle (11, 20), 16 wide, 9 high, 100% sure, fits 0.74
+  found: middle (15, 38), 14 wide, 9 high, 100% sure, fits 0.84
+  found: middle (37, 32), 18 wide, 11 high, 97% sure, fits 0.86
+
+Several boxes for one car
+  317 boxes in 200 streets; after keeping only the best on each car 303; true cars 308
+
+How sure must it be
+  at least 10% sure: 100% of the reports are cars, 100% of the cars were found
+  at least 50% sure: 100% of the reports are cars, 98% of the cars were found
+  at least 95% sure: 100% of the reports are cars, 84% of the cars were found
