@@ -1,0 +1,30 @@
+What counts as right
+  letter by letter: 1 of 5 right, after tidying up: 4 of 5
+  a long answer: 86% of the words fit
+
+Luck
+  25% right with four choices each: 0% without luck
+  40% right with four choices each: 20% without luck
+  85% right with four choices each: 80% without luck
+
+How sure are we
+  80% of    20 questions: the real ability lies between 58% and 92%
+  80% of   200 questions: the real ability lies between 74% and 85%
+  80% of 2,000 questions: the real ability lies between 78% and 82%
+
+Is the new one better
+     50 questions: old 74.0%, new 82.0%; the new one would win in 83% of all exams
+  1,000 questions: old 68.3%, new 74.1%; the new one would win in 100% of all exams
+
+The exam was in the textbook
+  honest:  66% in the known exam, 68% in a new one
+  cheater: 70% in the known exam, 51% in a new one
+
+People compare
+  after    30 comparisons: big 1187, middle 939, small 875
+  after 3,000 comparisons: big 1124, middle 997, small 878
+  really:                  big 1120, middle 1000, small 880
+
+A judge with a soft spot
+  two equally good models: if A always comes first, A wins 69%
+  if the order is decided by dice, A wins 51%
