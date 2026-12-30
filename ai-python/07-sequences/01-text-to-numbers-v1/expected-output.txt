@@ -1,0 +1,27 @@
+The desk of the editor
+  18 old articles about sport, weather and money, with 112 different words
+
+Cut and count
+  A late goal decided the match in front of the home fans
+  the 2, a 1, fans 1, goal 1, home 1, in 1, late 1, match 1, of 1
+  never seen before: decided, front
+
+Loud and quiet words
+  the      in 16 of 18 articles, loudness 1.11
+  final    in  3 of 18 articles, loudness 2.56
+  goal     in  2 of 18 articles, loudness 2.85
+  striker  in  1 of 18 articles, loudness 3.25
+
+How much are they alike
+  final and final: counted 0.60, weighed 0.29
+  final and storm: counted 0.45, weighed 0.11
+
+Which page
+  only counted  6 of 6 new articles on the right page
+  weighed       6 of 6 new articles on the right page
+  "Shares of the bank fell after interest rates rose" -> money
+  most alike (0.65): The bank raised interest rates and shares fell on the market
+
+What gets lost
+  "the bank lost and the fans won" and "the fans lost and the bank won": 1.00
+  "warm sun" and "sunny heat": 0.00

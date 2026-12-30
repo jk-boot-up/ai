@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **89 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **96 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -139,13 +139,13 @@ Language and other things that come in order, before the transformer.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-text-to-numbers-v1 | Which news article is about what | by hand | planned |
-| 01-text-to-numbers-v2 | Which news article is about what | with the usual library | planned |
-| 02-n-gram-language-model | A phone that guesses the next word | by hand | planned |
-| 03-word-embeddings-v1 | Words that are used alike lie close together | by hand | planned |
-| 03-word-embeddings-v2 | Words that are used alike lie close together | with the usual library | planned |
-| 04-recurrent-network-v1 | Reading a sentence with a memory | by hand | planned |
-| 04-recurrent-network-v2 | Reading a sentence with a memory | with the usual library | planned |
+| [01-text-to-numbers-v1](07-sequences/01-text-to-numbers-v1/README.md) | Which news article is about what | by hand | [story](07-sequences/01-text-to-numbers-v1/docs/explained.md) · [animation](07-sequences/01-text-to-numbers-v1/docs/animation.html) |
+| [01-text-to-numbers-v2](07-sequences/01-text-to-numbers-v2/README.md) | Which news article is about what | with the usual library | [story](07-sequences/01-text-to-numbers-v2/docs/explained.md) · [animation](07-sequences/01-text-to-numbers-v2/docs/animation.html) |
+| [02-n-gram-language-model](07-sequences/02-n-gram-language-model/README.md) | A phone that guesses the next word | by hand | [story](07-sequences/02-n-gram-language-model/docs/explained.md) · [animation](07-sequences/02-n-gram-language-model/docs/animation.html) |
+| [03-word-embeddings-v1](07-sequences/03-word-embeddings-v1/README.md) | Words that are used alike lie close together | by hand | [story](07-sequences/03-word-embeddings-v1/docs/explained.md) · [animation](07-sequences/03-word-embeddings-v1/docs/animation.html) |
+| [03-word-embeddings-v2](07-sequences/03-word-embeddings-v2/README.md) | Words that are used alike lie close together | with the usual library | [story](07-sequences/03-word-embeddings-v2/docs/explained.md) · [animation](07-sequences/03-word-embeddings-v2/docs/animation.html) |
+| [04-recurrent-network-v1](07-sequences/04-recurrent-network-v1/README.md) | Reading a sentence with a memory | by hand | [story](07-sequences/04-recurrent-network-v1/docs/explained.md) · [animation](07-sequences/04-recurrent-network-v1/docs/animation.html) |
+| [04-recurrent-network-v2](07-sequences/04-recurrent-network-v2/README.md) | Reading a sentence with a memory | with the usual library | [story](07-sequences/04-recurrent-network-v2/docs/explained.md) · [animation](07-sequences/04-recurrent-network-v2/docs/animation.html) |
 | 05-long-short-term-memory-v1 | A memory that decides what to keep | by hand | planned |
 | 05-long-short-term-memory-v2 | A memory that decides what to keep | with the usual library | planned |
 | 06-sequence-to-sequence | Translating dates into one format | with the usual library | planned |
