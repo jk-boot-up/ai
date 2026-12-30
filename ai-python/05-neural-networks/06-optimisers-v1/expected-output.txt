@@ -1,0 +1,23 @@
+A long and narrow valley
+  the start is 65.5 high; it is fifty times steeper across than along
+
+The size of a plain step
+  0.001: after 200 steps 27.1425 high
+  0.035: after 200 steps 0.0000 high
+  0.041: after 200 steps far up on the other side, it flew out
+
+Four hikers
+  plain steps     after 20 steps   9.740 high, at the bottom after 117 steps
+  a rolling ball  after 20 steps   6.884 high, at the bottom after 79 steps
+  own step sizes  after 20 steps   4.063 high, never quite at the bottom
+  Adam            after 20 steps   6.943 high, at the bottom after 75 steps
+
+The first step
+  the slope is -9 along and 50 across
+  plain steps  moves by +0.31 along and -1.75 across
+  Adam         moves by +0.30 along and -0.30 across
+
+In the fog
+  large steps all the time: 11.762 high at the end
+  small steps all the time: 0.270 high at the end
+  smaller and smaller steps: 0.036 high at the end
