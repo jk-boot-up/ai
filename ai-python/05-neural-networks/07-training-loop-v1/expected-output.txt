@@ -1,0 +1,27 @@
+Three piles of digits
+  1,197 to learn from, 300 to watch the progress, 300 for the exam
+
+Before school
+  2,410 weights, 13% right, surprise 2.32
+  its first answer for a 6: at most 18% for any digit
+
+One handful
+  32 digits, forwards, back, one small step: surprise 2.31 becomes 2.26
+
+Round after round
+  round   1: surprise 1.724 on known digits, 1.706 on watched ones
+  round   5: surprise 0.426 on known digits, 0.400 on watched ones
+  round  20: surprise 0.125 on known digits, 0.150 on watched ones
+  round  78: surprise 0.039 on known digits, 0.094 on watched ones
+  stopped after 78 rounds, and took the weights of round 68
+
+The exam
+  98.7% right
+  a 4 was read as a 7, with 61%
+  a 1 was read as a 8, with 85%
+  a 6 was read as a 8, with 82%
+
+Too few examples
+     50 digits to learn from: 83% right
+    200 digits to learn from: 93% right
+  1,197 digits to learn from: 99% right
