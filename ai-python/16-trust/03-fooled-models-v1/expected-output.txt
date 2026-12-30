@@ -1,0 +1,23 @@
+A good model
+  learned from 1,297 digits, 97% of 500 new ones are right
+
+A digit becomes another one
+  before: it is a 1, 99% sure, and that is right
+  each dot is changed by at most 10%
+  after:  it is a 3, 98% sure
+
+Not just any change
+  change   by chance   on purpose
+      5%         96%          84%
+     10%         95%          54%
+     20%         92%           1%
+
+It works on strangers, too
+  another model, trained separately: 97% right
+  with the pictures made for the first one: 66% right
+
+Practise with the tricks
+                        normal   fooled
+  as before                97%      54%
+  practised with tricks    96%      79%
+  and with twice as much change: 30%
