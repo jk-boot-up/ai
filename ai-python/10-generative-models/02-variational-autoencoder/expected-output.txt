@@ -1,0 +1,34 @@
+A map with gaps
+  the judge finds 90% of real new digits clear, and 0% of pure noise
+  packed into points:   3% of the invented pictures are clear, 1 different digits
+  packed into clouds:  96% of the invented pictures are clear, 10 different digits
+
+A cloud in place of a point
+  middle of the first digit -0.8, -2.1, -0.0, 0.4 ..., width 0.3, 0.3, 1.0, 0.2 ...
+  how far the map reaches: with points up to 9, with clouds up to 3
+
+Digits that nobody ever wrote
+        OOoo..             ooOO::           ..OOOO::           oo##oo
+      OO##::             ooOO::OO           OOOOOO##         ::##OOOO..
+      ##..               OO::  ##..         OO::oo##         ..::..##..
+    ..##..  ..           OOOOOOOO             ::OO##             oo##
+    ::##OOOOOO..         OO##OOoo               ::OO..           oo##oo
+      ##::  OO::         ##::..OO                 ##::           ..::OO..
+      oooooo##..         OOooooOO           ::oooo##::         ::ooooOOoo
+        OO##oo             OO##oo           ..####oo           oo####OO..
+  copies of a digit from the book: 0 of 300
+
+A walk from one digit to another
+      oo####::           ::##OO..           ..OOOO..           ..OOOO..
+    ..##::OOOO         ..##ooOOOO           ####OOoo           oo####..
+    ....  OOoo         ..oo..OOOO         ..##oooooo           ####OO..
+        OO##..           ..OO##..           ooOO##..         ..OO##OO
+        ::OOOO             OO##::           ::####..           oo##OO
+            OO::         ....::OO..         oooooooo           ooOOOOoo
+      oo..::##::         oo::::##..         ooooOO##..         ::####OO
+      oo####oo           ::####oo           ..####oo             ####::
+
+How tidy should it be
+  0.02: unpacked digits are off by 0.13; invented:  75% clear, 10 different digits
+  0.15: unpacked digits are off by 0.16; invented:  92% clear, 10 different digits
+  1.5 : unpacked digits are off by 0.27; invented:   0% clear, 0 different digits
