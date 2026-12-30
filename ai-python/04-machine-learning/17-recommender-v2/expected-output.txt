@@ -1,0 +1,26 @@
+Who has bought what
+  2,000 people, 300 things, 25,878 purchases: 4.3% of the table is filled
+  as a full table 4.8 MB, sparse 0.3 MB
+
+Hide one thing and look for it
+  one thing is hidden for 2,000 people; does it show up among ten suggestions?
+  what is popular  27%
+  bought together  49%
+  hidden tastes    48%
+  pure chance      3%
+
+Does everybody see the same
+  what is popular  20 of 300 things are ever shown
+  bought together  184 of 300 things are ever shown
+  hidden tastes    190 of 300 things are ever shown
+
+How many hidden tastes
+   2: 29%
+   5: 37%
+  10: 48%
+  20: 37%
+  80: 10%
+
+Somebody new
+  without any purchase, all hidden tastes are 0: only the popular things are left
+  so the newcomer sees 155, 196, 195, 166, 252 and so on
