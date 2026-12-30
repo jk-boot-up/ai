@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **135 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **142 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -214,13 +214,13 @@ How a big model is made, from raw text to one that reasons.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-training-data-v1 | Cleaning a pile of web pages | by hand | planned |
-| 01-training-data-v2 | Cleaning a pile of web pages | with the usual library | planned |
-| 02-pretraining | A small model trained from nothing on this computer | with the usual library | planned |
-| 03-scaling-laws-v1 | Bigger model or more text | by hand | planned |
-| 03-scaling-laws-v2 | Bigger model or more text | with the usual library | planned |
-| 04-mixture-of-experts-v1 | Only the right specialists answer | by hand | planned |
-| 04-mixture-of-experts-v2 | Only the right specialists answer | with the usual library | planned |
+| [01-training-data-v1](11-language-models/01-training-data-v1/README.md) | Cleaning a pile of web pages | by hand | [story](11-language-models/01-training-data-v1/docs/explained.md) · [animation](11-language-models/01-training-data-v1/docs/animation.html) |
+| [01-training-data-v2](11-language-models/01-training-data-v2/README.md) | Cleaning a pile of web pages | with the usual library | [story](11-language-models/01-training-data-v2/docs/explained.md) · [animation](11-language-models/01-training-data-v2/docs/animation.html) |
+| [02-pretraining](11-language-models/02-pretraining/README.md) | A small model trained from nothing on this computer | with the usual library | [story](11-language-models/02-pretraining/docs/explained.md) · [animation](11-language-models/02-pretraining/docs/animation.html) · needs a bigger machine |
+| [03-scaling-laws-v1](11-language-models/03-scaling-laws-v1/README.md) | Bigger model or more text | by hand | [story](11-language-models/03-scaling-laws-v1/docs/explained.md) · [animation](11-language-models/03-scaling-laws-v1/docs/animation.html) |
+| [03-scaling-laws-v2](11-language-models/03-scaling-laws-v2/README.md) | Bigger model or more text | with the usual library | [story](11-language-models/03-scaling-laws-v2/docs/explained.md) · [animation](11-language-models/03-scaling-laws-v2/docs/animation.html) · needs a bigger machine |
+| [04-mixture-of-experts-v1](11-language-models/04-mixture-of-experts-v1/README.md) | Only the right specialists answer | by hand | [story](11-language-models/04-mixture-of-experts-v1/docs/explained.md) · [animation](11-language-models/04-mixture-of-experts-v1/docs/animation.html) |
+| [04-mixture-of-experts-v2](11-language-models/04-mixture-of-experts-v2/README.md) | Only the right specialists answer | with the usual library | [story](11-language-models/04-mixture-of-experts-v2/docs/explained.md) · [animation](11-language-models/04-mixture-of-experts-v2/docs/animation.html) · needs a bigger machine |
 | 05-long-texts-v1 | Reading a whole book at once | by hand | planned |
 | 05-long-texts-v2 | Reading a whole book at once | with the usual library | planned |
 | 06-state-space-models-v1 | A reader that needs no looking back | by hand | planned |

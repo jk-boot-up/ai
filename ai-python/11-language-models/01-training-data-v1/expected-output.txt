@@ -1,0 +1,25 @@
+A pile of web pages
+  10 pages, 2,186 letters; one of them begins with
+  <html><nav>Home | Shop | Login</nav><h1>Bread at home</h1><p>Mix flour ...
+
+Take the text out
+  Bread at home Mix flour, water, salt and yeast in a bowl. Let th ...
+
+What is thrown away
+  bread copy  almost the same as bread
+  shouting    it shouts
+  looping     always the same
+  short       too short, or hardly any words
+  list        too short, or hardly any words
+  german      another language, or no sentences
+  exam        it gives the exam away
+
+Twice the same
+  the two pages about bread are not equal: True; they share 78% of their word groups
+  bread and bicycle share 0%
+
+Black out private things
+  ... aves. It helped! Write to me at [mail] or call [phone] if you want some seeds.
+
+What is left
+  3 of 10 pages: bread, bicycle, forum; 516 letters, 24% of the pile
