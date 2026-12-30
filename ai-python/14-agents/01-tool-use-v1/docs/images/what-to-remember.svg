@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 96" width="640" height="96" role="img"><rect width="640" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="115" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="81.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">ask</text>
+<rect x="183" y="24" width="115" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="240.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">run</text>
+<line x1="141" y1="48" x2="180" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="180,48 167,41.5 167,54.5" style="fill:#94a3b8"/>
+<rect x="342" y="24" width="115" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="399.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">read the result</text>
+<line x1="300" y1="48" x2="339" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="339,48 326,41.5 326,54.5" style="fill:#94a3b8"/>
+<rect x="501" y="24" width="115" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="558.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">answer</text>
+<line x1="459" y1="48" x2="498" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="498,48 485,41.5 485,54.5" style="fill:#94a3b8"/></svg>

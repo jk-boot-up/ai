@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **202 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **206 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -288,11 +288,11 @@ Models that use tools and work towards a goal.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-tool-use-v1 | A model that can use a calculator and a calendar | by hand | planned |
-| 01-tool-use-v2 | A model that can use a calculator and a calendar | with the usual library | planned |
-| 02-agent-loop-v1 | Think, act, look at the result | by hand | planned |
+| [01-tool-use-v1](14-agents/01-tool-use-v1/README.md) | A model that can use a calculator and a calendar | by hand | [story](14-agents/01-tool-use-v1/docs/explained.md) · [animation](14-agents/01-tool-use-v1/docs/animation.html) · needs a bigger machine |
+| [01-tool-use-v2](14-agents/01-tool-use-v2/README.md) | A model that can use a calculator and a calendar | with the usual library | [story](14-agents/01-tool-use-v2/docs/explained.md) · [animation](14-agents/01-tool-use-v2/docs/animation.html) · needs a bigger machine |
+| [02-agent-loop-v1](14-agents/02-agent-loop-v1/README.md) | Think, act, look at the result | by hand | [story](14-agents/02-agent-loop-v1/docs/explained.md) · [animation](14-agents/02-agent-loop-v1/docs/animation.html) |
 | 02-agent-loop-v2 | Think, act, look at the result | with the usual library | planned |
-| 03-agent-memory-v1 | An assistant that remembers last week | by hand | planned |
+| [03-agent-memory-v1](14-agents/03-agent-memory-v1/README.md) | An assistant that remembers last week | by hand | [story](14-agents/03-agent-memory-v1/docs/explained.md) · [animation](14-agents/03-agent-memory-v1/docs/animation.html) |
 | 03-agent-memory-v2 | An assistant that remembers last week | with the usual library | planned |
 | 04-agent-planning | Planning a trip, and changing the plan | with the usual library | planned |
 | [05-tool-protocol-v1](14-agents/05-tool-protocol-v1/README.md) | Tools that any assistant can plug in: a server and a client of the Model Context Protocol | by hand | [story](14-agents/05-tool-protocol-v1/docs/explained.md) · [animation](14-agents/05-tool-protocol-v1/docs/animation.html) |

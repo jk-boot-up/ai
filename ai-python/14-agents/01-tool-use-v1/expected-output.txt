@@ -1,0 +1,28 @@
+Alone
+  What is 387 times 46? 387 times 46 is 17,442.
+    the truth: 17802
+  Which day of the week was 1969-07-20? July 20, 1969, was a Thursday.
+    the truth: Sunday
+  right: 3 of 5 calculations, 1 of 5 dates
+
+A line for the tool
+  What is 387 times 46?
+  CALCULATOR: 387 * 46
+  RESULT: 17802
+  The result of 387 multiplied by 46 is 17802.
+
+The calendar
+  Which day of the week was 1969-07-20?
+  CALENDAR: 1969-07-20
+  RESULT: Sunday
+  Sunday
+
+Ten questions
+  alone:      4 of 10
+  with tools: 10 of 10, namely 5 of 5 calculations and 5 of 5 dates
+
+Do not trust the line
+  found in a chat: None
+  CALCULATOR: 3 + -> this does not work: write it like 3 * (4 + 5)
+  CALCULATOR: delete('all my files') -> this does not work: only numbers and + - * / are allowed
+  CALENDAR: next Friday -> this does not work: write the date like 2031-05-17
