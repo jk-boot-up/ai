@@ -1,0 +1,33 @@
+What is worth remembering
+  I can't stand coriander, it tastes like soap to me. -> taste
+  The bus was so full this morning. -> nothing
+  My daughter Ida starts school in September. -> family
+  We have just bought a small house in Bergen. -> home
+  I'm so tired today. -> health
+  I go swimming every Thursday evening. -> habit
+  Have you heard the thunder? -> nothing
+  My knee has been hurting since the marathon. -> health
+  Actually, I would rather have tea than coffee. -> taste
+  decided as a person would: 8 of 9
+
+One week later
+  Which herb should I leave out when I cook for this person?
+  without a memory: I do not know.
+    found: I can't stand coriander, it tastes like soap to me. 0.43
+    found: Actually, I would rather have tea than coffee. 0.23
+  with a memory: Coriander.
+
+Six questions
+  Which herb should I leave out when I cook for this person? Coriander.
+  What is the name of the child? The name of the child is Ida.
+  Where is the house? Bergen.
+  Which evening is not free? The guest has told you that they go swimming every Thursday evening. Therefore, the evening that is not free is Thursday.
+  Would a long run be a good idea? The guest mentioned that their knee has been hurting since the marathon, so a long run might not be a good idea.
+  What can I offer them to drink? I can offer them tea.
+  right: 6 of 6
+
+When something changes
+  We have sold the house, and moved to Porto. -> home, replaces: We have just bought a small house in Bergen.
+  We have got a cat called Milo. -> family, one more note
+  Where is the new home of the guest? The new home of the guest is in Porto.
+  notes in the file: 8
