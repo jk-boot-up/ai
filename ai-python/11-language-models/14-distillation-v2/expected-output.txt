@@ -1,0 +1,21 @@
+A big writer
+  107,200 weights, has read 3,000 stories; 91% of its own are without a mistake
+  lea was happy . she laughed all day . then a duck came along and quacked . lea gave the duck a cake and she was not happy any more .
+
+What the teacher knows about the next word
+  one day mia went to the ...: garden 22%, forest 22%, field 20%, park 19%, town 17%
+  in a book, there is only one of them
+
+Two small pupils with the same 60 stories
+  each has 16,448 weights, 6.5 times fewer than the teacher
+  learns from the book      83% of its stories are without a mistake
+  learns from the teacher   65% of its stories are without a mistake
+
+Learned by heart
+  learns from the book       9% are without a mistake, and not copied from the 60 stories
+  learns from the teacher   63% are without a mistake, and not copied from the 60 stories
+
+Stories that nobody has read
+  from the book     surprise 0.39
+  from the teacher  surprise 0.21
+  (the teacher)     surprise 0.19
