@@ -1,0 +1,24 @@
+Three customers
+  72 articles, for example: kx111 jacket with hood and zip
+  by number: i need the kx137
+  by meaning: something for the cellar and cave
+  with a wish: something for the cellar with strap without battery
+
+Two shop assistants
+  by words    by number 100%, by meaning 0%, with a wish 0%
+  by meaning  by number 5%, by meaning 100%, with a wish 30%
+
+They work together
+  both        by number 100%, by meaning 100%, with a wish 20%
+
+A second look
+  the question: something for the cellar with strap without battery
+  first before: kx187 torch with battery and strap
+  first after:  kx136 lamp with hook and strap
+  with a second look: by number 100%, by meaning 100%, with a wish 100%
+
+How many for the second look
+   1 candidates: 20% of the wishes fulfilled
+   5 candidates: 85% of the wishes fulfilled
+  20 candidates: 100% of the wishes fulfilled
+  72 candidates: 100% of the wishes fulfilled
