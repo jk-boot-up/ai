@@ -1,0 +1,16 @@
+A large school
+  600 pupils, 1,484 friendships
+  a full table would have 360,000 fields; the list has 3,568 entries
+
+Guess the interests
+  80% of the friends share the interest
+    alone                   64% right
+    average of the friends  91% right
+    friends with attention  89% right
+  60% of the friends share the interest
+    alone                   64% right
+    average of the friends  72% right
+    friends with attention  69% right
+
+Who could become friends
+  a hidden friendship beats a pair of strangers in 53% of all cases before learning, and 69% after
