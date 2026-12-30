@@ -1,0 +1,25 @@
+A photo is a table
+  53 rows, 80 columns; the darkest point is 0.01, the brightest 0.99
+
+One place of the window
+  dark on the left, bright on the right: 4
+  bright everywhere: 0
+
+Slide over the wall
+  4 4 0
+  4 4 0
+
+Different windows, different questions
+  the average window: noise 0.080 becomes 0.045
+  upright edges 0.20, lying edges 0.28 on average
+  in the sky (top five rows) 0.08, in the palace below 0.42
+
+Borders and steps
+  photo (53, 80), after the window (51, 78)
+  with a border of zeros (53, 80), in steps of two (27, 40)
+
+Keep only the strongest
+  (51, 78) becomes (25, 39), and again (12, 19)
+
+Find a piece of the photo
+  cut out at row 30, column 40; found in the noisy photo at row 30, column 40

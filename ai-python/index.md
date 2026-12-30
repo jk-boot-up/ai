@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **81 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **85 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -124,10 +124,10 @@ Networks that look at pictures.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-convolution-v1 | A small window that slides over a photo | by hand | planned |
-| 01-convolution-v2 | A small window that slides over a photo | with the usual library | planned |
-| 02-convolutional-network-v1 | Handwritten digits, much better | by hand | planned |
-| 02-convolutional-network-v2 | Handwritten digits, much better | with the usual library | planned |
+| [01-convolution-v1](06-vision/01-convolution-v1/README.md) | A small window that slides over a photo | by hand | [story](06-vision/01-convolution-v1/docs/explained.md) · [animation](06-vision/01-convolution-v1/docs/animation.html) |
+| [01-convolution-v2](06-vision/01-convolution-v2/README.md) | A small window that slides over a photo | with the usual library | [story](06-vision/01-convolution-v2/docs/explained.md) · [animation](06-vision/01-convolution-v2/docs/animation.html) |
+| [02-convolutional-network-v1](06-vision/02-convolutional-network-v1/README.md) | Handwritten digits, much better | by hand | [story](06-vision/02-convolutional-network-v1/docs/explained.md) · [animation](06-vision/02-convolutional-network-v1/docs/animation.html) |
+| [02-convolutional-network-v2](06-vision/02-convolutional-network-v2/README.md) | Handwritten digits, much better | with the usual library | [story](06-vision/02-convolutional-network-v2/docs/explained.md) · [animation](06-vision/02-convolutional-network-v2/docs/animation.html) |
 | 03-residual-network | A shortcut that makes very deep networks work | with the usual library | planned |
 | 04-transfer-learning | A model that already knows pictures learns your pets | with the usual library | planned |
 | 05-object-detection | Where are the cars in the street | with the usual library | planned |
