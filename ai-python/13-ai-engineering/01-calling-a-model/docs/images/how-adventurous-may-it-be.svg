@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 136" width="398" height="136" role="img"><rect width="398" height="136" rx="12" fill="#0f172a"/><text x="84" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">knob at zero</text>
-<rect x="95" y="25" width="138" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="164" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">the same name</text>
-<rect x="235" y="25" width="138" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="304" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">4 times</text>
-<text x="84" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">turned up</text>
-<rect x="95" y="69" width="138" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="164" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">different names</text>
-<rect x="235" y="69" width="138" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="304" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">4 of them</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 497 136" width="497" height="136" role="img"><rect width="497" height="136" rx="12" fill="#0f172a"/><text x="146.4" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">knob at zero</text>
+<rect x="157.4" y="25" width="156.4" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="235.6" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">the same name</text>
+<rect x="315.8" y="25" width="156.4" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="394" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">4 times</text>
+<text x="146.4" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">turned up</text>
+<rect x="157.4" y="69" width="156.4" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="235.6" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">different names</text>
+<rect x="315.8" y="69" width="156.4" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="394" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">4 of them</text></svg>

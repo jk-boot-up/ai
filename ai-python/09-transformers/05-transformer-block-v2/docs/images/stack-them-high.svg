@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 166" width="398" height="166" role="img"><rect width="398" height="166" rx="12" fill="#0f172a"/><text x="164" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">complete</text>
-<text x="304" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">without shortcuts</text>
-<text x="84" y="76" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">2 bricks</text>
-<rect x="95" y="55" width="138" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="164" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">53%</text>
-<rect x="235" y="55" width="138" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="304" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">50%</text>
-<text x="84" y="120" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">8 bricks</text>
-<rect x="95" y="99" width="138" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="164" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">91%</text>
-<rect x="235" y="99" width="138" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="304" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">18%</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 166" width="480" height="166" role="img"><rect width="480" height="166" rx="12" fill="#0f172a"/><text x="203.8" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">complete</text>
+<text x="372.2" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">without shortcuts</text>
+<text x="109.6" y="76" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">2 bricks</text>
+<rect x="120.6" y="55" width="166.4" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="203.8" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">53%</text>
+<rect x="289" y="55" width="166.4" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="372.2" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">50%</text>
+<text x="109.6" y="120" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">8 bricks</text>
+<rect x="120.6" y="99" width="166.4" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="203.8" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">91%</text>
+<rect x="289" y="99" width="166.4" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="372.2" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">18%</text></svg>

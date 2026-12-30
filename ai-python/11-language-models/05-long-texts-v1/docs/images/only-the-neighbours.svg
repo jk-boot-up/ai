@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 92" width="496" height="92" role="img"><rect width="496" height="92" rx="12" fill="#0f172a"/><rect x="25" y="25" width="62" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="56" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">needle</text>
-<rect x="89" y="25" width="62" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
-<text x="120" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">...</text>
-<rect x="153" y="25" width="62" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
-<text x="184" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">...</text>
-<rect x="217" y="25" width="62" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
-<text x="248" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">...</text>
-<rect x="281" y="25" width="62" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="312" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">near</text>
-<rect x="345" y="25" width="62" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="376" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">near</text>
-<rect x="409" y="25" width="62" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="440" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">asks</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 541 92" width="541" height="92" role="img"><rect width="541" height="92" rx="12" fill="#0f172a"/><rect x="25" y="25" width="68.56" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="59.28" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">needle</text>
+<rect x="95.56" y="25" width="68.56" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="129.84" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">...</text>
+<rect x="166.12" y="25" width="68.56" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="200.4" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">...</text>
+<rect x="236.68" y="25" width="68.56" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="270.96" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">...</text>
+<rect x="307.24" y="25" width="68.56" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="341.52" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">near</text>
+<rect x="377.8" y="25" width="68.56" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="412.08" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">near</text>
+<rect x="448.36" y="25" width="68.56" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="482.64" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">asks</text></svg>

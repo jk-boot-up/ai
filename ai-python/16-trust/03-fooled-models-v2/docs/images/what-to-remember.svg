@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 541 96" width="541" height="96" role="img"><rect width="541" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="135" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="91.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">small steps</text>
-<rect x="203" y="24" width="135" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="270.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">try every door</text>
-<line x1="161" y1="48" x2="200" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="200,48 187,41.5 187,54.5" style="fill:#94a3b8"/>
-<rect x="382" y="24" width="135" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="449.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">practise</text>
-<line x1="340" y1="48" x2="379" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="379,48 366,41.5 366,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 598 96" width="598" height="96" role="img"><rect width="598" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="154" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="101" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">small steps</text>
+<rect x="222" y="24" width="154" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="299" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">try every door</text>
+<line x1="180" y1="48" x2="219" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="219,48 206,41.5 206,54.5" style="fill:#94a3b8"/>
+<rect x="420" y="24" width="154" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="497" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">practise</text>
+<line x1="378" y1="48" x2="417" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="417,48 404,41.5 404,54.5" style="fill:#94a3b8"/></svg>

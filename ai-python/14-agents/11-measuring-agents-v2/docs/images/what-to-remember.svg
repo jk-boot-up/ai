@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 571 96" width="571" height="96" role="img"><rect width="571" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="145" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="96.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a copy</text>
-<rect x="213" y="24" width="145" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="285.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">open the books</text>
-<line x1="171" y1="48" x2="210" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="210,48 197,41.5 197,54.5" style="fill:#94a3b8"/>
-<rect x="402" y="24" width="145" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="474.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">read the failures</text>
-<line x1="360" y1="48" x2="399" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="399,48 386,41.5 386,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 96" width="688" height="96" role="img"><rect width="688" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="184" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="116" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a copy</text>
+<rect x="252" y="24" width="184" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="344" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">open the books</text>
+<line x1="210" y1="48" x2="249" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="249,48 236,41.5 236,54.5" style="fill:#94a3b8"/>
+<rect x="480" y="24" width="184" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="572" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">read the failures</text>
+<line x1="438" y1="48" x2="477" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="477,48 464,41.5 464,54.5" style="fill:#94a3b8"/></svg>

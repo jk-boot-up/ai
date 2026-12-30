@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 232" width="548" height="232" role="img"><rect width="548" height="232" rx="12" fill="#0f172a"/><text x="84" y="47" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">person</text>
-<rect x="95" y="25" width="428" height="44" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="309" y="47" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">The weather was nice.</text>
-<text x="84" y="93" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">listener</text>
-<rect x="95" y="71" width="428" height="44" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="309" y="93" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">I see. Please go on.</text>
-<text x="84" y="139" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">person</text>
-<rect x="95" y="117" width="428" height="44" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="309" y="139" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">I am tired of my computer.</text>
-<text x="84" y="185" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">listener</text>
-<rect x="95" y="163" width="428" height="44" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="309" y="185" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">Do machines worry you?</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 573 232" width="573" height="232" role="img"><rect width="573" height="232" rx="12" fill="#0f172a"/><text x="109.6" y="47" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">person</text>
+<rect x="120.6" y="25" width="428" height="44" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="334.6" y="47" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">The weather was nice.</text>
+<text x="109.6" y="93" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">listener</text>
+<rect x="120.6" y="71" width="428" height="44" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="334.6" y="93" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">I see. Please go on.</text>
+<text x="109.6" y="139" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">person</text>
+<rect x="120.6" y="117" width="428" height="44" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="334.6" y="139" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">I am tired of my computer.</text>
+<text x="109.6" y="185" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">listener</text>
+<rect x="120.6" y="163" width="428" height="44" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="334.6" y="185" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">Do machines worry you?</text></svg>

@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 166" width="418" height="166" role="img"><rect width="418" height="166" rx="12" fill="#0f172a"/><text x="169" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the tool says</text>
-<text x="319" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the model</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 532 166" width="532" height="166" role="img"><rect width="532" height="166" rx="12" fill="#0f172a"/><text x="197.6" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the tool says</text>
+<text x="404.8" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the model</text>
 <text x="84" y="76" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">bad</text>
-<rect x="95" y="55" width="148" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="169" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">error</text>
-<rect x="245" y="55" width="148" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="319" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">gives up, or guesses</text>
+<rect x="95" y="55" width="205.2" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="197.6" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">error</text>
+<rect x="302.2" y="55" width="205.2" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="404.8" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">gives up, or guesses</text>
 <text x="84" y="120" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">good</text>
-<rect x="95" y="99" width="148" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="169" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">use find first</text>
-<rect x="245" y="99" width="148" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="319" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">does it right</text></svg>
+<rect x="95" y="99" width="205.2" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="197.6" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">use find first</text>
+<rect x="302.2" y="99" width="205.2" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="404.8" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">does it right</text></svg>

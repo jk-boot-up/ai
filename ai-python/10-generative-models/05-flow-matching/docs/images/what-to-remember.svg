@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 586 96" width="586" height="96" role="img"><rect width="586" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="150" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="99" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">noise</text>
-<rect x="218" y="24" width="150" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="293" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">which direction?</text>
-<line x1="176" y1="48" x2="215" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="215,48 202,41.5 202,54.5" style="fill:#94a3b8"/>
-<rect x="412" y="24" width="150" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="487" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">a picture</text>
-<line x1="370" y1="48" x2="409" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="409,48 396,41.5 396,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 96" width="658" height="96" role="img"><rect width="658" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="174" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="111" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">noise</text>
+<rect x="242" y="24" width="174" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="329" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">which direction?</text>
+<line x1="200" y1="48" x2="239" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="239,48 226,41.5 226,54.5" style="fill:#94a3b8"/>
+<rect x="460" y="24" width="174" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="547" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">a picture</text>
+<line x1="418" y1="48" x2="457" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="457,48 444,41.5 444,54.5" style="fill:#94a3b8"/></svg>

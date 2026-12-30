@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 796 96" width="796" height="96" role="img"><rect width="796" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="220" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="134" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">12 points: learn</text>
-<rect x="288" y="24" width="220" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="398" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">12 others: choose the price</text>
-<line x1="246" y1="48" x2="285" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="285,48 272,41.5 272,54.5" style="fill:#94a3b8"/>
-<rect x="552" y="24" width="220" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="662" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">new ones: the exam</text>
-<line x1="510" y1="48" x2="549" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="549,48 536,41.5 536,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 96" width="988" height="96" role="img"><rect width="988" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="284" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="166" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">12 points: learn</text>
+<rect x="352" y="24" width="284" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="494" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">12 others: choose the price</text>
+<line x1="310" y1="48" x2="349" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="349,48 336,41.5 336,54.5" style="fill:#94a3b8"/>
+<rect x="680" y="24" width="284" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="822" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">new ones: the exam</text>
+<line x1="638" y1="48" x2="677" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="677,48 664,41.5 664,54.5" style="fill:#94a3b8"/></svg>

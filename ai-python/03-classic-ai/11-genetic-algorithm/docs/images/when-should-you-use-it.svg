@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 826 96" width="826" height="96" role="img"><rect width="826" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="230" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="139" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">only a grade for each try</text>
-<rect x="298" y="24" width="230" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="413" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">many tries, good ones multiply</text>
-<line x1="256" y1="48" x2="295" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="295,48 282,41.5 282,54.5" style="fill:#94a3b8"/>
-<rect x="572" y="24" width="230" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="687" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">something surprising</text>
-<line x1="530" y1="48" x2="569" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="569,48 556,41.5 556,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 96" width="1078" height="96" role="img"><rect width="1078" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="314" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="181" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">only a grade for each try</text>
+<rect x="382" y="24" width="314" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="539" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">many tries, good ones multiply</text>
+<line x1="340" y1="48" x2="379" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="379,48 366,41.5 366,54.5" style="fill:#94a3b8"/>
+<rect x="740" y="24" width="314" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="897" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">something surprising</text>
+<line x1="698" y1="48" x2="737" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="737,48 724,41.5 724,54.5" style="fill:#94a3b8"/></svg>

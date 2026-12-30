@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 263 180" width="263" height="180" role="img"><rect width="263" height="180" rx="12" fill="#0f172a"/><text x="84" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">kind: roll</text>
-<rect x="95" y="25" width="143" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="166.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">fine</text>
-<text x="84" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price: 2.90</text>
-<rect x="95" y="69" width="143" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="166.5" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">fine</text>
-<text x="84" y="134" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">both together</text>
-<rect x="95" y="113" width="143" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="166.5" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">does not fit!</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 180" width="334" height="180" role="img"><rect width="334" height="180" rx="12" fill="#0f172a"/><text x="155.6" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">kind: roll</text>
+<rect x="166.6" y="25" width="143" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="238.1" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">fine</text>
+<text x="155.6" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price: 2.90</text>
+<rect x="166.6" y="69" width="143" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="238.1" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">fine</text>
+<text x="155.6" y="134" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">both together</text>
+<rect x="166.6" y="113" width="143" height="42" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="238.1" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">does not fit!</text></svg>

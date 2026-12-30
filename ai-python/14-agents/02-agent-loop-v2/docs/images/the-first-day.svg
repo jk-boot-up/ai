@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 224" width="283" height="224" role="img"><rect width="283" height="224" rx="12" fill="#0f172a"/><text x="84" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">find</text>
-<rect x="95" y="25" width="163" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="176.5" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">finds the number</text>
-<text x="84" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">details</text>
-<rect x="95" y="69" width="163" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="176.5" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">price and stock</text>
-<text x="84" y="134" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">calculate</text>
-<rect x="95" y="113" width="163" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="176.5" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">calculates</text>
-<text x="84" y="178" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">answer</text>
-<rect x="95" y="157" width="163" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="176.5" y="178" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">tells the customer</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 224" width="340" height="224" role="img"><rect width="340" height="224" rx="12" fill="#0f172a"/><text x="118.8" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">find</text>
+<rect x="129.8" y="25" width="185.68" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="222.64" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">finds the number</text>
+<text x="118.8" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">details</text>
+<rect x="129.8" y="69" width="185.68" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="222.64" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">price and stock</text>
+<text x="118.8" y="134" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">calculate</text>
+<rect x="129.8" y="113" width="185.68" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="222.64" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">calculates</text>
+<text x="118.8" y="178" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">answer</text>
+<rect x="129.8" y="157" width="185.68" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="222.64" y="178" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">tells the customer</text></svg>

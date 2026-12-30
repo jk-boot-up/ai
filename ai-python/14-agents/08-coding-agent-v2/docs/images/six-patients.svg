@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 198" width="318" height="198" role="img"><rect width="318" height="198" rx="12" fill="#0f172a"/><text x="144" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">is</text>
-<text x="244" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">should be</text>
-<text x="84" y="69" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">largest of -3, -1</text>
-<rect x="95" y="55" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="144" y="69" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">0</text>
-<rect x="195" y="55" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="244" y="69" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">-1</text>
-<text x="84" y="99" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">initials</text>
-<rect x="95" y="85" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="144" y="99" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">A</text>
-<rect x="195" y="85" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="244" y="99" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">AB</text>
-<text x="84" y="129" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">leap year 1900?</text>
-<rect x="95" y="115" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="144" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">yes</text>
-<rect x="195" y="115" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="244" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">no</text>
-<text x="84" y="159" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price for 5</text>
-<rect x="95" y="145" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="144" y="159" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">50</text>
-<rect x="195" y="145" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="244" y="159" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">40</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 198" width="426" height="198" role="img"><rect width="426" height="198" rx="12" fill="#0f172a"/><text x="252.4" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">is</text>
+<text x="352.4" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">should be</text>
+<text x="192.4" y="69" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">largest of -3, -1</text>
+<rect x="203.4" y="55" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="252.4" y="69" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">0</text>
+<rect x="303.4" y="55" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="352.4" y="69" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">-1</text>
+<text x="192.4" y="99" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">initials</text>
+<rect x="203.4" y="85" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="252.4" y="99" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">A</text>
+<rect x="303.4" y="85" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="352.4" y="99" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">AB</text>
+<text x="192.4" y="129" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">leap year 1900?</text>
+<rect x="203.4" y="115" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="252.4" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">yes</text>
+<rect x="303.4" y="115" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="352.4" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">no</text>
+<text x="192.4" y="159" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price for 5</text>
+<rect x="203.4" y="145" width="98" height="28" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="252.4" y="159" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">50</text>
+<rect x="303.4" y="145" width="98" height="28" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="352.4" y="159" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">40</text></svg>

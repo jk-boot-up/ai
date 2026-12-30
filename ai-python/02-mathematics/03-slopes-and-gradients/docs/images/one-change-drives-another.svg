@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 682 108" width="682" height="108" role="img"><rect width="682" height="108" rx="12" fill="#0f172a"/><rect x="24" y="24" width="182" height="60" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="115" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">time</text>
-<text x="115" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">hours</text>
-<rect x="250" y="24" width="182" height="60" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="341" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">way</text>
-<text x="341" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">50 km for each hour</text>
-<line x1="208" y1="54" x2="247" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="247,54 234,47.5 234,60.5" style="fill:#94a3b8"/>
-<rect x="476" y="24" width="182" height="60" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="567" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">fuel</text>
-<text x="567" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2 cups for each km</text>
-<line x1="434" y1="54" x2="473" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="473,54 460,47.5 460,60.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 108" width="704" height="108" role="img"><rect width="704" height="108" rx="12" fill="#0f172a"/><rect x="24" y="24" width="189.6" height="60" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="118.8" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">time</text>
+<text x="118.8" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">hours</text>
+<rect x="257.6" y="24" width="189.6" height="60" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="352.4" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">way</text>
+<text x="352.4" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">50 km for each hour</text>
+<line x1="215.6" y1="54" x2="254.6" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="254.6,54 241.6,47.5 241.6,60.5" style="fill:#94a3b8"/>
+<rect x="491.2" y="24" width="189.6" height="60" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="586" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">fuel</text>
+<text x="586" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2 cups for each km</text>
+<line x1="449.2" y1="54" x2="488.2" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="488.2,54 475.2,47.5 475.2,60.5" style="fill:#94a3b8"/></svg>

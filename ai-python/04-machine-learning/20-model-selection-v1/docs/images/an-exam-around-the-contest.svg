@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 661 168" width="661" height="168" role="img"><rect width="661" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="175" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="111.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">lay one pile aside</text>
-<rect x="243" y="24" width="175" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="330.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the whole contest</text>
-<line x1="201" y1="48" x2="240" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="240,48 227,41.5 227,54.5" style="fill:#94a3b8"/>
-<rect x="462" y="24" width="175" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="549.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">test the winner</text>
-<line x1="420" y1="48" x2="459" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="459,48 446,41.5 446,54.5" style="fill:#94a3b8"/>
-<path d="M 549.5 72 v 40 H 111.5 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
-<polygon points="111.5,74 105,87 118,87" style="fill:#fbbf24"/>
-<text x="330.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">five times</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 718 168" width="718" height="168" role="img"><rect width="718" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="194" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="121" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">lay one pile aside</text>
+<rect x="262" y="24" width="194" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="359" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the whole contest</text>
+<line x1="220" y1="48" x2="259" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="259,48 246,41.5 246,54.5" style="fill:#94a3b8"/>
+<rect x="500" y="24" width="194" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="597" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">test the winner</text>
+<line x1="458" y1="48" x2="497" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="497,48 484,41.5 484,54.5" style="fill:#94a3b8"/>
+<path d="M 597 72 v 40 H 121 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="121,74 114.5,87 127.5,87" style="fill:#fbbf24"/>
+<text x="359" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">five times</text></svg>

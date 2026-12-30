@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 96" width="482" height="96" role="img"><rect width="482" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="195" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="121.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the dog bites the man</text>
-<rect x="263" y="24" width="195" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="360.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">the man bites the dog</text>
-<line x1="221" y1="48" x2="260" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="260,48 247,41.5 247,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 96" width="540" height="96" role="img"><rect width="540" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="224" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="136" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the dog bites the man</text>
+<rect x="292" y="24" width="224" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="404" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">the man bites the dog</text>
+<line x1="250" y1="48" x2="289" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="289,48 276,41.5 276,54.5" style="fill:#94a3b8"/></svg>

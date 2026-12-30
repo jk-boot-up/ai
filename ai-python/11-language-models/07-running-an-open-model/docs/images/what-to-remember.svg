@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 96" width="680" height="96" role="img"><rect width="680" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="125" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="86.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the weights</text>
-<rect x="193" y="24" width="125" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="255.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the notes</text>
-<line x1="151" y1="48" x2="190" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="190,48 177,41.5 177,54.5" style="fill:#94a3b8"/>
-<rect x="362" y="24" width="125" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="424.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the rest</text>
-<line x1="320" y1="48" x2="359" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="359,48 346,41.5 346,54.5" style="fill:#94a3b8"/>
-<rect x="531" y="24" width="125" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="593.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">does it fit?</text>
-<line x1="489" y1="48" x2="528" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="528,48 515,41.5 515,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 716 96" width="716" height="96" role="img"><rect width="716" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="134" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="91" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the weights</text>
+<rect x="202" y="24" width="134" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="269" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the notes</text>
+<line x1="160" y1="48" x2="199" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="199,48 186,41.5 186,54.5" style="fill:#94a3b8"/>
+<rect x="380" y="24" width="134" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="447" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the rest</text>
+<line x1="338" y1="48" x2="377" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="377,48 364,41.5 364,54.5" style="fill:#94a3b8"/>
+<rect x="558" y="24" width="134" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="625" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">does it fit?</text>
+<line x1="516" y1="48" x2="555" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="555,48 542,41.5 542,54.5" style="fill:#94a3b8"/></svg>

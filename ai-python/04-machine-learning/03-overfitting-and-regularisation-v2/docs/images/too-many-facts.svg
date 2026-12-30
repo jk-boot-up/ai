@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 96" width="736" height="96" role="img"><rect width="736" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="200" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="124" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">3 facts that matter</text>
-<rect x="268" y="24" width="200" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="368" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">27 that do not</text>
-<line x1="226" y1="48" x2="265" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="265,48 252,41.5 252,54.5" style="fill:#94a3b8"/>
-<rect x="512" y="24" width="200" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="612" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">50 customers</text>
-<line x1="470" y1="48" x2="509" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="509,48 496,41.5 496,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 96" width="748" height="96" role="img"><rect width="748" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="204" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="126" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">3 facts that matter</text>
+<rect x="272" y="24" width="204" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="374" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">27 that do not</text>
+<line x1="230" y1="48" x2="269" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="269,48 256,41.5 256,54.5" style="fill:#94a3b8"/>
+<rect x="520" y="24" width="204" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="622" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">50 customers</text>
+<line x1="478" y1="48" x2="517" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="517,48 504,41.5 504,54.5" style="fill:#94a3b8"/></svg>

@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 562 108" width="562" height="108" role="img"><rect width="562" height="108" rx="12" fill="#0f172a"/><rect x="24" y="24" width="142" height="60" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="95" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">2 by 2</text>
-<text x="95" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">recipes</text>
-<rect x="210" y="24" width="142" height="60" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="281" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">2 by 3</text>
-<text x="281" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">orders</text>
-<line x1="168" y1="54" x2="207" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="207,54 194,47.5 194,60.5" style="fill:#94a3b8"/>
-<rect x="396" y="24" width="142" height="60" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="467" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">2 by 3</text>
-<text x="467" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">shopping lists</text>
-<line x1="354" y1="54" x2="393" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="393,54 380,47.5 380,60.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578 108" width="578" height="108" role="img"><rect width="578" height="108" rx="12" fill="#0f172a"/><rect x="24" y="24" width="147.6" height="60" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="97.8" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">2 by 2</text>
+<text x="97.8" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">recipes</text>
+<rect x="215.6" y="24" width="147.6" height="60" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="289.4" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">2 by 3</text>
+<text x="289.4" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">orders</text>
+<line x1="173.6" y1="54" x2="212.6" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="212.6,54 199.6,47.5 199.6,60.5" style="fill:#94a3b8"/>
+<rect x="407.2" y="24" width="147.6" height="60" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="481" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">2 by 3</text>
+<text x="481" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">shopping lists</text>
+<line x1="365.2" y1="54" x2="404.2" y2="54" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="404.2,54 391.2,47.5 391.2,60.5" style="fill:#94a3b8"/></svg>

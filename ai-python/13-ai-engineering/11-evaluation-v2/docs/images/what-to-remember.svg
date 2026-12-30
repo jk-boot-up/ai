@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 601 96" width="601" height="96" role="img"><rect width="601" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="155" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="101.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">mark a few yourself</text>
-<rect x="223" y="24" width="155" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="300.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">give the solution</text>
-<line x1="181" y1="48" x2="220" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="220,48 207,41.5 207,54.5" style="fill:#94a3b8"/>
-<rect x="422" y="24" width="155" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="499.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">swap the places</text>
-<line x1="380" y1="48" x2="419" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="419,48 406,41.5 406,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 96" width="748" height="96" role="img"><rect width="748" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="204" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="126" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">mark a few yourself</text>
+<rect x="272" y="24" width="204" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="374" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">give the solution</text>
+<line x1="230" y1="48" x2="269" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="269,48 256,41.5 256,54.5" style="fill:#94a3b8"/>
+<rect x="520" y="24" width="204" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="622" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">swap the places</text>
+<line x1="478" y1="48" x2="517" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="517,48 504,41.5 504,54.5" style="fill:#94a3b8"/></svg>

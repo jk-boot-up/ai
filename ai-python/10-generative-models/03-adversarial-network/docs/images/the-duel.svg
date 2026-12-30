@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 168" width="442" height="168" role="img"><rect width="442" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="175" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="111.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the forger paints</text>
-<rect x="243" y="24" width="175" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="330.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the expert judges</text>
-<line x1="201" y1="48" x2="240" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="240,48 227,41.5 227,54.5" style="fill:#94a3b8"/>
-<path d="M 330.5 72 v 40 H 111.5 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
-<polygon points="111.5,74 105,87 118,87" style="fill:#fbbf24"/>
-<text x="221" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">both learn from it</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img"><rect width="460" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="184" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="116" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the forger paints</text>
+<rect x="252" y="24" width="184" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="344" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">the expert judges</text>
+<line x1="210" y1="48" x2="249" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="249,48 236,41.5 236,54.5" style="fill:#94a3b8"/>
+<path d="M 344 72 v 40 H 116 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="116,74 109.5,87 122.5,87" style="fill:#fbbf24"/>
+<text x="230" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">both learn from it</text></svg>

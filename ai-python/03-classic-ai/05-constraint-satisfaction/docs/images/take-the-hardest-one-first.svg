@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 781 168" width="781" height="168" role="img"><rect width="781" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="215" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="131.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">choose a colour</text>
-<rect x="283" y="24" width="215" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="390.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">strike it out next door</text>
-<line x1="241" y1="48" x2="280" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="280,48 267,41.5 267,54.5" style="fill:#94a3b8"/>
-<rect x="542" y="24" width="215" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="649.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">fewest left: next</text>
-<line x1="500" y1="48" x2="539" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="539,48 526,41.5 526,54.5" style="fill:#94a3b8"/>
-<path d="M 649.5 72 v 40 H 131.5 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
-<polygon points="131.5,74 125,87 138,87" style="fill:#fbbf24"/>
-<text x="390.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">again</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 168" width="868" height="168" role="img"><rect width="868" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="244" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="146" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">choose a colour</text>
+<rect x="312" y="24" width="244" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="434" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">strike it out next door</text>
+<line x1="270" y1="48" x2="309" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="309,48 296,41.5 296,54.5" style="fill:#94a3b8"/>
+<rect x="600" y="24" width="244" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="722" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">fewest left: next</text>
+<line x1="558" y1="48" x2="597" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="597,48 584,41.5 584,54.5" style="fill:#94a3b8"/>
+<path d="M 722 72 v 40 H 146 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="146,74 139.5,87 152.5,87" style="fill:#fbbf24"/>
+<text x="434" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">again</text></svg>

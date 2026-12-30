@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 96" width="751" height="96" role="img"><rect width="751" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="205" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="126.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a person: +space, -love</text>
-<rect x="273" y="24" width="205" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="375.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">do they match?</text>
-<line x1="231" y1="48" x2="270" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="270,48 257,41.5 257,54.5" style="fill:#94a3b8"/>
-<rect x="522" y="24" width="205" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="624.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a film: +space</text>
-<line x1="480" y1="48" x2="519" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="519,48 506,41.5 506,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868 96" width="868" height="96" role="img"><rect width="868" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="244" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="146" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a person: +space, -love</text>
+<rect x="312" y="24" width="244" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="434" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">do they match?</text>
+<line x1="270" y1="48" x2="309" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="309,48 296,41.5 296,54.5" style="fill:#94a3b8"/>
+<rect x="600" y="24" width="244" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="722" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a film: +space</text>
+<line x1="558" y1="48" x2="597" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="597,48 584,41.5 584,54.5" style="fill:#94a3b8"/></svg>

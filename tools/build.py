@@ -2,6 +2,7 @@
 
     python tools/build.py <project folder>...     demo output, README.md, docs/, pictures, animation, voice
     python tools/build.py --check                 checks every finished project
+    python tools/build.py --redraw <folder>...     only the pictures, after tools/pictures.py has changed
     python tools/build.py --index                 only the index of the course
 
 A project is finished only if its tests pass, its demo prints the same twice, it stays inside the limits for
@@ -211,6 +212,25 @@ def documents(pdir, m, text, memory, seconds):
             fail(where, "%s says %r near %r" % (what, bad.group(), words[max(0, bad.start() - 40):bad.end() + 30]))
 
 
+def redraw(pdir):
+    """Only draws the pictures again, after tools/pictures.py has become better. Nothing is run, and no text changes."""
+    page, names = pdir / "docs/animation.html", {}
+    html, m = page.read_text(), load_story(pdir)
+    old = re.search(r"const STEPS = (\[.*\]);\n", html).group(1)
+    data = json.loads(old)
+    if [s.title for s in m.STEPS] != [d["title"] for d in data]:
+        fail(pdir.name, "the story has changed: build the project")
+    for s, d in zip(m.STEPS, data, strict=True):
+        name = slug(s.title)
+        names[name] = names.get(name, 0) + 1
+        file = pdir / "docs/images" / (name + ("" if names[name] == 1 else "-" + chr(96 + names[name])) + ".svg")
+        d["svg"] = pictures.svg(s.picture)
+        if not file.exists():
+            fail(pdir.name, "there is no %s: build the project" % file.name)
+        file.write_text(pictures.file_svg(s.picture))
+    page.write_text(html.replace(old, json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
+
+
 def guide(pdir, m, text):
     """How to run it, step by step, as Markdown, HTML and PDF."""
     howto.write(pdir, m, text, int(pdir.parent.name[:2]))
@@ -358,6 +378,10 @@ def check():
 
 if __name__ == "__main__":
     args = sys.argv[1:]
+    if args[:1] == ["--redraw"]:
+        for folder in map(lambda f: Path(f).resolve(), args[1:]):
+            redraw(folder)
+        sys.exit(0)
     if args == ["--check"]:
         sys.exit(not check())
     if args[:1] == ["--guide"]:                     # only the page about running it, without running it again

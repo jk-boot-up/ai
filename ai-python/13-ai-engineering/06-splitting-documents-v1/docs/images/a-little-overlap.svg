@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 180" width="438" height="180" role="img"><rect width="438" height="180" rx="12" fill="#0f172a"/><text x="84" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">piece</text>
-<rect x="95" y="25" width="78" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="134" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">one</text>
-<rect x="175" y="25" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="214" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text>
-<rect x="255" y="25" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="335" y="25" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="84" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">next piece</text>
-<rect x="95" y="69" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="175" y="69" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="214" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text>
-<rect x="255" y="69" width="78" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="294" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">two</text>
-<rect x="335" y="69" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="374" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text>
-<text x="84" y="134" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the one after</text>
-<rect x="95" y="113" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="175" y="113" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="255" y="113" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="335" y="113" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="374" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 509 180" width="509" height="180" role="img"><rect width="509" height="180" rx="12" fill="#0f172a"/><text x="155.6" y="46" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">piece</text>
+<rect x="166.6" y="25" width="78" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="205.6" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">one</text>
+<rect x="246.6" y="25" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="285.6" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text>
+<rect x="326.6" y="25" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="406.6" y="25" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="155.6" y="90" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">next piece</text>
+<rect x="166.6" y="69" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="246.6" y="69" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="285.6" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text>
+<rect x="326.6" y="69" width="78" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="365.6" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">two</text>
+<rect x="406.6" y="69" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="445.6" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text>
+<text x="155.6" y="134" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">the one after</text>
+<rect x="166.6" y="113" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="246.6" y="113" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="326.6" y="113" width="78" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="406.6" y="113" width="78" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="445.6" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">both</text></svg>

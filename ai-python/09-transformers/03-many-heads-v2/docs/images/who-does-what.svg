@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 254" width="442" height="254" role="img"><rect width="442" height="254" rx="12" fill="#0f172a"/><text x="148" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">same colour</text>
-<text x="256" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">card before</text>
-<text x="364" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">beginning</text>
-<text x="84" y="76" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader A</text>
-<rect x="95" y="55" width="106" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="148" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">99%</text>
-<rect x="203" y="55" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="311" y="55" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="84" y="120" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader B</text>
-<rect x="95" y="99" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="203" y="99" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="311" y="99" width="106" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="364" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">100%</text>
-<text x="84" y="164" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader C</text>
-<rect x="95" y="143" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="203" y="143" width="106" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="256" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">97%</text>
-<rect x="311" y="143" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="84" y="208" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader D</text>
-<rect x="95" y="187" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="203" y="187" width="106" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<rect x="311" y="187" width="106" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="364" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">100%</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 483 254" width="483" height="254" role="img"><rect width="483" height="254" rx="12" fill="#0f172a"/><text x="176.2" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">same colour</text>
+<text x="289.4" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">card before</text>
+<text x="402.6" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">beginning</text>
+<text x="109.6" y="76" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader A</text>
+<rect x="120.6" y="55" width="111.2" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="176.2" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">99%</text>
+<rect x="233.8" y="55" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="347" y="55" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="109.6" y="120" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader B</text>
+<rect x="120.6" y="99" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="233.8" y="99" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="347" y="99" width="111.2" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="402.6" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">100%</text>
+<text x="109.6" y="164" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader C</text>
+<rect x="120.6" y="143" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="233.8" y="143" width="111.2" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="289.4" y="164" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">97%</text>
+<rect x="347" y="143" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="109.6" y="208" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">reader D</text>
+<rect x="120.6" y="187" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="233.8" y="187" width="111.2" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="347" y="187" width="111.2" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="402.6" y="208" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">100%</text></svg>

@@ -411,20 +411,24 @@ def draw_buckets(s, p, x0, y0):
 
 def draw_grid(s, p, x0, y0):
     rows = p["rows"]
-    cw, ch = p.get("cell_w", 64), p.get("cell_h", 44)
-    ox = x0 + (70 if p.get("row_labels") else 0)
+    size = p.get("text", 16)
+    longest = lambda values, k: max((len(str(v)) * k + 12 for v in values if len(str(v)) > 1), default=0)
+    ch = p.get("cell_h", 44)
+    cw = max(p.get("cell_w", 64), longest([v for row in rows for v in row if v is not None], size * .61), longest(p.get("col_labels", []), 9.2))
+    left = max(60, longest(p["row_labels"], 9.2)) if p.get("row_labels") else 0       # as wide as the longest label needs
+    ox = x0 + (left + 10 if left else 0)
     oy = y0 + (30 if p.get("col_labels") else 0)
     for j, lab in enumerate(p.get("col_labels", [])):
         s.text(ox + j * cw + cw / 2, y0 + 12, lab, size=15, colour=c("muted"))
     for i, row in enumerate(rows):
         if p.get("row_labels"):
-            s.text(x0 + 60, oy + i * ch + ch / 2, p["row_labels"][i], size=15, colour=c("muted"), anchor="end")
+            s.text(x0 + left, oy + i * ch + ch / 2, p["row_labels"][i], size=15, colour=c("muted"), anchor="end")
         for j, v in enumerate(row):
             mark = _mark(p, "%d,%d" % (i, j))
             empty = v in ("", None, 0) and p.get("sparse")
             s.rect(ox + j * cw + 1, oy + i * ch + 1, cw - 2, ch - 2, mark or ("dim" if empty else None), r=3)
             if v not in ("", None):
-                s.text(ox + j * cw + cw / 2, oy + i * ch + ch / 2, v, size=p.get("text", 16),
+                s.text(ox + j * cw + cw / 2, oy + i * ch + ch / 2, v, size=size,
                        colour=_style(mark)[2] if mark else (c("line") if empty else None))
     return (ox - x0) + len(rows[0]) * cw if rows else 100, (oy - y0) + len(rows) * ch
 
@@ -672,7 +676,8 @@ def draw_flow(s, p, x0, y0):
     """Boxes joined by arrows, from left to right or downwards: steps = [(text, mark, small text)]. back = a loop."""
     steps = [((i if isinstance(i, tuple) else (i,)) + (None, None))[:3] for i in p["steps"]]
     down = p.get("down", len(steps) > 5)
-    bw = p.get("box_w") or max(max(len(str(t)) * 10.5, len(str(u or "")) * 8) for t, _, u in steps) + 30
+    needs = max(max(len(str(t)) * 10.0, len(str(u or "")) * 8) for t, _, u in steps)
+    bw = max(p["box_w"], needs + 14) if p.get("box_w") else needs * 1.05 + 30
     bh, gap = 60 if any(u for _, _, u in steps) else 48, 36 if down else 44
     for i, (text, mark, small) in enumerate(steps):
         x, y = (x0, y0 + i * (bh + gap)) if down else (x0 + i * (bw + gap), y0)

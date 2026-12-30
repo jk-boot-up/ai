@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 571 168" width="571" height="168" role="img"><rect width="571" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="145" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="96.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">read the complaint</text>
-<rect x="213" y="24" width="145" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="285.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">write</text>
-<line x1="171" y1="48" x2="210" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="210,48 197,41.5 197,54.5" style="fill:#94a3b8"/>
-<rect x="402" y="24" width="145" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="474.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">test</text>
-<line x1="360" y1="48" x2="399" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="399,48 386,41.5 386,54.5" style="fill:#94a3b8"/>
-<path d="M 474.5 72 v 40 H 96.5 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
-<polygon points="96.5,74 90,87 103,87" style="fill:#fbbf24"/>
-<text x="285.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">until all tests pass</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 718 168" width="718" height="168" role="img"><rect width="718" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="194" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="121" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">read the complaint</text>
+<rect x="262" y="24" width="194" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="359" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">write</text>
+<line x1="220" y1="48" x2="259" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="259,48 246,41.5 246,54.5" style="fill:#94a3b8"/>
+<rect x="500" y="24" width="194" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="597" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">test</text>
+<line x1="458" y1="48" x2="497" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="497,48 484,41.5 484,54.5" style="fill:#94a3b8"/>
+<path d="M 597 72 v 40 H 121 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="121,74 114.5,87 127.5,87" style="fill:#fbbf24"/>
+<text x="359" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">until all tests pass</text></svg>

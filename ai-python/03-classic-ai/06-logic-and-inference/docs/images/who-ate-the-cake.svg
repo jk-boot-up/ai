@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 96" width="740" height="96" role="img"><rect width="740" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="140" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="94" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">window closed</text>
-<rect x="208" y="24" width="140" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="278" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">dog in the garden</text>
-<line x1="166" y1="48" x2="205" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="205,48 192,41.5 192,54.5" style="fill:#94a3b8"/>
-<rect x="392" y="24" width="140" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="462" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">crumbs on the sofa</text>
-<line x1="350" y1="48" x2="389" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="389,48 376,41.5 376,54.5" style="fill:#94a3b8"/>
-<rect x="576" y="24" width="140" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
-<text x="646" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">chocolate on the sleeve</text>
-<line x1="534" y1="48" x2="573" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="573,48 560,41.5 560,54.5" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1156 96" width="1156" height="96" role="img"><rect width="1156" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="244" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="146" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">window closed</text>
+<rect x="312" y="24" width="244" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="434" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">dog in the garden</text>
+<line x1="270" y1="48" x2="309" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="309,48 296,41.5 296,54.5" style="fill:#94a3b8"/>
+<rect x="600" y="24" width="244" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="722" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">crumbs on the sofa</text>
+<line x1="558" y1="48" x2="597" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="597,48 584,41.5 584,54.5" style="fill:#94a3b8"/>
+<rect x="888" y="24" width="244" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="1010" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">chocolate on the sleeve</text>
+<line x1="846" y1="48" x2="885" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="885,48 872,41.5 872,54.5" style="fill:#94a3b8"/></svg>

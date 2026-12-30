@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 516" width="148" height="516" role="img"><rect width="148" height="516" rx="12" fill="#0f172a"/><rect x="24" y="24" width="100" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="74" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">open</text>
-<rect x="24" y="108" width="100" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="74" y="132" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">wash</text>
-<line x1="74" y1="74" x2="74" y2="105" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="74,105 80.5,92 67.5,92" style="fill:#94a3b8"/>
-<rect x="24" y="192" width="100" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
-<text x="74" y="216" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">dry</text>
-<line x1="74" y1="158" x2="74" y2="189" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="74,189 80.5,176 67.5,176" style="fill:#94a3b8"/>
-<rect x="24" y="276" width="100" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="74" y="300" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">pack shirt</text>
-<line x1="74" y1="242" x2="74" y2="273" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="74,273 80.5,260 67.5,260" style="fill:#94a3b8"/>
-<rect x="24" y="360" width="100" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
-<text x="74" y="384" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">pack book</text>
-<line x1="74" y1="326" x2="74" y2="357" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="74,357 80.5,344 67.5,344" style="fill:#94a3b8"/>
-<rect x="24" y="444" width="100" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="74" y="468" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">close</text>
-<line x1="74" y1="410" x2="74" y2="441" style="stroke:#94a3b8;stroke-width:2.5"/>
-<polygon points="74,441 80.5,428 67.5,428" style="fill:#94a3b8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 516" width="162" height="516" role="img"><rect width="162" height="516" rx="12" fill="#0f172a"/><rect x="24" y="24" width="114" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="81" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">open</text>
+<rect x="24" y="108" width="114" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="81" y="132" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">wash</text>
+<line x1="81" y1="74" x2="81" y2="105" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="81,105 87.5,92 74.5,92" style="fill:#94a3b8"/>
+<rect x="24" y="192" width="114" height="48" rx="9" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="81" y="216" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#e2e8f0">dry</text>
+<line x1="81" y1="158" x2="81" y2="189" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="81,189 87.5,176 74.5,176" style="fill:#94a3b8"/>
+<rect x="24" y="276" width="114" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="81" y="300" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">pack shirt</text>
+<line x1="81" y1="242" x2="81" y2="273" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="81,273 87.5,260 74.5,260" style="fill:#94a3b8"/>
+<rect x="24" y="360" width="114" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="81" y="384" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">pack book</text>
+<line x1="81" y1="326" x2="81" y2="357" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="81,357 87.5,344 74.5,344" style="fill:#94a3b8"/>
+<rect x="24" y="444" width="114" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="81" y="468" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">close</text>
+<line x1="81" y1="410" x2="81" y2="441" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="81,441 87.5,428 74.5,428" style="fill:#94a3b8"/></svg>

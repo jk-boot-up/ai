@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 234" width="228" height="234" role="img"><rect width="228" height="234" rx="12" fill="#0f172a"/><text x="149" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">attempts</text>
-<text x="84" y="67" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">largest</text>
-<rect x="95" y="55" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="149" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1</text>
-<text x="84" y="93" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">leap year</text>
-<rect x="95" y="81" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="149" y="93" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1</text>
-<text x="84" y="119" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price</text>
-<rect x="95" y="107" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="149" y="119" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1</text>
-<text x="84" y="145" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">list</text>
-<rect x="95" y="133" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
-<text x="149" y="145" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">2</text>
-<text x="84" y="171" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">clock</text>
-<rect x="95" y="159" width="108" height="24" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="149" y="171" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">stuck</text>
-<text x="84" y="197" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">initials</text>
-<rect x="95" y="185" width="108" height="24" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
-<text x="149" y="197" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">stuck</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 234" width="262" height="234" role="img"><rect width="262" height="234" rx="12" fill="#0f172a"/><text x="183.8" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">attempts</text>
+<text x="118.8" y="67" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">largest</text>
+<rect x="129.8" y="55" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="183.8" y="67" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1</text>
+<text x="118.8" y="93" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">leap year</text>
+<rect x="129.8" y="81" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="183.8" y="93" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1</text>
+<text x="118.8" y="119" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">price</text>
+<rect x="129.8" y="107" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="183.8" y="119" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">1</text>
+<text x="118.8" y="145" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">list</text>
+<rect x="129.8" y="133" width="108" height="24" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="183.8" y="145" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">2</text>
+<text x="118.8" y="171" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">clock</text>
+<rect x="129.8" y="159" width="108" height="24" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="183.8" y="171" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">stuck</text>
+<text x="118.8" y="197" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">initials</text>
+<rect x="129.8" y="185" width="108" height="24" rx="3" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="183.8" y="197" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#f87171">stuck</text></svg>
