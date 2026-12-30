@@ -1,0 +1,26 @@
+Finished tests
+  a quiet week: age 0.04, price 0.02, colour 0.02; alarm: none
+  younger customers: age 0.32, price 0.04, colour 0.01; alarm: age
+  red is in fashion: age 0.05, price 0.05, colour 0.21; alarm: colour
+
+Tiny, but no accident
+  60,000 orders, and people are five months older: distance 0.015, by chance in 0.0002% of all cases
+  alarm: none, because it is too small to matter
+
+What no column shows
+  old and dear no longer go together: age 0.03, price 0.03, colour 0.01; alarm: none
+  age and price go together, before: 0.77
+  age and price go together, now: -0.04
+
+A detective
+  a quiet week: tells old from new in 48%
+  younger customers: tells old from new in 72%
+  red is in fashion: tells old from new in 56%
+  old and dear no longer go together: tells old from new in 66%
+
+A report for everybody
+  a quiet week: all quiet
+  younger customers: have a look
+  red is in fashion: have a look
+  old and dear no longer go together: have a look
+  a page for the browser, with a table of 4 weeks
