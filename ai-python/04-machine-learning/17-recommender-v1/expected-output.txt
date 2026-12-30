@@ -1,0 +1,30 @@
+Five friends, six films
+            Star Dust    Moon Base  Robot Heart   Paris Love  The Wedding        Tears
+  Anna              5            ?            4            1            ?            2
+  Ben               5            5            4            1            1            ?
+  Clara             1            ?            2            5            5            4
+  David             4            5            ?            2            1            1
+  Eva               ?            1            1            4            5            5
+
+Who has the same taste as Anna
+  Ben    +0.99
+  Clara  -0.97
+  David  +0.85
+  Eva    -0.77
+
+What Anna has not seen
+  Moon Base    everybody's average 3.7, for Anna 5.0
+  The Wedding  everybody's average 3.0, for Anna 1.2
+
+A whole cinema
+  300 people, 60 films, 25% of the stars are known
+  the average of all       wrong by 0.83 stars
+  the average of the film  wrong by 0.79 stars
+  hidden tastes            wrong by 0.38 stars
+
+How many hidden tastes
+   0: known stars 0.73, hidden ones 0.79
+   1: known stars 0.49, hidden ones 0.59
+   2: known stars 0.29, hidden ones 0.38
+   5: known stars 0.24, hidden ones 0.42
+  10: known stars 0.18, hidden ones 0.44
