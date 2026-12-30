@@ -1,0 +1,26 @@
+A boat on the river
+  a boat that knows nothing is at the landing stage for 1.9 of 20 moments
+
+The pay comes late
+  paid       0 0 0 1 1
+  to come    1.39 1.54 1.71 1.90 1.00
+
+It learns
+  round  1:  1.5 moments at the stage, undecided 1.09
+  round 10:  7.2 moments at the stage, undecided 0.80
+  round 30: 14.3 moments at the stage, undecided 0.02
+  round 60: 14.3 moments at the stage, undecided 0.00
+
+Its habit
+  place         0    1    2    3    4    5    6    7    8    9   10
+  left         0%   0%   0%   0%   0%   0% 100% 100% 100% 100%  97%
+  stay         1%   1%   0%   0%   0% 100%   0%   0%   0%   0%   0%
+  right       99%  99% 100% 100% 100%   0%   0%   0%   0%   0%   2%
+
+Stay curious
+  bonus 0.0 : 14.5 moments at the end
+  bonus 0.01: 14.5 moments at the end
+  bonus 1.0 : 4.5 moments at the end
+
+The pole, once more
+  round 1: 20, round 10: 134, round 20: 200, round 30: 200
