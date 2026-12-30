@@ -1,0 +1,29 @@
+Three kinds of stories
+  one day tom went to the forest . in the forest he met a frog . the frog croaked loudly . he sang a song and the frog went home with tom .
+  tom was tired . he yawned all day . then a duck came along and quacked . tom gave the duck a song and he was not tired any more .
+
+The building plan
+  71 words, 2 bricks, 107,200 weights; a large model has more than a million times as many
+
+It learns
+  after  60 steps: surprise 0.45, 0 of 100 stories without a mistake
+  after 700 steps: surprise 0.19, 89 of 100 stories without a mistake
+
+It writes
+  one day ida went to the park . in the park she met a dog . the dog barked loudly . she read a book and the dog went home with ida .
+  a duck lived in the field . it quacked every night . lea could not sleep . she brought the duck a cake . from then on the duck never quacked again .
+  ida was happy . she laughed all day . then a duck came along and quacked . ida gave the duck a letter and she was not happy any more .
+
+What a strict teacher finds
+  400 stories, 378 without a mistake, 91 were not in the book
+  2 times: nobody can do that with it
+  3 times: she and he are mixed up
+  2 times: the mood does not fit
+  12 times: the people or the animals change
+  2 times: the place changes
+  4 times: the wrong sound
+
+It remembers
+  mia was sad . ... she 100%
+  tom was sad . ... he 100%
+  one day lea went to the park . in the park she met a frog . the frog ... croaked 100%
