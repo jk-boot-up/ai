@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **190 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **191 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -265,7 +265,7 @@ What an AI programmer does every day.
 | 02-prompts | The same question, asked badly and well | with the usual library | planned |
 | 03-structured-answers | An invoice turned into clean data | with the usual library | planned |
 | [04-embedding-search-v1](13-ai-engineering/04-embedding-search-v1/README.md) | Finding a recipe by meaning | by hand | [story](13-ai-engineering/04-embedding-search-v1/docs/explained.md) · [animation](13-ai-engineering/04-embedding-search-v1/docs/animation.html) |
-| 04-embedding-search-v2 | Finding a recipe by meaning | with the usual library | planned |
+| [04-embedding-search-v2](13-ai-engineering/04-embedding-search-v2/README.md) | Finding a recipe by meaning | with the usual library | [story](13-ai-engineering/04-embedding-search-v2/docs/explained.md) · [animation](13-ai-engineering/04-embedding-search-v2/docs/animation.html) · needs a bigger machine |
 | [05-vector-index-v1](13-ai-engineering/05-vector-index-v1/README.md) | Finding it among a million, without looking at all | by hand | [story](13-ai-engineering/05-vector-index-v1/docs/explained.md) · [animation](13-ai-engineering/05-vector-index-v1/docs/animation.html) · needs a bigger machine |
 | [05-vector-index-v2](13-ai-engineering/05-vector-index-v2/README.md) | Finding it among a million, without looking at all | with the usual library | [story](13-ai-engineering/05-vector-index-v2/docs/explained.md) · [animation](13-ai-engineering/05-vector-index-v2/docs/animation.html) · needs a bigger machine |
 | [06-splitting-documents-v1](13-ai-engineering/06-splitting-documents-v1/README.md) | Cutting a manual into pieces that make sense | by hand | [story](13-ai-engineering/06-splitting-documents-v1/docs/explained.md) · [animation](13-ai-engineering/06-splitting-documents-v1/docs/animation.html) |

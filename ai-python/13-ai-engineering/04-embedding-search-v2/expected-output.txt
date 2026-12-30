@@ -1,0 +1,32 @@
+A finished map
+  12 recipes, each with 384 numbers, 1,536 bytes for one of them
+
+Words in a sentence
+  bank of a river, and the water's edge: 0.36
+  bank of a river, and the bank with money: 0.27
+
+Hungry people
+  I have a cold and want something that warms me up
+    scrambled eggs 0.40, lemonade 0.40, peppermint tea 0.39
+  I like it really spicy
+    fish curry 0.35, peppermint tea 0.35, tomato salad 0.32
+  what can I eat right after getting up
+    fish curry 0.40, lemonade 0.39, oat porridge 0.33
+
+How often is it right
+  something fitting among the first 1: 7 of 12
+  something fitting among the first 3: 12 of 12
+    I have a cold and want something that warms me up: scrambled eggs
+    a sweet surprise for a birthday party: lemonade
+    what can I eat right after getting up: fish curry
+    my stomach hurts, what should I drink: lemonade
+    a dish for vegans with lots of protein: fish curry
+
+The small word again
+  a cake with chocolate     -> chocolate cake 0.75, scrambled eggs 0.28
+  a cake without chocolate  -> chocolate cake 0.66, scrambled eggs 0.30
+  how alike are these two questions: 0.88
+
+Far away from everything
+  a dessert with fruit      -> apple tart, 0.51
+  how do I change a tyre    -> oat porridge, 0.14
