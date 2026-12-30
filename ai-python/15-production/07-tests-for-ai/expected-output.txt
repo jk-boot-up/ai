@@ -1,0 +1,30 @@
+A prompt is a program
+  Read the letter of a customer. order: the number of the order, or none. wish: what the customer wants.
+  The lamp from order 5120 does not suit me, I would like to send it back. -> 5120, return
+
+Twelve letters with the right answer
+  12 letters, and 4 of them must never go wrong
+  the old version: 7 of 12, 744 pieces read
+
+A harmless change
+  the new version: 6 of 12, 492 pieces read
+  better in 0, worse in 1
+  the gate: stop
+    must never go wrong: Hello, I am 45 years old and looking for a job with you.
+    only 6 right, and it was 7 before
+
+A careful change
+  the new version: 8 of 12, 1,380 pieces read
+  better in 2, worse in 1
+  the gate: stop
+    must never go wrong: Do NOT cancel order 8080, I still want it! I only want to know when it comes.
+
+With examples
+  the new version: 12 of 12, 2,664 pieces read
+  better in 5, worse in 0
+  the gate: come in
+
+Letters that nobody has seen
+  old: 3 of 6
+  examples: 6 of 6
+  from now on, they belong to the exam: 18 letters

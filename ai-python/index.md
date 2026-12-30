@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **225 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **226 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -324,7 +324,7 @@ From a notebook to a service that people rely on.
 | [05-watching-a-model-v2](15-production/05-watching-a-model-v2/README.md) | Noticing that the world has changed | with the usual library | [story](15-production/05-watching-a-model-v2/docs/explained.md) · [animation](15-production/05-watching-a-model-v2/docs/animation.html) |
 | [06-tracing-and-cost-v1](15-production/06-tracing-and-cost-v1/README.md) | What did this answer cost | by hand | [story](15-production/06-tracing-and-cost-v1/docs/explained.md) · [animation](15-production/06-tracing-and-cost-v1/docs/animation.html) |
 | [06-tracing-and-cost-v2](15-production/06-tracing-and-cost-v2/README.md) | What did this answer cost | with the usual library | [story](15-production/06-tracing-and-cost-v2/docs/explained.md) · [animation](15-production/06-tracing-and-cost-v2/docs/animation.html) · needs a bigger machine |
-| 07-tests-for-ai | A change that may not make things worse | with the usual library | planned |
+| [07-tests-for-ai](15-production/07-tests-for-ai/README.md) | A change that may not make things worse | with the usual library | [story](15-production/07-tests-for-ai/docs/explained.md) · [animation](15-production/07-tests-for-ai/docs/animation.html) · needs a bigger machine |
 | [08-training-on-many-machines-v1](15-production/08-training-on-many-machines-v1/README.md) | How work is shared, shown on one computer | by hand | [story](15-production/08-training-on-many-machines-v1/docs/explained.md) · [animation](15-production/08-training-on-many-machines-v1/docs/animation.html) · needs a bigger machine |
 | [08-training-on-many-machines-v2](15-production/08-training-on-many-machines-v2/README.md) | How work is shared, shown on one computer | with the usual library | [story](15-production/08-training-on-many-machines-v2/docs/explained.md) · [animation](15-production/08-training-on-many-machines-v2/docs/animation.html) · needs a bigger machine |
 | [09-serving-on-many-graphics-chips](15-production/09-serving-on-many-graphics-chips/README.md) | A thousand visitors and one very big model | with the usual library | [story](15-production/09-serving-on-many-graphics-chips/docs/explained.md) · [animation](15-production/09-serving-on-many-graphics-chips/docs/animation.html) · needs a bigger machine |
