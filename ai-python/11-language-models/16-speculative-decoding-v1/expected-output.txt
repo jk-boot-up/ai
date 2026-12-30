@@ -1,0 +1,30 @@
+The master alone
+  the old man sea went and was happy and the bird was and the boat was old . the bird sang . ...
+  40 words, and 40 calls of the master
+
+Who thinks what comes next
+  the old man went  master  41%, helper  15%
+  the old man had   master  39%, helper   4%
+  the old man was   master   2%, helper   9%
+  the old man gave  master   1%, helper   4%
+  in common: 39%
+
+Together
+  the old man went to the sea boat went man the sea was red . a bird sat on the was calm ...
+  400 words, 150 calls of the master, 2.7 words for each call; 251 guesses counted
+
+Is it still the same
+  went  master 41.5%, together 41.6%
+  had   master 38.8%, together 38.7%
+  was   master 2.1%, together 2.1%
+  gave  master 1.1%, together 0.9%
+
+How far ahead
+   1 words ahead: 371 calls of the master,   371 of the helper; if he costs a tenth, that is 68% of the work
+   2 words ahead: 284 calls of the master,   568 of the helper; if he costs a tenth, that is 57% of the work
+   4 words ahead: 208 calls of the master,   832 of the helper; if he costs a tenth, that is 49% of the work
+   8 words ahead: 177 calls of the master, 1,416 of the helper; if he costs a tenth, that is 53% of the work
+  16 words ahead: 162 calls of the master, 2,592 of the helper; if he costs a tenth, that is 70% of the work
+
+A bad helper
+  somebody who only knows which words are frequent: 290 calls for 600 words
