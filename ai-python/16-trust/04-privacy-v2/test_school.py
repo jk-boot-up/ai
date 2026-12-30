@@ -4,6 +4,8 @@ import pytest
 import torch
 from school import learn, learn_privately, people, right, spy
 
+pytestmark = pytest.mark.filterwarnings("ignore:Secure RNG", "ignore:Full backward hook")      # here, everything has to be repeatable
+
 
 @pytest.fixture(scope="module")
 def p():

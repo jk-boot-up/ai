@@ -19,7 +19,7 @@ A library helps. While the network is learning, it looks at each person separate
 ./test.sh    # the tests, which also check what the demo prints
 ```
 
-The demo took about 16 seconds and about 400 MB of memory on a computer with 8 GB.
+The demo took about 11 seconds and about 450 MB of memory on a computer with 8 GB.
 
 ## New words
 
@@ -39,7 +39,7 @@ The demo took about 16 seconds and about 400 MB of memory on a computer with 8 G
 | Space for a handful of b people | O(w) | O(b · w), each has their own pull | O(b · w) |
 | What can leak out after r rounds | less with more people | grows with the root of r | grows with r |
 
-The measure says what the very best spy could find out in the worst case. Our simple spy finds out much less. The protection has to hold against spies who are not born yet, too.
+The measure says what the very best spy could find out in the worst case. Our simple spy finds out much less. The protection has to hold against spies who are not born yet, too. For real data, also switch on the secure random numbers of the library (secure_mode): ours can be repeated, so that everybody sees the same result.
 
 ## The code
 
