@@ -1,0 +1,28 @@
+Through the narrow door
+  1,400 digits; each has 64 numbers, and only 8 fit through the door
+  a point is off by 0.61 before the training, and by 0.14 after it; the error fell from 0.131 to 0.018
+
+In front and behind
+      oo####             ::OOOO::
+      oo..oooo         ..OO::ooOO
+          ::oo               ooOO
+        oo##               oo##::
+        ooOO##           ..oooo::
+    ..      ##..         ..    ::..
+    ooOO::  OO..         oo    OO::
+      ::####oo           ooOO##OO..
+  the code in between: [0.7, -0.5, -0.4, -0.4, 0.1, -0.9, 0.4, -0.2]
+
+How wide is the door
+   0 numbers: off by 0.271 (always the average digit)
+   2 numbers: off by 0.217
+   8 numbers: off by 0.144
+  32 numbers: off by 0.055
+
+The code knows more than the points
+  the digit with the most similar code is the same one in 96% of the cases, with 8 numbers in place of 64
+
+Something is wrong here
+  digits                          off by 0.14
+  digits, tilted onto their side  off by 0.50
+  pure noise                      off by 0.51
