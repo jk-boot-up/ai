@@ -1,0 +1,30 @@
+Trays with colours
+  30 letters are already sorted, and 20 new ones have come
+  Two boxes were sent, only one came. -> blue
+  asked without any help: 3 of 20 right
+
+Write down the rules
+  blue for delivery, red for bills and payments, green for returns and exchanges, yellow for questions about a product, white for jobs and applications
+  right: 9 of 20
+
+Look up similar letters
+  I want a different size instead.
+    similar: The shoes are too small, I will send them back. -> green
+    similar: The colour does not suit me, can I exchange it? -> green
+  right: 10 of 20
+
+Train a small layer
+  1,925 numbers are learned from 30 letters
+  right: 19 of 20
+
+The colours are exchanged
+  rules rewritten:      8 of 20
+  examples relabelled:  10 of 20
+  the old layer:        11 of 20
+  trained again:        19 of 20
+
+Compare all three
+  way             right   read for each letter
+  rules               9                     70
+  similar letters    10                    141
+  trained layer      19                      7

@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **201 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **202 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -280,7 +280,7 @@ What an AI programmer does every day.
 | [11-evaluation-v2](13-ai-engineering/11-evaluation-v2/README.md) | Knowing whether a change made it better | with the usual library | [story](13-ai-engineering/11-evaluation-v2/docs/explained.md) · [animation](13-ai-engineering/11-evaluation-v2/docs/animation.html) · needs a bigger machine |
 | [12-saving-calls-v1](13-ai-engineering/12-saving-calls-v1/README.md) | Not paying twice for the same question | by hand | [story](13-ai-engineering/12-saving-calls-v1/docs/explained.md) · [animation](13-ai-engineering/12-saving-calls-v1/docs/animation.html) |
 | [12-saving-calls-v2](13-ai-engineering/12-saving-calls-v2/README.md) | Not paying twice for the same question | with the usual library | [story](13-ai-engineering/12-saving-calls-v2/docs/explained.md) · [animation](13-ai-engineering/12-saving-calls-v2/docs/animation.html) · needs a bigger machine |
-| 13-fine-tune-or-retrieve | The same task, solved three ways and compared | with the usual library | planned |
+| [13-fine-tune-or-retrieve](13-ai-engineering/13-fine-tune-or-retrieve/README.md) | The same task, solved three ways and compared | with the usual library | [story](13-ai-engineering/13-fine-tune-or-retrieve/docs/explained.md) · [animation](13-ai-engineering/13-fine-tune-or-retrieve/docs/animation.html) · needs a bigger machine |
 
 ## 14. Agents
 
