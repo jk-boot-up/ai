@@ -1,0 +1,23 @@
+Two ready-made searches
+  by words:   wishes 0 of 8, numbers 4 of 4
+  by meaning: wishes 5 of 8, numbers 0 of 4
+
+Join the lists
+  together:   wishes 3 of 8, numbers 4 of 4
+
+The waiter takes a second look
+  the guest says: a dessert without chocolate
+  the shortlist: chocolate cake, lemonade, apple tart, fish curry
+  the waiter chooses: lemonade
+  careful:    wishes 5 of 8, numbers 4 of 4
+
+How long is the shortlist
+  1 dishes: wishes 3 of 8, numbers 4 of 4
+  2 dishes: wishes 6 of 8, numbers 4 of 4
+  4 dishes: wishes 5 of 8, numbers 4 of 4
+  8 dishes: wishes 5 of 8, numbers 4 of 4
+
+Where it is still wrong
+  I have a cold and want something hot: lemonade, on the shortlist: scrambled eggs, peppermint tea, fish curry, lemonade
+  a sweet surprise for a birthday party: lemonade, on the shortlist: lemonade, chocolate cake, apple tart, scrambled eggs
+  a dessert without chocolate: lemonade, on the shortlist: chocolate cake, lemonade, apple tart, fish curry
