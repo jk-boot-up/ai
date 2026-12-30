@@ -1,0 +1,26 @@
+How long is a book
+  a letter      300 words:        45,150 looks,         0 MB for the table of shares
+  a report   10,000 words:    50,005,000 looks,       200 MB for the table of shares
+  a novel   120,000 words: 7,200,060,000 looks,    28,800 MB for the table of shares
+
+In portions
+  portions of 500: the same result True, the table has 1,000,000 places in place of 4,000,000
+  portions of  50: the same result True, the table has   100,000 places in place of 4,000,000
+
+Only the neighbours
+  the last 100 words: 195,050 looks in place of 2,001,000; the needle gets 0% of the attention, with everything 95%
+  the last 400 words: 720,200 looks in place of 2,001,000; the needle gets 0% of the attention, with everything 95%
+
+Hand it on
+   1 floor  with windows of 100: news travels    99 words far (calculated: 99)
+   4 floors with windows of 100: news travels   396 words far (calculated: 396)
+  12 floors with windows of 100: news travels 1,188 words far (calculated: 1,188)
+
+A notice board
+   0 places on the board: 195,050 looks, the needle at the very beginning gets 0%
+  10 places on the board: 214,005 looks, the needle at the very beginning gets 100%
+
+The larger the haystack
+    100 words: the needle gets 99%
+  1,000 words: the needle gets 99%
+  8,000 words: the needle gets 61%

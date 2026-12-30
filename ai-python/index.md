@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **143 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **150 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -221,15 +221,15 @@ How a big model is made, from raw text to one that reasons.
 | [03-scaling-laws-v2](11-language-models/03-scaling-laws-v2/README.md) | Bigger model or more text | with the usual library | [story](11-language-models/03-scaling-laws-v2/docs/explained.md) · [animation](11-language-models/03-scaling-laws-v2/docs/animation.html) · needs a bigger machine |
 | [04-mixture-of-experts-v1](11-language-models/04-mixture-of-experts-v1/README.md) | Only the right specialists answer | by hand | [story](11-language-models/04-mixture-of-experts-v1/docs/explained.md) · [animation](11-language-models/04-mixture-of-experts-v1/docs/animation.html) |
 | [04-mixture-of-experts-v2](11-language-models/04-mixture-of-experts-v2/README.md) | Only the right specialists answer | with the usual library | [story](11-language-models/04-mixture-of-experts-v2/docs/explained.md) · [animation](11-language-models/04-mixture-of-experts-v2/docs/animation.html) · needs a bigger machine |
-| 05-long-texts-v1 | Reading a whole book at once | by hand | planned |
-| 05-long-texts-v2 | Reading a whole book at once | with the usual library | planned |
-| 06-state-space-models-v1 | A reader that needs no looking back | by hand | planned |
-| 06-state-space-models-v2 | A reader that needs no looking back | with the usual library | planned |
+| [05-long-texts-v1](11-language-models/05-long-texts-v1/README.md) | Reading a whole book at once | by hand | [story](11-language-models/05-long-texts-v1/docs/explained.md) · [animation](11-language-models/05-long-texts-v1/docs/animation.html) |
+| [05-long-texts-v2](11-language-models/05-long-texts-v2/README.md) | Reading a whole book at once | with the usual library | [story](11-language-models/05-long-texts-v2/docs/explained.md) · [animation](11-language-models/05-long-texts-v2/docs/animation.html) · needs a bigger machine |
+| [06-state-space-models-v1](11-language-models/06-state-space-models-v1/README.md) | A reader that needs no looking back | by hand | [story](11-language-models/06-state-space-models-v1/docs/explained.md) · [animation](11-language-models/06-state-space-models-v1/docs/animation.html) |
+| [06-state-space-models-v2](11-language-models/06-state-space-models-v2/README.md) | A reader that needs no looking back | with the usual library | [story](11-language-models/06-state-space-models-v2/docs/explained.md) · [animation](11-language-models/06-state-space-models-v2/docs/animation.html) |
 | 07-running-an-open-model | A real model on this computer, without the internet | with the usual library | planned |
 | 08-running-a-very-big-model | The same questions for a model that fills several graphics chips | with the usual library | planned |
-| 09-instruction-tuning | From finishing sentences to answering questions | with the usual library | planned |
-| 10-low-rank-adaptation-v1 | A small add-on instead of a new model | by hand | planned |
-| 10-low-rank-adaptation-v2 | A small add-on instead of a new model | with the usual library | planned |
+| [09-instruction-tuning](11-language-models/09-instruction-tuning/README.md) | From finishing sentences to answering questions | with the usual library | [story](11-language-models/09-instruction-tuning/docs/explained.md) · [animation](11-language-models/09-instruction-tuning/docs/animation.html) · needs a bigger machine |
+| [10-low-rank-adaptation-v1](11-language-models/10-low-rank-adaptation-v1/README.md) | A small add-on instead of a new model | by hand | [story](11-language-models/10-low-rank-adaptation-v1/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v1/docs/animation.html) |
+| [10-low-rank-adaptation-v2](11-language-models/10-low-rank-adaptation-v2/README.md) | A small add-on instead of a new model | with the usual library | [story](11-language-models/10-low-rank-adaptation-v2/docs/explained.md) · [animation](11-language-models/10-low-rank-adaptation-v2/docs/animation.html) · needs a bigger machine |
 | 11-learning-from-preferences | Which of two answers do people like better | with the usual library | planned |
 | 12-direct-preference-training-v1 | The same without a separate judge | by hand | planned |
 | 12-direct-preference-training-v2 | The same without a separate judge | with the usual library | planned |
