@@ -1,0 +1,28 @@
+Count what comes next
+  36 messages, 54 different words
+  after "the": bus 5, station 3, cinema 3, train 1, pizza 1
+
+The words above the keyboard
+   ...             i 27%, see 11%, we 11%
+  i am ...         at 28%, on 28%, late 14%
+  see you ...      at 33%, tomorrow 17%, soon 16%
+  do you want ...  to 95%, you 0%, the 0%
+
+Never seen before
+  "cinema" after "at the": counted 1 time, 22%
+  "pizza" after "at the": counted 0 times, but still 2.0%
+
+How long a memory
+  0 words back: wavers between 35.1 words on known messages, 31.0 on new ones
+  1 words back: wavers between  4.0 words on known messages,  4.9 on new ones
+  2 words back: wavers between  2.3 words on known messages,  4.1 on new ones
+  4 words back: wavers between  1.8 words on known messages,  5.0 on new ones
+
+The phone writes by itself
+  courage 0.3: i am at home / i am at the station / i am on my way home
+  courage 1.0: i am at home / i am late today / i will be home soon
+  courage 3.0: i be at i are and home we us to can on for / i am at cinema when way tomorrow tomorrow be go so tired us / i will are our the much be late am when when our for
+
+It does not understand
+  the bus is late so i am ... at
+  the bus is early so i am ... at
