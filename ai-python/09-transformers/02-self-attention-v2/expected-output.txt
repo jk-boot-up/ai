@@ -1,0 +1,23 @@
+Who is it
+  the ball does not fit into the bag because it is too small -> bag
+  into the box the bag does not fit because it is too small -> box
+  the box does not fit into the ring because it is too small -> ring
+
+It learns to look
+  before: 8% right; there are 13 places
+  after:  100% right; surprise 2.60 -> 0.000
+
+Where does it look
+  too large, look once: large (place 13) 80%, is (place 11) 20%
+  too large, look again: ring (place 2) 100%, fit (place 5) 0%
+  too small, look once: is (place 11) 100%, too (place 12) 0%
+  too small, look again: drawer (place 8) 100%, does (place 3) 0%
+
+One line in the library
+  the ready-made function gives the same: True
+
+The price
+      100 words:         10,000 looks,      0.02 MB for the shares with 16 bits each
+    1,000 words:      1,000,000 looks,      2.00 MB for the shares with 16 bits each
+   10,000 words:    100,000,000 looks,    200.00 MB for the shares with 16 bits each
+  100,000 words: 10,000,000,000 looks, 20,000.00 MB for the shares with 16 bits each
