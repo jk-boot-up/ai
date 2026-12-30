@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 432" width="692" height="432" role="img"><rect width="692" height="432" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="150" y1="325.429" x2="262" y2="257.429" style="stroke:#fbbf24;stroke-width:2"/>
+<line x1="262" y1="257.429" x2="362.8" y2="276.857" style="stroke:#fbbf24;stroke-width:2"/>
+<line x1="362.8" y1="276.857" x2="452.4" y2="199.143" style="stroke:#fbbf24;stroke-width:2"/>
+<line x1="452.4" y1="199.143" x2="564.4" y2="121.429" style="stroke:#fbbf24;stroke-width:2"/>
+<line x1="262" y1="257.429" x2="206" y2="150.571" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="452.4" y1="199.143" x2="351.6" y2="111.714" style="stroke:#94a3b8;stroke-width:2"/>
+<line x1="362.8" y1="276.857" x2="508.4" y2="315.714" style="stroke:#94a3b8;stroke-width:2"/>
+<circle cx="150" cy="325.429" r="6" style="fill:#38bdf8;stroke:#1e293b;stroke-width:1.5"/>
+<text x="161" y="315.429" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#38bdf8">start</text>
+<circle cx="262" cy="257.429" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="362.8" cy="276.857" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="452.4" cy="199.143" r="6" style="fill:#fbbf24;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="564.4" cy="121.429" r="6" style="fill:#34d399;stroke:#1e293b;stroke-width:1.5"/>
+<text x="575.4" y="111.429" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:#34d399">the goal</text>
+<circle cx="206" cy="150.571" r="6" style="fill:#94a3b8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="351.6" cy="111.714" r="6" style="fill:#94a3b8;stroke:#1e293b;stroke-width:1.5"/>
+<circle cx="508.4" cy="315.714" r="6" style="fill:#94a3b8;stroke:#1e293b;stroke-width:1.5"/></svg>

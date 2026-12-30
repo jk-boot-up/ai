@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector Index, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Vector Index</h1><p class="sub">Drawers, a net of paths, or only short notes? A finished library offers several kinds of shelves. Which one is the right one for you?</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "The honest shelf", "say": "You have built drawers with your own hands, and now you know how they work. For your real project, you go to the shop, and there are several shelves to choose from. We put the same sixty thousand places onto each of them, and ask the same two hundred questions. The first one is the honest shelf. It has no order at all, and it looks at everything. So it always finds all the true neighbours. It needs fifteen megabytes. This is our yardstick. Whoever wants to be quicker has to show how much they miss compared with it.", "caption": "the honest shelf is the yardstick", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 601 96\" width=\"601\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"101.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">the same places<\/text>\n<rect x=\"223\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"300.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">four shelves<\/text>\n<line x1=\"181\" y1=\"48\" x2=\"220\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"220,48 207,41.5 207,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"422\" y=\"24\" width=\"155\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"499.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">the same questions<\/text>\n<line x1=\"380\" y1=\"48\" x2=\"419\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"419,48 406,41.5 406,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["60,000 places with 64 numbers each", "look at all of them: 100% found, 15 MB"]}, {"title": "Drawers from the shop", "say": "The second shelf is an old friend. It has one hundred and twenty-eight drawers, and for each question, it opens the four nearest. That is only about three percent of all the places. Still, it finds ninety-five percent of the true neighbours. It hardly needs any more room than the honest one. In the library, all of this is three lines of program. But the knobs are the same as in our own version: how many drawers there are, and how many are opened. If you have not understood them, you will not be able to turn them. So it was worth building it ourselves.", "caption": "an old friend, now ready-made", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 164\" width=\"540\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">found<\/text>\n<text x=\"180\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">honest shelf<\/text>\n<rect x=\"190\" y=\"60\" width=\"270\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-38bdf8, #38bdf8);fill-opacity:.85\"/>\n<text x=\"469\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">100%<\/text>\n<text x=\"180\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">4 of 128 drawers<\/text>\n<rect x=\"190\" y=\"100\" width=\"256.5\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"455.5\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">95%<\/text><\/svg>", "printed": ["128 drawers, 4 of them opened: 95% found, 16 MB"]}, {"title": "A net of paths", "say": "The third shelf works in quite a different way. Imagine that you are looking for a house in a strange town. You ask somebody, and they say: I do not know it, but my friend over there lives closer to it. You go there, and ask again. With each step, you get nearer, until nobody knows anyone who is closer. In this net, each place knows a few neighbours. To avoid getting lost, the search keeps several candidates in mind. With sixteen, it finds ninety-seven percent, and with sixty-four, practically everything. In return, it has to store the paths, and needs twenty-four megabytes.", "caption": "my friend lives closer to it", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 692 432\" width=\"692\" height=\"432\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"94\" y=\"34\" width=\"560\" height=\"340\" rx=\"4\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"150\" y1=\"325.429\" x2=\"262\" y2=\"257.429\" style=\"stroke:var(--vk-fbbf24, #fbbf24);stroke-width:2\"/>\n<line x1=\"262\" y1=\"257.429\" x2=\"362.8\" y2=\"276.857\" style=\"stroke:var(--vk-fbbf24, #fbbf24);stroke-width:2\"/>\n<line x1=\"362.8\" y1=\"276.857\" x2=\"452.4\" y2=\"199.143\" style=\"stroke:var(--vk-fbbf24, #fbbf24);stroke-width:2\"/>\n<line x1=\"452.4\" y1=\"199.143\" x2=\"564.4\" y2=\"121.429\" style=\"stroke:var(--vk-fbbf24, #fbbf24);stroke-width:2\"/>\n<line x1=\"262\" y1=\"257.429\" x2=\"206\" y2=\"150.571\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2\"/>\n<line x1=\"452.4\" y1=\"199.143\" x2=\"351.6\" y2=\"111.714\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2\"/>\n<line x1=\"362.8\" y1=\"276.857\" x2=\"508.4\" y2=\"315.714\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2\"/>\n<circle cx=\"150\" cy=\"325.429\" r=\"6\" style=\"fill:var(--vk-38bdf8, #38bdf8);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<text x=\"161\" y=\"315.429\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">start<\/text>\n<circle cx=\"262\" cy=\"257.429\" r=\"6\" style=\"fill:var(--vk-fbbf24, #fbbf24);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<circle cx=\"362.8\" cy=\"276.857\" r=\"6\" style=\"fill:var(--vk-fbbf24, #fbbf24);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<circle cx=\"452.4\" cy=\"199.143\" r=\"6\" style=\"fill:var(--vk-fbbf24, #fbbf24);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<circle cx=\"564.4\" cy=\"121.429\" r=\"6\" style=\"fill:var(--vk-34d399, #34d399);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<text x=\"575.4\" y=\"111.429\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:15px;font-weight:400;fill:var(--vk-34d399, #34d399)\">the goal<\/text>\n<circle cx=\"206\" cy=\"150.571\" r=\"6\" style=\"fill:var(--vk-94a3b8, #94a3b8);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<circle cx=\"351.6\" cy=\"111.714\" r=\"6\" style=\"fill:var(--vk-94a3b8, #94a3b8);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/>\n<circle cx=\"508.4\" cy=\"315.714\" r=\"6\" style=\"fill:var(--vk-94a3b8, #94a3b8);stroke:var(--vk-1e293b, #1e293b);stroke-width:1.5\"/><\/svg>", "printed": ["keeps  16 candidates in mind: 97% found", "keeps  64 candidates in mind: 100% found", "keeps 256 candidates in mind: 100% found", "it needs 24 MB"]}, {"title": "Only short notes", "say": "The fourth shelf saves room. In place of the exact place, it only writes a short note. It is like saying, the house near the church, in place of the full address. Fifteen megabytes become two. But now, only forty-nine percent are found, because many houses are near the church. Is that useless? No, there is a trick. With the short notes, we fetch fifty candidates, which is more than we need. Then we look up the exact address of these fifty, and compare again. And now we have ninety-five percent. So a rough search and a second look belong together.", "caption": "near the church, and then the exact address", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 517 164\" width=\"517\" height=\"164\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">found<\/text>\n<text x=\"189.5\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-f87171, #f87171)\">short notes alone<\/text>\n<rect x=\"199.5\" y=\"60\" width=\"127.4\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-f87171, #f87171);fill-opacity:.85\"/>\n<text x=\"335.9\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">49%<\/text>\n<text x=\"189.5\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">and a second look<\/text>\n<rect x=\"199.5\" y=\"100\" width=\"247\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"455.5\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">95%<\/text><\/svg>", "printed": ["16 small numbers for each place: 2 MB, 49% found", "fetch 50, and compare those exactly: 95% found"]}, {"title": "Save it, and open it again", "say": "Building such a shelf takes time. With many millions of places, it can take hours. So you build it once, and save it in a file. In the morning, the program opens the file, and is ready at once. We try it. All sixty thousand places are back, and the answers are the same as before. But note down which model the places came from. If you change the model later, all the places on the map move. Then the old shelf is worthless, and has to be built again. That sounds obvious, but it is one of the most common mistakes in practice.", "caption": "one shelf belongs to one model", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 571 96\" width=\"571\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"145\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"96.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">build it once<\/text>\n<rect x=\"213\" y=\"24\" width=\"145\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"285.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">save the file<\/text>\n<line x1=\"171\" y1=\"48\" x2=\"210\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"210,48 197,41.5 197,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"402\" y=\"24\" width=\"145\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"474.5\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">open it, and go<\/text>\n<line x1=\"360\" y1=\"48\" x2=\"399\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"399,48 386,41.5 386,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["60,000 places are back, the same answers as before: yes"]}, {"title": "What to remember", "say": "To sum up. The honest shelf is always right, and for a few thousand texts, it is all you need. Drawers save most of the work, and need little extra room. A net of paths finds nearly everything very quickly, but needs more memory. Short notes are tiny, but only good together with a second look. There is no best shelf, only one that suits you. Measure what is found, and what it costs. Now we can find texts quickly. But what is a text, actually? A whole book, or a sentence? How to cut documents properly comes next.", "caption": "choose the one that suits you", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 388 254\" width=\"388\" height=\"254\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"161.5\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">found<\/text>\n<text x=\"296.5\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">room<\/text>\n<text x=\"84\" y=\"76\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">honest<\/text>\n<rect x=\"95\" y=\"55\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"161.5\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">all<\/text>\n<rect x=\"230\" y=\"55\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"296.5\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">15 MB<\/text>\n<text x=\"84\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">drawers<\/text>\n<rect x=\"95\" y=\"99\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"161.5\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">95%<\/text>\n<rect x=\"230\" y=\"99\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"296.5\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">16 MB<\/text>\n<text x=\"84\" y=\"164\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">paths<\/text>\n<rect x=\"95\" y=\"143\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"161.5\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">97% and more<\/text>\n<rect x=\"230\" y=\"143\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"296.5\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">24 MB<\/text>\n<text x=\"84\" y=\"208\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">short notes<\/text>\n<rect x=\"95\" y=\"187\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"161.5\" y=\"208\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">95%, looking twice<\/text>\n<rect x=\"230\" y=\"187\" width=\"133\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"296.5\" y=\"208\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">2 MB<\/text><\/svg>", "printed": ["keeps  16 candidates in mind: 97% found", "keeps  64 candidates in mind: 100% found", "keeps 256 candidates in mind: 100% found", "it needs 24 MB"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const browserVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say);
+    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
+  clip.onended = finish; clip.onerror = browserVoice;
+  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); draw();
+</script>
+</body>
+</html>

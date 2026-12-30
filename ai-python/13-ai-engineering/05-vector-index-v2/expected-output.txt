@@ -1,0 +1,19 @@
+The honest shelf
+  60,000 places with 64 numbers each
+  look at all of them: 100% found, 15 MB
+
+Drawers from the shop
+  128 drawers, 4 of them opened: 95% found, 16 MB
+
+A net of paths
+  keeps  16 candidates in mind: 97% found
+  keeps  64 candidates in mind: 100% found
+  keeps 256 candidates in mind: 100% found
+  it needs 24 MB
+
+Only short notes
+  16 small numbers for each place: 2 MB, 49% found
+  fetch 50, and compare those exactly: 95% found
+
+Save it and open it again
+  60,000 places are back, the same answers as before: yes
