@@ -1,0 +1,25 @@
+One exam is a lottery
+  the same model in eight single exams: 92%, 79%, 88%, 75%, 67%, 79%, 79%, 96%
+
+Everybody is examined once
+  five piles: 92%, 83%, 75%, 79%, 75%; average 81%
+  the average of five, repeated: from 77% to 81%
+
+Choose the best
+  1 neighbours   72%
+  3 neighbours   80%
+  5 neighbours   81%
+  9 neighbours   76%
+  15 neighbours  72%
+  31 neighbours  60%
+  61 neighbours  51%
+  the winner: 5 neighbours; on 5,000 new dishes 76%
+
+A hundred dice
+  the best of a hundred dice: 61% right
+  with an exam around the choice: 52%
+  the neighbours, chosen and then examined: 81%
+
+Really better, or only lucky
+  5 against 9 neighbours: -3.0 points; pure luck would do this in 24% of the cases
+  5 against 1 neighbours: +0.0 points; pure luck would do this in 100% of the cases
