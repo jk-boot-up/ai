@@ -1,0 +1,27 @@
+Many simple sentences
+  4,000 sentences, 88 different words, for example: the girl takes her bag and goes to school
+
+Who are the neighbours
+  dog    the 130, in 30, sleeps 30, across 26, runs 26
+  cat    the 97, across 24, runs 24, and 20, hungry 20
+  bread  the 52, cooks 31, in 31, kitchen 31, she 31
+
+Often or surprising
+  dog and the   met  130 times, surprising: 1.02
+  dog and feed  met   18 times, surprising: 2.69
+  dog and salt  met    0 times, surprising: 0.00
+
+A few numbers for each word
+  88 counts become 12 numbers
+  dog and cat: 1.00
+  dog and bread: 0.02
+  paris and rome: 1.00
+  closest to dog: cat, horse, rabbit, cow
+  closest to pizza: cheese, soup, rice, bread
+  closest to london: rome, paris, berlin, madrid
+  within a group 0.99, between groups 0.04
+
+Calculating with words
+  man is to woman as king is to queen
+  king is to man as queen is to woman
+  man is to woman as boy is to girl
