@@ -1,0 +1,22 @@
+A player and a coach
+  the player has 450 weights, the coach 385; before training the pole stands for 35 steps
+
+Better or worse than expected
+  only this step     +1.00, +1.00, -6.00
+  with what follows  -3.46, -4.70, -6.00
+
+They train together
+  round  1: 200 steps
+  round  2: 198 steps
+  round  4: 200 steps
+  round  8: 200 steps
+  round 30: 200 steps
+
+What the coach says
+  upright in the middle      50.0 points to come; player pushes right with 48%
+  at the edge of the track   32.1 points to come; player pushes right with 84%
+  almost fallen              46.2 points to come; player pushes right with 100%
+
+Not too far in one go
+  careful          last five rounds 195 steps on average, the worst 151
+  without a limit  last five rounds 149 steps on average, the worst 22
