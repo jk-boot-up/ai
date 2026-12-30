@@ -1,0 +1,34 @@
+Asked in a hurry
+  asked:    What is this? The lamp arrived broken.
+  answered: The statement "The lamp arrived broken" is a **description of the condition of the lamp up ...
+  answers that fit into a tray: 0 of 24
+
+Say what you want
+  asked:    Sort this letter to a shop. Answer with exactly one word: complaint, question, praise or order. Letter: The lamp arrived broken.
+  answered: The lamp arrived broken.  
+The word that fits best is: **complaint**.  
+
+**Answer:** complaint
+  right: 5 of 24
+    wrong, None: The lamp arrived broken.
+    wrong, None: Do you also sell bulbs?
+    wrong, None: What a lovely shop, thank you!
+
+Explain the words
+  right: 13 of 24
+    wrong, order: Do you also sell bulbs?
+    wrong, order: What a lovely shop, thank you!
+    wrong, None: I have been waiting for three weeks now.
+
+Show examples
+  right: 21 of 24
+    wrong, None: I will certainly come back.
+    wrong, None: The parcel was here the very next day, wonderful.
+    wrong, question: Is this what you call careful packing?
+
+Compare all four
+  way             usable   right   words to read
+  in a hurry           0       0               7
+  clear                9       5              21
+  explained           19      13              49
+  with examples       22      21              77
