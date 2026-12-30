@@ -1,0 +1,27 @@
+Sentences with gaps
+  in the garden a cat ___ and eats milk   (meows)
+  it always eats hay and neighs very ___   (softly)
+  the ___ likes cheese in the barn   (mouse)
+
+It fills gaps
+  before: the ___ eats bones -> loudly 5%, garden 5%, softly 5%
+  after:  the ___ eats bones -> dog 98%, cat 1%
+  surprise 3.69 -> 0.23
+
+What it has found out
+  the cow eats ___ in the barn -> grass 94%
+  the bird often ___ softly in the garden -> sings 97%
+  it always eats cheese and ___ very softly -> squeaks 97%
+
+Look in both directions
+                     animal    food   sound
+  in both directions   100%    100%    100%
+  only to the left      14%     69%    100%
+
+Sometimes nobody can know
+  the cat eats milk in the ___ -> house 37%, barn 34%, garden 28%
+
+The same word, two meanings
+  the word it always goes in as the same 64 numbers, and comes out different
+  distance if the same animal is meant 1.4, if another one is meant 2.2
+  so it finds the same animal in another sentence: 6 of 6
