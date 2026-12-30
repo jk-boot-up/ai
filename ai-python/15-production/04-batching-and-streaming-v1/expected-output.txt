@@ -1,0 +1,22 @@
+Two hundred visitors
+  200 questions in 56 seconds, the answers have between 5 and 400 words
+
+One after the other
+  48 words a second, the first word comes after 77 seconds
+
+The bus
+  99 words a second, the first word comes after 25.4 seconds
+
+The moving stairs
+  157 words a second, the first word comes after 0.04 seconds
+
+Word by word
+  without streaming, a visitor waits 1.2 seconds, and sees nothing until then
+  with streaming, the first word is there after 0.04 seconds
+
+When too many come
+  visitors a second   first word   for the unlucky
+                  4       0.04 s            0.05 s
+                  8       0.29 s            1.97 s
+                 12       2.59 s            7.46 s
+                 16       8.97 s           19.58 s
