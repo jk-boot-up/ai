@@ -120,7 +120,7 @@ def code_of(pdir, name):
     for path in sources(pdir):
         text = path.read_text()
         for node in ast.walk(ast.parse(text)):
-            if isinstance(node, (ast.FunctionDef, ast.ClassDef)) and node.name == name.split(".")[-1]:
+            if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)) and node.name == name.split(".")[-1]:
                 first = min([node.lineno] + [d.lineno for d in node.decorator_list])
                 lines = text.split("\n")[first - 1:node.end_lineno]
                 return path.name, "\n".join(t[node.col_offset:] for t in lines)
