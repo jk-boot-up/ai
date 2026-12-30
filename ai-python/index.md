@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **168 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **172 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -264,11 +264,11 @@ What an AI programmer does every day.
 | 01-calling-a-model | One program for local models and for paid services | with the usual library | planned |
 | 02-prompts | The same question, asked badly and well | with the usual library | planned |
 | 03-structured-answers | An invoice turned into clean data | with the usual library | planned |
-| 04-embedding-search-v1 | Finding a recipe by meaning | by hand | planned |
+| [04-embedding-search-v1](13-ai-engineering/04-embedding-search-v1/README.md) | Finding a recipe by meaning | by hand | [story](13-ai-engineering/04-embedding-search-v1/docs/explained.md) · [animation](13-ai-engineering/04-embedding-search-v1/docs/animation.html) |
 | 04-embedding-search-v2 | Finding a recipe by meaning | with the usual library | planned |
-| 05-vector-index-v1 | Finding it among a million, without looking at all | by hand | planned |
+| [05-vector-index-v1](13-ai-engineering/05-vector-index-v1/README.md) | Finding it among a million, without looking at all | by hand | [story](13-ai-engineering/05-vector-index-v1/docs/explained.md) · [animation](13-ai-engineering/05-vector-index-v1/docs/animation.html) · needs a bigger machine |
 | 05-vector-index-v2 | Finding it among a million, without looking at all | with the usual library | planned |
-| 06-splitting-documents-v1 | Cutting a manual into pieces that make sense | by hand | planned |
+| [06-splitting-documents-v1](13-ai-engineering/06-splitting-documents-v1/README.md) | Cutting a manual into pieces that make sense | by hand | [story](13-ai-engineering/06-splitting-documents-v1/docs/explained.md) · [animation](13-ai-engineering/06-splitting-documents-v1/docs/animation.html) |
 | 06-splitting-documents-v2 | Cutting a manual into pieces that make sense | with the usual library | planned |
 | 07-answers-from-documents-v1 | A help desk that quotes its source | by hand | planned |
 | 07-answers-from-documents-v2 | A help desk that quotes its source | with the usual library | planned |
@@ -278,7 +278,7 @@ What an AI programmer does every day.
 | 10-context-engineering | What to put in front of the model, and what to leave out | with the usual library | planned |
 | 11-evaluation-v1 | Knowing whether a change made it better | by hand | planned |
 | 11-evaluation-v2 | Knowing whether a change made it better | with the usual library | planned |
-| 12-saving-calls-v1 | Not paying twice for the same question | by hand | planned |
+| [12-saving-calls-v1](13-ai-engineering/12-saving-calls-v1/README.md) | Not paying twice for the same question | by hand | [story](13-ai-engineering/12-saving-calls-v1/docs/explained.md) · [animation](13-ai-engineering/12-saving-calls-v1/docs/animation.html) |
 | 12-saving-calls-v2 | Not paying twice for the same question | with the usual library | planned |
 | 13-fine-tune-or-retrieve | The same task, solved three ways and compared | with the usual library | planned |
 

@@ -1,0 +1,26 @@
+A kitchen full of recipes
+  18 recipes, for example lentil pot: lentils carrots leek simmer
+  the question: something warm for a cold evening
+
+Searching for words
+  recipes that share a word with it: 0
+  questions that share a word with any recipe: 0 of 18
+
+Words get places
+  6,000 sentences heard, 110 words, each with 24 numbers
+  warm and broth: 0.73
+  warm and ice: 0.00
+  nearest to thirsty: refreshing, garden, drink
+
+Searching by meaning
+  something warm for a cold evening  -> lentil pot, leek broth, carrot soup
+  quick because the kids are hungry  -> red spaghetti, garlic noodles, basil sauce
+  i am so thirsty                    -> lemon ice, mint lemonade, berry juice
+
+How often is it right
+  by the same words  0 of 18
+  by meaning         18 of 18
+
+A small word is overlooked
+  a cake with chocolate      -> chocolate cake
+  a cake without chocolate   -> chocolate cake
