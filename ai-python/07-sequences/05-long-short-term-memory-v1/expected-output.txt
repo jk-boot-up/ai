@@ -1,0 +1,23 @@
+One important day
+  said each day: [1, -1, -1, -1, -1, -1], important: [1, 0, 0, 0, 0, 0]
+  the question at the end: what was said on the first day? +1
+
+How long do they remember
+  days of chatter       5     20     60
+  plain memory       100%    47%    48%
+  diary with doors   100%   100%   100%
+  the diary, if its keep door is only half open at the start: 53% after 60 days
+
+Why: the blame on its way back
+  plain memory      for each 1 at the end, 0.00001 arrive at the first day
+  diary with doors  for each 1 at the end, 1.42453 arrive at the first day
+
+Look at the doors
+  the write door is open 61% on the important day, and 54% on the others
+  the keep door is open 96% on the days of chatter
+
+How much is kept
+  a keep door that is open 50%: after 60 days 0.0% are left
+  a keep door that is open 90%: after 60 days 0.2% are left
+  a keep door that is open 99%: after 60 days 54.7% are left
+  a keep door that is open 100%: after 60 days 100.0% are left
