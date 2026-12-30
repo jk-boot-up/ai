@@ -1,0 +1,19 @@
+Learned by heart
+  600 people, and about every tenth of them has told us something strange
+  the network repeats 100% of what they have said, even the strange things
+  new digits: 82.4% right
+
+A spy
+  one person from inside, one from outside: the spy finds the right one in 68%
+
+With the library
+  noise   can leak out   new digits right   the spy
+    0.5           39.3              92.0%       51%
+    1.0            8.2              92.0%       52%
+    2.0            2.6              89.4%       52%
+    5.0            0.8              67.8%       51%
+
+More people
+   75 people:  82.7 can leak out, 77.4% right
+  150 people:  39.1 can leak out, 88.0% right
+  600 people:   8.2 can leak out, 92.0% right
