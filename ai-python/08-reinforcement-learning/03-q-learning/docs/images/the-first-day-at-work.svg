@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 258" width="348" height="258" role="img"><rect width="348" height="258" rx="12" fill="#0f172a"/><rect x="25" y="25" width="58" height="40" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="54" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">stop</text>
+<rect x="85" y="25" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="145" y="25" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="205" y="25" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="265" y="25" width="58" height="40" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="294" y="45" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">stop</text>
+<rect x="25" y="67" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="85" y="67" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="145" y="67" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="205" y="67" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="265" y="67" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="109" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="85" y="109" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="145" y="109" width="58" height="40" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="174" y="129" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">taxi</text>
+<rect x="205" y="109" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="265" y="109" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="151" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="85" y="151" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="145" y="151" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="205" y="151" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="265" y="151" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="25" y="193" width="58" height="40" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="54" y="213" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">guest</text>
+<rect x="85" y="193" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="145" y="193" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="205" y="193" width="58" height="40" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="265" y="193" width="58" height="40" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="294" y="213" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">stop</text></svg>

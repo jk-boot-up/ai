@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692 456" width="692" height="456" role="img"><rect width="692" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="234" y1="34" x2="234" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="234" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">500</text>
+<line x1="374" y1="34" x2="374" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="374" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">1,000</text>
+<line x1="654" y1="34" x2="654" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="654" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">2,000</text>
+<line x1="94" y1="333.2" x2="654" y2="333.2" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="333.2" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">-400</text>
+<line x1="94" y1="61.2" x2="654" y2="61.2" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="61.2" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">0</text>
+<polyline points="108,229.514 136,128.67 164,75.6296 192,63.3488 220,61.3428 248,60.7172 276,61.8188 304,60.7376 332,59.4728 360,60.6288 388,59.9624 416,59.908 444,59.8604 472,60.1188 500,60.69 528,59.4184 556,59.3504 584,60.7784 612,60.0168 640,60.2684" style="fill:none;stroke:#34d399;stroke-width:3;stroke-linejoin:round"/>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">rides</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">earned</text></svg>

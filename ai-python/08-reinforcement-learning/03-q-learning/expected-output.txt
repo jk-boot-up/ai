@@ -1,0 +1,21 @@
+A taxi without a map
+  500 situations and 6 actions: a table with 3,000 numbers, all of them zero
+  the taxi is at row 2, column 2; the guest waits at place 3 and wants to go to place 2
+
+One lesson
+  sets down a guest who is not there: -10; surprise -10, so the number becomes -5
+
+Day after day
+  after     0 rides: earns  -200.0, 200.0 steps for each ride
+  after   100 rides: earns  -305.7, 198.1 steps for each ride
+  after   500 rides: earns   -28.5,  40.5 steps for each ride
+  after 1,000 rides: earns     3.5,  17.1 steps for each ride
+  after 3,000 rides: earns     7.6,  13.4 steps for each ride
+
+A ride, step by step
+  south, pick up, north, west, north, west, west, north, west, north, set down
+
+How curious should it be
+    0% at random: earned   -47.9 for each ride while learning,   -19.8 in the exam
+   10% at random: earned   -61.8 for each ride while learning,   -17.1 in the exam
+   80% at random: earned  -348.7 for each ride while learning,     2.1 in the exam
