@@ -1,0 +1,25 @@
+The only book
+  78,873 words, 201,556 pieces; the last tenth is kept secret
+
+A model that knows nothing
+  531,968 weights; surprise 6.96, and pure guessing would be 6.91
+  The functionutwh defin� ifictionary interpre ne also handpr
+
+It reads and reads
+  after  50 steps: surprise 6.15 in training, 5.80 with the secret part
+  after 200 steps: surprise 4.56 in training, 4.53 with the secret part
+  after 700 steps: surprise 3.32 in training, 3.74 with the secret part
+
+How fast
+  pace at the beginning, at step 50, in the middle and at the end: 0.00006, 0.00300, 0.00175, 0.00015
+
+It writes
+  The function object). This stances of the module is nown in the context. If the same "len()" instance
+  If the class attribute attribute define class. classes "__class__" is the "__class__" and "__class__" attribute is in "__class__" and "__
+  A list of the target list. The "pr()" call "is" statement. If the "*" clause is not a exception
+
+After a power cut
+  goes on at step 200, and comes to the same result every time: True
+
+What a large model needs
+  this one read 716,800 pieces; a large one reads 15,000,000,000,000, twenty million times as many

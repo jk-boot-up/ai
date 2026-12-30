@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 833 456" width="833" height="456" role="img"><rect width="833" height="456" rx="12" fill="#0f172a"/><rect x="94" y="34" width="560" height="340" rx="4" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<line x1="132.889" y1="34" x2="132.889" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="132.889" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">50</text>
+<line x1="249.556" y1="34" x2="249.556" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="249.556" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">200</text>
+<line x1="638.444" y1="34" x2="638.444" y2="374" style="stroke:#475569;stroke-width:0.5"/>
+<text x="638.444" y="390" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">700</text>
+<line x1="94" y1="293.048" x2="654" y2="293.048" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="293.048" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">4</text>
+<line x1="94" y1="50.1905" x2="654" y2="50.1905" style="stroke:#475569;stroke-width:0.5"/>
+<text x="86" y="50.1905" text-anchor="end" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;fill:#94a3b8">7</text>
+<polyline points="94,53.4286 132.889,119 249.556,247.714 638.444,348.095" style="fill:none;stroke:#fbbf24;stroke-width:3;stroke-linejoin:round"/>
+<line x1="668" y1="48" x2="694" y2="48" style="stroke:#fbbf24;stroke-width:4"/>
+<text x="702" y="48" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">in training</text>
+<polyline points="94,53.4286 132.889,147.333 249.556,250.143 638.444,314.095" style="fill:none;stroke:#34d399;stroke-width:3;stroke-linejoin:round"/>
+<line x1="668" y1="74" x2="694" y2="74" style="stroke:#34d399;stroke-width:4"/>
+<text x="702" y="74" text-anchor="start" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#34d399">secret part</text>
+<text x="374" y="414" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#94a3b8">steps</text>
+<text transform="translate(30 204) rotate(-90)" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;fill:#94a3b8">surprise</text></svg>
