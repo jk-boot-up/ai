@@ -1,0 +1,23 @@
+The same text for everybody
+  492,875 letters, 113 different ones; 40,000 are kept secret
+
+Sizes and reading
+  surprise             38,400 read     153,600 read     614,400 read
+    8,113 weights             2.92             2.45             2.13
+   29,761 weights             2.67             2.13             1.77
+  162,433 weights             2.44             1.84             1.52
+
+A rule for reading
+  from the first two of the largest model: surprise = 1.0 + 87 / letters^0.39
+  for 614,400 letters, the rule says 1.49, and it really is 1.52
+
+The same amount of work
+    8,113 weights, 614,400 letters: work   5.0 billion, surprise 2.13
+   29,761 weights, 153,600 letters: work   4.6 billion, surprise 2.13
+  162,433 weights,  38,400 letters: work   6.2 billion, surprise 2.44
+
+What people do with it
+  a rule of thumb: twenty pieces of text for each weight
+  this one            162,433 weights ->          3,248,660 pieces
+  a small one   1,000,000,000 weights ->     20,000,000,000 pieces
+  a large one  70,000,000,000 weights ->  1,400,000,000,000 pieces
