@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **104 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **108 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -162,11 +162,11 @@ No examples, only rewards.
 | [02-value-iteration](08-reinforcement-learning/02-value-iteration/README.md) | A robot on a small grid with a hole | by hand | [story](08-reinforcement-learning/02-value-iteration/docs/explained.md) · [animation](08-reinforcement-learning/02-value-iteration/docs/animation.html) |
 | [03-q-learning](08-reinforcement-learning/03-q-learning/README.md) | A taxi that learns its town | by hand | [story](08-reinforcement-learning/03-q-learning/docs/explained.md) · [animation](08-reinforcement-learning/03-q-learning/docs/animation.html) |
 | 04-deep-q-network | Balancing a pole | with the usual library | planned |
-| 05-policy-gradients-v1 | Learning the habit directly | by hand | planned |
-| 05-policy-gradients-v2 | Learning the habit directly | with the usual library | planned |
-| 06-actor-critic | A player and a coach | with the usual library | planned |
+| [05-policy-gradients-v1](08-reinforcement-learning/05-policy-gradients-v1/README.md) | Learning the habit directly | by hand | [story](08-reinforcement-learning/05-policy-gradients-v1/docs/explained.md) · [animation](08-reinforcement-learning/05-policy-gradients-v1/docs/animation.html) |
+| [05-policy-gradients-v2](08-reinforcement-learning/05-policy-gradients-v2/README.md) | Learning the habit directly | with the usual library | [story](08-reinforcement-learning/05-policy-gradients-v2/docs/explained.md) · [animation](08-reinforcement-learning/05-policy-gradients-v2/docs/animation.html) |
+| [06-actor-critic](08-reinforcement-learning/06-actor-critic/README.md) | A player and a coach | with the usual library | [story](08-reinforcement-learning/06-actor-critic/docs/explained.md) · [animation](08-reinforcement-learning/06-actor-critic/docs/animation.html) |
 | 07-tree-search-and-self-play-v1 | A game learned only by playing against itself | by hand | planned |
-| 07-tree-search-and-self-play-v2 | A game learned only by playing against itself | with the usual library | planned |
+| [07-tree-search-and-self-play-v2](08-reinforcement-learning/07-tree-search-and-self-play-v2/README.md) | A game learned only by playing against itself | with the usual library | [story](08-reinforcement-learning/07-tree-search-and-self-play-v2/docs/explained.md) · [animation](08-reinforcement-learning/07-tree-search-and-self-play-v2/docs/animation.html) · needs a bigger machine |
 
 ## 9. Transformers
 
