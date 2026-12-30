@@ -1,0 +1,26 @@
+A manual
+  9 headings, 305 words
+  the question: how long does removing limescale take?
+
+Scissors with closed eyes
+  8 pieces of 200 letters
+  the piece it finds: ...g limescale The orange lamp lights up when there is too much limescale. Mix one bag of powder with a litre of water and pour it into the tank. Press the round button for five seconds to start. This ta...
+  complete answers: 6 of 12
+
+A little overlap
+  80 letters are in both neighbours: 13 pieces, complete answers: 8 of 12
+
+Whole sentences
+  10 pieces, complete answers: 6 of 12
+  the piece it finds: Wipe the pipe with a damp cloth right after use. If dried milk is blocking it, put it into warm water for 10 minutes. Never use a needle. # Removing limescale
+
+One topic, one piece
+  9 pieces, complete answers: 12 of 12
+  the piece it finds: Removing limescale: The orange lamp lights up when there is too much limescale. Mix one bag of powder with a litre of water and pour it into the tank. Press the round button for five seconds to start. This takes 30 minutes, and you must not switch the machine off during this time.
+
+How large
+  letters   pieces   complete   words to read
+      100       26          9              14
+      200       10         12              30
+      400        9         12              38
+      all        1         12             305
