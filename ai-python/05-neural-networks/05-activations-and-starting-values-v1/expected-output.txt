@@ -1,0 +1,24 @@
+Three ways to bend
+  a number       -4     -1      0      1      4
+  sigmoid      0.02   0.27   0.50   0.73   0.98
+  tanh        -1.00  -0.76   0.00   0.76   1.00
+  relu         0.00   0.00   0.00   1.00   4.00
+  steepest slope: sigmoid 0.25, tanh 1, relu 1
+
+A whisper through twenty layers
+  too small   weights of 0.02: 0.167 after one layer, 0.000 after five, gone after twenty
+  too large   weights of 0.30: 2.498 after one layer, 192.543 after five, exploded after twenty
+  just right  weights of 0.10: 0.833 after one layer, 0.792 after five, 0.858 after twenty
+
+The blame on its way back
+  sigmoid  good starting values: 0.236 at the last layer, gone at the first
+  tanh     good starting values: 0.984 at the last layer, 0.197 at the first
+  relu     good starting values: 1.019 at the last layer, 1.067 at the first
+
+Who begins to learn
+  all zero, tanh   surprise 0.69 at the start, 0.69 after 300 rounds
+  too small, relu  surprise 0.69 at the start, 0.69 after 300 rounds
+  good, sigmoid    surprise 0.78 at the start, 0.69 after 300 rounds
+  good, tanh       surprise 0.69 at the start, 0.01 after 300 rounds
+  good, relu       surprise 1.09 at the start, 0.00 after 300 rounds
+  guessing would be 0.69
