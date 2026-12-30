@@ -1,0 +1,22 @@
+Two answers from one look
+  12,965 weights; the four columns 24%, 26%, 27%, 23%; who wins: -0.04
+  its gut feeling against chance: won 73, 0 draws, lost 27
+
+It teaches itself
+  6 rounds with 20 games each against itself; surprise 1.72 -> 1.55
+  its gut feeling against chance: won 99, 0 draws, lost 1
+  and as the second player:       won 82, 1 draws, lost 17
+
+Thinking makes it stronger
+  . . . .
+  . . . .
+  . . . .
+  O X X .
+  O must stop three in a row at the bottom
+  gut feeling: 28%, 18%, 21%, 34%
+  after  10 tries: 22%, 11%, 22%, 44%
+  after 100 tries: 10%, 5%, 8%, 77%
+
+Before and after
+  the untrained one  with a little thinking: won 33, 0 draws, lost 7
+  the trained one    with a little thinking: won 39, 0 draws, lost 1
