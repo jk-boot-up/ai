@@ -1,0 +1,20 @@
+Few examples, many weights
+  300 digits to learn from, 85,002 weights
+
+Four teams
+  nothing       known 100.0%, new 94.2%
+  some at home  known 100.0%, new 94.3%
+  batch norm    known 100.0%, new 95.1%
+  both          known 99.9%, new 94.5%
+
+A deep team
+  10 layers, nothing    surprise 2.28, 9% right on new ones
+  10 layers, batch norm surprise 0.36, 91% right on new ones
+  10 layers, layer norm surprise 0.52, 73% right on new ones
+
+The forgotten switch
+  switched to the match: 94% right; still in training, two at a time: 40%
+
+Ask the team for its doubts
+  a clear digit: 97% on average, the favourite wins 100% of the votes
+  pure noise:    47% on average, the favourite wins 56% of the votes

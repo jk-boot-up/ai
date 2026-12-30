@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **77 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **81 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -113,10 +113,10 @@ Many small, simple units that learn together.
 | [07-training-loop-v1](05-neural-networks/07-training-loop-v1/README.md) | Reading handwritten digits | by hand | [story](05-neural-networks/07-training-loop-v1/docs/explained.md) · [animation](05-neural-networks/07-training-loop-v1/docs/animation.html) |
 | [07-training-loop-v2](05-neural-networks/07-training-loop-v2/README.md) | Reading handwritten digits | with the usual library | [story](05-neural-networks/07-training-loop-v2/docs/explained.md) · [animation](05-neural-networks/07-training-loop-v2/docs/animation.html) |
 | [08-dropout-and-normalisation-v1](05-neural-networks/08-dropout-and-normalisation-v1/README.md) | A team that does not depend on one player | by hand | [story](05-neural-networks/08-dropout-and-normalisation-v1/docs/explained.md) · [animation](05-neural-networks/08-dropout-and-normalisation-v1/docs/animation.html) |
-| 08-dropout-and-normalisation-v2 | A team that does not depend on one player | with the usual library | planned |
-| 09-deep-learning-framework | The same network with tensors on the graphics chip | with the usual library | planned |
-| 10-graph-network-v1 | Guessing interests from friendships | by hand | planned |
-| 10-graph-network-v2 | Guessing interests from friendships | with the usual library | planned |
+| [08-dropout-and-normalisation-v2](05-neural-networks/08-dropout-and-normalisation-v2/README.md) | A team that does not depend on one player | with the usual library | [story](05-neural-networks/08-dropout-and-normalisation-v2/docs/explained.md) · [animation](05-neural-networks/08-dropout-and-normalisation-v2/docs/animation.html) |
+| [09-deep-learning-framework](05-neural-networks/09-deep-learning-framework/README.md) | The same network with tensors on the graphics chip | with the usual library | [story](05-neural-networks/09-deep-learning-framework/docs/explained.md) · [animation](05-neural-networks/09-deep-learning-framework/docs/animation.html) |
+| [10-graph-network-v1](05-neural-networks/10-graph-network-v1/README.md) | Guessing interests from friendships | by hand | [story](05-neural-networks/10-graph-network-v1/docs/explained.md) · [animation](05-neural-networks/10-graph-network-v1/docs/animation.html) |
+| [10-graph-network-v2](05-neural-networks/10-graph-network-v2/README.md) | Guessing interests from friendships | with the usual library | [story](05-neural-networks/10-graph-network-v2/docs/explained.md) · [animation](05-neural-networks/10-graph-network-v2/docs/animation.html) |
 
 ## 6. Seeing
 
