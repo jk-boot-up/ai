@@ -1,0 +1,65 @@
+The first day
+  8 articles, and four tools: find, details, calculate, answer
+  8 customers with questions
+
+Only talking
+  What do 3 floor lamps cost together?
+    I need to find the numbers of the floor lamps and then calculate their total cost. Let me find the numbers of the floor lamps first.
+  only talked, without using a tool: 8 of 8 times
+
+Think, act, look
+  What do 3 floor lamps cost together?
+    thinks: I need to find the numbers of the 3 floor lamps first.
+    find floor -> A10 floor lamp
+    thinks: I found that there is a floor lamp called A10. Now I need to get the details of this lamp to find out its cost.
+    details A10 -> floor lamp: 49 euros, 3 in stock
+    thinks: The cost of 3 floor lamps is 49 euros.
+    calculate 3 * 49 -> 147
+    answer: The total cost for 3 floor lamps is 147 euros.
+
+A longer way
+  I want 6 wooden chairs and one folding table. What does that cost together?
+    thinks: I need to find the details of the wooden chairs and the folding table to calculate the total cost.
+    details A10 -> floor lamp: 49 euros, 3 in stock
+    thinks: I need to find the details of the wooden chairs and the folding table to calculate the total cost.
+    details B10 -> there is no article B10. Use find first, to get the number.
+    thinks: I need to use the 'find' tool to locate the correct article number for the wooden chairs before proceeding with the details.
+    find wooden chairs -> C30 wooden chair
+    thinks: I found the correct article number for the wooden chairs. Now I will get the details for the wooden chairs and the folding table to calculate the total cost.
+    details C30 -> wooden chair: 45 euros, 12 in stock
+    thinks: I have the details for the wooden chair. Now I will get the details for the folding table to calculate the total cost.
+    details D10 -> there is no article D10. Use find first, to get the number.
+    thinks: I need to use the 'find' tool to locate the correct article number for the folding table before proceeding with the details.
+    find folding table -> B21 folding table
+    thinks: I found the correct article number for the folding table. Now I will get the details for the folding table to calculate the total cost.
+    details B21 -> folding table: 60 euros, 5 in stock
+    thinks: I have the details for all items. Now I will calculate the total cost.
+    calculate 6 * 45 + 60 -> 330
+    answer: The total cost for 6 wooden chairs and 1 folding table is 330 euros.
+
+Learn from mistakes
+  details lamp -> there is no article lamp. Use find first, to get the number.
+  find something bright -> nothing found for something bright, try a single word such as lamp or table
+
+How long may it work
+  at most 3 rounds: 0 of 8 solved, 2.8 tools on average
+  at most 5 rounds: 4 of 8 solved, 3.6 tools on average
+  at most 7 rounds: 5 of 8 solved, 4.1 tools on average
+  at most 9 rounds: 6 of 8 solved, 4.5 tools on average
+  at most 12 rounds: 6 of 8 solved, 4.5 tools on average
+
+Where it goes wrong
+  Do you have the garden chair in stock?
+    details A10 -> floor lamp: 49 euros, 3 in stock
+    answer: The floor lamp is available at 49 euros with 3 in stock.
+  What do 2 desk lamps and 1 wool blanket cost together?
+    details A10, B10, C10 -> there is no article A10, B10, C10. Use find first, to get the number.
+    find desk lamp, wool blanket -> nothing found for desk lamp, wool blanket, try a single word such as lamp or table
+    find lamp, wool blanket -> nothing found for lamp, wool blanket, try a single word such as lamp or table
+    find table, wool blanket -> nothing found for table, wool blanket, try a single word such as lamp or table
+    find wool blanket -> D40 wool blanket
+    details D40 -> wool blanket: 35 euros, 6 in stock
+    details D40 -> wool blanket: 35 euros, 6 in stock
+    details D40 -> wool blanket: 35 euros, 6 in stock
+    calculate 2 * 35 + 1 * 0 -> 70
+    answer: The total cost of 2 desk lamps and 1 wool blanket is 70 euros.
