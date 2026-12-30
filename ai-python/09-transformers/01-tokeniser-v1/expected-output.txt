@@ -1,0 +1,30 @@
+Letters or words
+  408 letters, 91 words; 25 different letters, 39 different words
+
+Glue what often stands side by side
+  _ + t -> _t   (24 times)
+  h + e -> he   (20 times)
+  k + e -> ke   (20 times)
+  _t + he -> _the   (19 times)
+  _ + b -> _b   (17 times)
+  a + ke -> ake   (16 times)
+  _b + ake -> _bake   (11 times)
+  _ + w -> _w   (10 times)
+
+The text gets shorter
+   0 rules:  25 pieces, the text has 408 of them
+  10 rules:  35 pieces, the text has 253 of them
+  30 rules:  55 pieces, the text has 171 of them
+  60 rules:  85 pieces, the text has 117 of them
+
+Cut a sentence
+  the baker baked bread    t he _baker _baked _bread
+  the walker was faster    t he _wal ke r _was _f a st er
+  the tallest baker        t he _tal l est _baker
+
+Numbers and back
+  the oldest cake -> [21, 26, 62, 35, 51] -> the oldest cake
+  a letter it has never seen: ?ebra
+
+How many r are in it
+  for the machine, "the sweeter bread" is 5 numbers: [21, 26, 69, 44, 50]

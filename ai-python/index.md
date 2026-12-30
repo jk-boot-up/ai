@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **110 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **114 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -174,10 +174,10 @@ The design behind today's models, built piece by piece.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-tokeniser-v1 | Cutting text into useful pieces | by hand | planned |
-| 01-tokeniser-v2 | Cutting text into useful pieces | with the usual library | planned |
-| 02-self-attention-v1 | Every word looks at every other word | by hand | planned |
-| 02-self-attention-v2 | Every word looks at every other word | with the usual library | planned |
+| [01-tokeniser-v1](09-transformers/01-tokeniser-v1/README.md) | Cutting text into useful pieces | by hand | [story](09-transformers/01-tokeniser-v1/docs/explained.md) · [animation](09-transformers/01-tokeniser-v1/docs/animation.html) |
+| [01-tokeniser-v2](09-transformers/01-tokeniser-v2/README.md) | Cutting text into useful pieces | with the usual library | [story](09-transformers/01-tokeniser-v2/docs/explained.md) · [animation](09-transformers/01-tokeniser-v2/docs/animation.html) |
+| [02-self-attention-v1](09-transformers/02-self-attention-v1/README.md) | Every word looks at every other word | by hand | [story](09-transformers/02-self-attention-v1/docs/explained.md) · [animation](09-transformers/02-self-attention-v1/docs/animation.html) |
+| [02-self-attention-v2](09-transformers/02-self-attention-v2/README.md) | Every word looks at every other word | with the usual library | [story](09-transformers/02-self-attention-v2/docs/explained.md) · [animation](09-transformers/02-self-attention-v2/docs/animation.html) |
 | 03-many-heads-v1 | Several readers, each looking for something else | by hand | planned |
 | 03-many-heads-v2 | Several readers, each looking for something else | with the usual library | planned |
 | 04-positions-v1 | The same words in another order | by hand | planned |

@@ -547,4 +547,4 @@ Larger projects that join the chapters. Folder `17-capstones/`.
 | | Python | Java |
 | --- | --- | --- |
 | Specification | ready | ready |
-| Topics finished | 74 of 159 | not started |
+| Topics finished | 76 of 159 | not started |
