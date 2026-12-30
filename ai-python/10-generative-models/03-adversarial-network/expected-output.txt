@@ -1,0 +1,32 @@
+The first forgery
+  oo::oooooooo::::   oo::oooooooo::::   oo::::oo::oo::::
+  oo::::::oooo::oo   oooo::::oooo::oo   oo::::oooooooooo
+  oooo::::::::::::   oooo::::::::oo::   oo::::::::::::::
+  oo::::::oo::::oo   ::::::oo::oo::::   ::::::oo::oooooo
+  ::oooo::oo::oooo   ::::oooooo::::oo   ::::oo::oooo::oo
+  oooooo::oo::oooo   ::oo::oooooooooo   ::oooo::oo::oo::
+  ::::::::oooo::oo   ::::::::::oo::oo   ::::::oooooo::oo
+  oo::oo::oooooo::   oo::oo::oooo::oo   oo::::::oooooooo
+
+The duel
+  after   500 rounds: the expert is right in 76%,  34% of the forgeries are clear digits,  8 different ones
+  after 1,000 rounds: the expert is right in 65%,  18% of the forgeries are clear digits,  9 different ones
+  after 1,500 rounds: the expert is right in 60%,  16% of the forgeries are clear digits,  7 different ones
+  after 2,000 rounds: the expert is right in 57%,  17% of the forgeries are clear digits,  8 different ones
+  after 2,500 rounds: the expert is right in 61%,  28% of the forgeries are clear digits,  9 different ones
+  after 3,000 rounds: the expert is right in 63%,  31% of the forgeries are clear digits, 10 different ones
+
+The best forgeries
+          ##               ##::               ##OO               ##OO
+        OOOO             oooo....           oo##..               ##OO
+      oo##    ##         OO::               ::                   ##OO
+    ..##    ####         ##..               oo  ::             ####oo
+    OO##..####         oo##OOoooooo         ########..         ######..oo
+    ##########           ##..  ooOO         ####  OOoo         OO##  OOOO
+          ##..           ##::  oo##         OO##  ####           ##  ####
+          ##             ..####OO..           ######..           OO####
+  the judge takes them for 4, 6, 6, 6; copies from the book: 0 of 200
+
+If one of them is too strong
+  the expert learns ten times as fast: expert right in 69%, 38% clear, 9 different ones
+  the forger learns ten times as fast: expert right in 55%, 6% clear, 2 different ones
