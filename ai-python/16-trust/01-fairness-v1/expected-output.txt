@@ -1,0 +1,26 @@
+Two parts of a town
+  hill    11,950 people, 57% of them pay back
+  valley   8,050 people, 56% of them pay back
+
+Learned from old decisions
+  hill    54% get a loan, of the good payers 73%
+  valley  24% get a loan, of the good payers 38%
+
+Just leave out the group
+  hill    53% get a loan, of the good payers 72%
+  valley  26% get a loan, of the good payers 40%
+
+Ask the right question
+  hill    48% get a loan, of the good payers 67%
+  valley  49% get a loan, of the good payers 67%
+
+The same chance for good payers
+  hill    56% get a loan, of the good payers 75%
+  valley  56% get a loan, of the good payers 75%
+
+What does it cost
+  earned with a hundred people
+  the copy of the clerks    16.2
+  the group left out        16.7
+  the right question        17.6
+  the same chance           15.3

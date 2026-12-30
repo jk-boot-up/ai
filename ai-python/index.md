@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **179 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **180 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -336,7 +336,7 @@ What can go wrong, how to measure it, and what to do.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-fairness-v1 | A loan model that treats two groups differently | by hand | planned |
+| [01-fairness-v1](16-trust/01-fairness-v1/README.md) | A loan model that treats two groups differently | by hand | [story](16-trust/01-fairness-v1/docs/explained.md) · [animation](16-trust/01-fairness-v1/docs/animation.html) |
 | 01-fairness-v2 | A loan model that treats two groups differently | with the usual library | planned |
 | 02-explaining-a-decision-v1 | Why was I turned down | by hand | planned |
 | 02-explaining-a-decision-v2 | Why was I turned down | with the usual library | planned |
