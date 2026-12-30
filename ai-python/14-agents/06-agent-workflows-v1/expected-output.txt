@@ -1,0 +1,30 @@
+Five letters
+  case A: Train to the customer, 48 euros, receipt attached.
+  case B: Hotel for two nights, 310 euros, receipt attached.
+  case C: Taxi, 25 euros, I have lost the receipt.
+  case D: Lunch with a customer, 62 euros, receipt attached.
+  case E: A new office chair, 540 euros, receipt attached.
+
+The power goes off
+  just after the payment of 48 euros, and before it was noted down
+
+Go on where you were
+  after the restart, case A is at: pay
+  the bank was asked 3 times, and has paid 2 cases
+
+Who has to wait
+  case A: done
+  case B: wait for a person
+  case C: ask back
+  case D: done
+  case E: wait for a person
+
+A person decides
+  case B: read, then check, then approved by Maria, then pay
+  case E: read, then check, then refused by Maria
+  paid in total: 420 euros
+
+How much is left for the person
+  up to   0 euros without asking: a person looks at 4 of 5 cases
+  up to 100 euros without asking: a person looks at 2 of 5 cases
+  up to 400 euros without asking: a person looks at 1 of 5 cases
