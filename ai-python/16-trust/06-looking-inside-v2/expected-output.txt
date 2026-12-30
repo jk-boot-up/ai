@@ -1,0 +1,25 @@
+Twelve things in six units
+  12 things, 6 units, and 100% of the answers are still right
+
+What does a unit mean?
+  this unit calls for: cake, dog, bread, ship, car, sun, train, cat
+  this unit calls for: cat, train, cake, dog, bird, soup, car, sun
+  this unit calls for: rain, snow, sun, car, train, cat, bird, soup
+  things with a unit of their own: 0 of 12
+
+A helper takes them apart
+  24 units, and 1.5 of them call at the same time on average
+  things with a unit of their own: 12 of 12
+  dog: one unit follows it by 97%, and before it was 36%
+  ship: one unit follows it by 98%, and before it was 54%
+  snow: one unit follows it by 97%, and before it was 42%
+
+Calls that cost nothing
+  price 0.0:  4.9 call at the same time,  2 things with a unit of their own
+  price 0.03:  1.5 call at the same time, 12 things with a unit of their own
+  price 0.5:  1.2 call at the same time, 12 things with a unit of their own
+
+Turn one knob
+  a picture with a dog: dog
+  the knob for the dog at zero: nothing
+  the knob for snow turned up: dog, snow
