@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI from zero to hero</title>
+<meta name="description" content="A course on AI in 17 chapters, from the first neuron to agents, made for an ordinary computer. It is still growing.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<style>
+  :root { color-scheme: dark; --bg:#0f172a; --deep:#020617; --card:#1e293b; --line:#475569; --text:#e2e8f0; --soft:#a3b1c6; --accent:#a78bfa; --button:#7c3aed; }
+  :root[data-theme=light] { color-scheme: light; --bg:#f4f6fb; --deep:#ffffff; --card:#ffffff; --line:#b4bfcf; --text:#0f172a; --soft:#475569; --accent:#6d28d9; --button:#6d28d9; }
+  :root[data-theme=medium] { color-scheme: dark; --bg:#2b3648; --deep:#202a3a; --card:#3a475d; --line:#6b7c98; --text:#f1f5f9; --soft:#c3cede; --accent:#c4b5fd; --button:#7c3aed; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; padding:20px 16px 60px; background:var(--bg); color:var(--text); font-family:-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.5; }
+  .wrap { max-width:1060px; margin:0 auto; }
+  a { color:var(--accent); }
+  a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  header { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start; }
+  h1 { font-size:1.7rem; margin:0 0 4px; }
+  .sub { color:var(--soft); margin:0; max-width:44em; }
+  #theme { margin-left:auto; display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  #theme button { font:inherit; font-size:.9rem; border:0; padding:9px 13px; background:var(--card); color:var(--text); cursor:pointer; }
+  #theme button[aria-pressed=true] { background:var(--button); color:#fff; }
+  h2 { font-size:1.3rem; margin:36px 0 8px; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 16px; margin:8px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { color:var(--soft); margin:8px 0; }
+  details ul { margin:8px 0 4px; padding-left:1.2em; }
+  details li { margin:5px 0; }
+  #find { width:100%; font:inherit; padding:12px 14px; border-radius:10px; border:1px solid var(--line); background:var(--deep); color:var(--text); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; }
+  .card h3 { margin:0 0 4px; font-size:1.05rem; }
+  .card p { margin:0 0 8px; font-size:.92rem; }
+  .card .scene { color:var(--soft); font-style:italic; }
+  .card .kind { font-size:.82rem; color:var(--soft); border-left:3px solid var(--accent); padding-left:9px; }
+  .cat > .sub { margin:0 0 12px; }
+  .state { margin:12px 0 0; max-width:44em; border-left:3px solid var(--accent); padding-left:12px; font-weight:600; }
+  li span { color:var(--soft); }
+  .links { margin-top:auto; padding-top:6px; display:flex; gap:14px; align-items:center; font-size:.9rem; }
+  .go { background:var(--button); color:#fff; text-decoration:none; border-radius:8px; padding:7px 12px; }
+  [hidden] { display:none !important; }
+  #none { color:var(--soft); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AI from zero to hero</h1>
+      <p class="sub">Somebody who can program, but knows nothing about AI, works through the chapters and becomes an AI programmer: able to explain how every important kind of model works, to build a small one from nothing, and to choose, adapt, connect, measure and run the big ones. Whatever can run on a simple computer with 8 GB of memory does, and what cannot is taught all the same. <a href="https://github.com/jk-boot-up/ai">Everything is on GitHub</a>.</p>
+      <p class="state">The course is just beginning: no project is ready yet. This page shows the plan, and each project appears here when it is finished.</p>
+    </div>
+    <span id="theme" role="group" aria-label="Colours"><button data-theme="light">Light</button><button data-theme="medium">Medium</button><button data-theme="dark">Dark</button></span>
+  </header>
+
+  
+
+  <h2>The plan</h2>
+  <p class="sub">159 topics in 17 chapters, in the order to learn them. Each one has an example from the real world.</p>
+  <details><summary>Python for AI</summary><p>The tools, as far as this course needs them. Nothing is assumed except that you have programmed before.</p><ul><li>Python basics: <span>A small shop&#x27;s sales, read, added up and printed</span></li><li>Arrays with numpy: <span>A photo as a grid of numbers, made brighter and cropped</span></li><li>Tables with pandas: <span>A year of weather records, cleaned and grouped by month</span></li><li>Charts: <span>The same weather, as pictures that tell the truth and as ones that mislead</span></li></ul></details>
+<details><summary>The mathematics</summary><p>Only what the later chapters use, always counted on a small example first.</p><ul><li>Vectors and similarity: <span>Which two friends like the same films</span></li><li>Matrices: <span>A recipe book: ingredients for any number of guests</span></li><li>Slopes and gradients: <span>Walking down a foggy hill to the valley</span></li><li>Gradient descent: <span>Finding the best price for lemonade</span></li><li>Probability: <span>A doctor&#x27;s test: how sure is a positive result</span></li><li>Distributions and sampling: <span>How long will the bus take</span></li><li>Statistics: <span>Is the new web page better, or was it luck</span></li><li>Information and entropy: <span>Guessing an animal with as few questions as possible</span></li></ul></details>
+<details><summary>Classic AI</summary><p>Before machines learned, people wrote the rules and let the machine search.</p><ul><li>State space search: <span>The way out of a maze</span></li><li>A star search: <span>The shortest drive between two towns</span></li><li>Game playing: <span>Noughts and crosses that never loses</span></li><li>Local search: <span>A timetable with as few clashes as possible</span></li><li>Constraint satisfaction: <span>Colouring a map, and solving a sudoku</span></li><li>Logic and inference: <span>A detective who draws conclusions</span></li><li>Expert system: <span>A mechanic&#x27;s rules for a car that will not start</span></li><li>Planning: <span>A robot that packs a suitcase</span></li><li>Knowledge graph: <span>Who is related to whom in a big family</span></li><li>Rule based chatbot: <span>A listener that turns your words into questions</span></li><li>Genetic algorithm: <span>Packing a rucksack by evolution</span></li><li>Uncertain reasoning: <span>Did it rain, or was the sprinkler on</span></li></ul></details>
+<details><summary>Machine learning</summary><p>The rules are no longer written; they are found in examples.</p><ul><li>Learning from examples: <span>Training, validation and test data: an exam with unseen questions</span></li><li>Linear regression: <span>The price of a flat from its size</span></li><li>Overfitting and regularisation: <span>A student who learns the answers by heart</span></li><li>Logistic regression: <span>Will this customer leave</span></li><li>Measuring a classifier: <span>A smoke alarm: missed fires against false alarms</span></li><li>Nearest neighbours: <span>Which fruit is this</span></li><li>Naive bayes: <span>Sorting out spam mail</span></li><li>Decision tree: <span>Should we play tennis today</span></li><li>Random forest: <span>Asking a crowd of advisers</span></li><li>Gradient boosting: <span>Each helper corrects the one before</span></li><li>Support vector machine: <span>The widest street between two villages</span></li><li>K means clustering: <span>Grouping customers nobody has labelled</span></li><li>Other clustering: <span>Finding hot spots of any shape on a city map</span></li><li>Mixture models: <span>Two kinds of customers behind one curve</span></li><li>Principal components: <span>A shadow that shows the most</span></li><li>Anomaly detection: <span>The odd payment on a card</span></li><li>Recommender: <span>Films for people like you</span></li><li>Time series forecast: <span>Ice cream sales next week</span></li><li>Features and pipelines: <span>From a messy table to a model that can be trusted</span></li><li>Model selection: <span>Choosing fairly between many models</span></li></ul></details>
+<details><summary>Neural networks</summary><p>Many small, simple units that learn together.</p><ul><li>Perceptron: <span>One neuron that says yes or no</span></li><li>Multilayer network: <span>The puzzle one neuron cannot solve</span></li><li>Backpropagation: <span>Who is to blame for the mistake</span></li><li>Automatic gradients: <span>A small engine that works out every slope by itself</span></li><li>Activations and starting values: <span>Why some networks never begin to learn</span></li><li>Optimisers: <span>Different ways down the same hill</span></li><li>Training loop: <span>Reading handwritten digits</span></li><li>Dropout and normalisation: <span>A team that does not depend on one player</span></li><li>Deep learning framework: <span>The same network with tensors on the graphics chip</span></li><li>Graph network: <span>Guessing interests from friendships</span></li></ul></details>
+<details><summary>Seeing</summary><p>Networks that look at pictures.</p><ul><li>Convolution: <span>A small window that slides over a photo</span></li><li>Convolutional network: <span>Handwritten digits, much better</span></li><li>Residual network: <span>A shortcut that makes very deep networks work</span></li><li>Transfer learning: <span>A model that already knows pictures learns your pets</span></li><li>Object detection: <span>Where are the cars in the street</span></li><li>Segmentation: <span>Which pixels are road</span></li></ul></details>
+<details><summary>Words and sequences</summary><p>Language and other things that come in order, before the transformer.</p><ul><li>Text to numbers: <span>Which news article is about what</span></li><li>N gram language model: <span>A phone that guesses the next word</span></li><li>Word embeddings: <span>Words that are used alike lie close together</span></li><li>Recurrent network: <span>Reading a sentence with a memory</span></li><li>Long short term memory: <span>A memory that decides what to keep</span></li><li>Sequence to sequence: <span>Translating dates into one format</span></li><li>Attention: <span>Looking back at the right word</span></li></ul></details>
+<details><summary>Learning by trying</summary><p>No examples, only rewards.</p><ul><li>Bandits: <span>Which of three cafes is best</span></li><li>Value iteration: <span>A robot on a small grid with a hole</span></li><li>Q learning: <span>A taxi that learns its town</span></li><li>Deep q network: <span>Balancing a pole</span></li><li>Policy gradients: <span>Learning the habit directly</span></li><li>Actor critic: <span>A player and a coach</span></li><li>Tree search and self play: <span>A game learned only by playing against itself</span></li></ul></details>
+<details><summary>Transformers</summary><p>The design behind today&#x27;s models, built piece by piece.</p><ul><li>Tokeniser: <span>Cutting text into useful pieces</span></li><li>Self attention: <span>Every word looks at every other word</span></li><li>Many heads: <span>Several readers, each looking for something else</span></li><li>Positions: <span>The same words in another order</span></li><li>Transformer block: <span>The brick that is stacked</span></li><li>Encoder model: <span>Filling in the missing word</span></li><li>Decoder model: <span>A tiny model that writes short stories</span></li><li>Choosing the next word: <span>Careful or adventurous writing</span></li><li>Remembering earlier work: <span>Why the second word comes faster than the first</span></li><li>Vision transformer: <span>A picture read as a row of tiles</span></li></ul></details>
+<details><summary>Making pictures</summary><p>Models that create something new.</p><ul><li>Autoencoder: <span>Squeezing a digit through a narrow door</span></li><li>Variational autoencoder: <span>Digits that nobody ever wrote</span></li><li>Adversarial network: <span>A forger against an expert</span></li><li>Diffusion: <span>Taking noise away, a little at a time</span></li><li>Flow matching: <span>The straight way from noise to a picture</span></li><li>Pictures from words: <span>Telling the model what to draw</span></li></ul></details>
+<details><summary>Large language models</summary><p>How a big model is made, from raw text to one that reasons.</p><ul><li>Training data: <span>Cleaning a pile of web pages</span></li><li>Pretraining: <span>A small model trained from nothing on this computer</span></li><li>Scaling laws: <span>Bigger model or more text</span></li><li>Mixture of experts: <span>Only the right specialists answer</span></li><li>Long texts: <span>Reading a whole book at once</span></li><li>State space models: <span>A reader that needs no looking back</span></li><li>Running an open model: <span>A real model on this computer, without the internet</span></li><li>Running a very big model: <span>The same questions for a model that fills several graphics chips</span></li><li>Instruction tuning: <span>From finishing sentences to answering questions</span></li><li>Low rank adaptation: <span>A small add-on instead of a new model</span></li><li>Learning from preferences: <span>Which of two answers do people like better</span></li><li>Direct preference training: <span>The same without a separate judge</span></li><li>Reasoning models: <span>Thinking before answering, and rewards for right answers</span></li><li>Distillation: <span>A big teacher and a small pupil</span></li><li>Quantisation: <span>The same model in a quarter of the memory</span></li><li>Speculative decoding: <span>A quick helper guesses, the big model checks</span></li><li>Measuring language models: <span>A fair exam for a model</span></li></ul></details>
+<details><summary>Hearing, seeing and speaking</summary><p>One model for text, pictures, sound and video.</p><ul><li>Pictures and words together: <span>Searching photos with a sentence</span></li><li>Vision language model: <span>Asking questions about a receipt</span></li><li>Speech recognition: <span>Writing down a voice message</span></li><li>Speech synthesis: <span>Reading a story aloud</span></li><li>Video and world models: <span>Guessing what happens next in a small world</span></li></ul></details>
+<details><summary>Building with models</summary><p>What an AI programmer does every day.</p><ul><li>Calling a model: <span>One program for local models and for paid services</span></li><li>Prompts: <span>The same question, asked badly and well</span></li><li>Structured answers: <span>An invoice turned into clean data</span></li><li>Embedding search: <span>Finding a recipe by meaning</span></li><li>Vector index: <span>Finding it among a million, without looking at all</span></li><li>Splitting documents: <span>Cutting a manual into pieces that make sense</span></li><li>Answers from documents: <span>A help desk that quotes its source</span></li><li>Better retrieval: <span>Two kinds of search, and a second look at the results</span></li><li>Graph retrieval: <span>Questions that need several documents</span></li><li>Context engineering: <span>What to put in front of the model, and what to leave out</span></li><li>Evaluation: <span>Knowing whether a change made it better</span></li><li>Saving calls: <span>Not paying twice for the same question</span></li><li>Fine tune or retrieve: <span>The same task, solved three ways and compared</span></li></ul></details>
+<details><summary>Agents</summary><p>Models that use tools and work towards a goal.</p><ul><li>Tool use: <span>A model that can use a calculator and a calendar</span></li><li>Agent loop: <span>Think, act, look at the result</span></li><li>Agent memory: <span>An assistant that remembers last week</span></li><li>Agent planning: <span>Planning a trip, and changing the plan</span></li><li>Tool protocol: <span>Tools that any assistant can plug in: a server and a client of the Model Context Protocol</span></li><li>Agent workflows: <span>A process with fixed steps and a person who approves</span></li><li>Several agents: <span>A writer, a checker and a coordinator</span></li><li>Coding agent: <span>Repairing a small program until its tests pass</span></li><li>Computer use: <span>Filling in a form on a test page</span></li><li>Prompt injection: <span>A letter with hidden orders, and how to stay safe</span></li><li>Measuring agents: <span>Did it reach the goal, and what did it cost</span></li></ul></details>
+<details><summary>Running AI for real</summary><p>From a notebook to a service that people rely on.</p><ul><li>Experiment tracking: <span>Which settings gave that good result</span></li><li>Data versions and checks: <span>The day the data changed</span></li><li>Serving a model: <span>A model behind a web address</span></li><li>Batching and streaming: <span>Many visitors at the same time</span></li><li>Watching a model: <span>Noticing that the world has changed</span></li><li>Tracing and cost: <span>What did this answer cost</span></li><li>Tests for ai: <span>A change that may not make things worse</span></li><li>Training on many machines: <span>How work is shared, shown on one computer</span></li><li>Serving on many graphics chips: <span>A thousand visitors and one very big model</span></li><li>Small devices: <span>The same model on a phone-sized budget</span></li></ul></details>
+<details><summary>Trust and safety</summary><p>What can go wrong, how to measure it, and what to do.</p><ul><li>Fairness: <span>A loan model that treats two groups differently</span></li><li>Explaining a decision: <span>Why was I turned down</span></li><li>Fooled models: <span>A panda that becomes something else</span></li><li>Privacy: <span>Learning from data without giving it away</span></li><li>Invented answers: <span>Noticing when a model makes things up</span></li><li>Looking inside: <span>What a single unit has learned</span></li><li>Red teaming: <span>Attacking your own assistant before others do</span></li><li>Rules and licences: <span>What may be built, with whose data and models</span></li></ul></details>
+<details><summary>Putting it together</summary><p>Larger projects that join the chapters.</p><ul><li>Tiny assistant from nothing: <span>Tokeniser, training, tuning and chat, all your own</span></li><li>Company help desk: <span>Documents, retrieval, evaluation and service</span></li><li>Research agent: <span>Finds, reads, compares and cites</span></li><li>Voice assistant: <span>Hears, thinks, uses tools and speaks, all on this computer</span></li><li>Game master: <span>Self-play, a language model and a picture maker in one game</span></li></ul></details>
+</div>
+<script>
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  function theme(name) {
+    root.setAttribute("data-theme", name);
+    try { localStorage.setItem("story-theme", name); } catch (e) {}
+    document.querySelectorAll("#theme button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.theme === name)); });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem("story-theme"); } catch (e) {}
+  theme(saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+  document.querySelectorAll("#theme button").forEach(function (b) { b.onclick = function () { theme(b.dataset.theme); }; });
+  var find = document.getElementById("find");
+  if (find) find.oninput = function () {
+    var words = find.value.toLowerCase().split(/\s+/).filter(Boolean), any = false;
+    document.querySelectorAll(".cat").forEach(function (cat) {
+      var title = cat.querySelector("h2").textContent, shown = false;
+      cat.querySelectorAll(".card").forEach(function (card) {
+        var text = (title + " " + card.textContent).toLowerCase();
+        card.hidden = !words.every(function (w) { return text.indexOf(w) >= 0; });
+        shown = shown || !card.hidden;
+      });
+      cat.hidden = !shown; any = any || shown;
+    });
+    document.getElementById("none").hidden = any;
+  };
+})();
+</script>
+</body>
+</html>
