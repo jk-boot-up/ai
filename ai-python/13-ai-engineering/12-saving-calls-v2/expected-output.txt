@@ -1,0 +1,23 @@
+It survives the night
+  in the evening: 1 call for: When are you open?
+  switched off and on again, the same question: 0 calls
+
+Twenty at the same moment
+  20 people ask the same thing at once: 1 call
+
+Alike by meaning
+  When are you open? / What are your opening hours? 0.73
+  How can I extend a book? / Can I keep my book longer? 0.69
+  How can I extend a book? / How can I return a book? 0.55
+
+How strict should it be
+  limit   calls   wrong answers
+    0.9      24               0
+    0.7      19               1
+    0.6      16               2
+    0.5      13               2
+  24 questions, and 6 different things that people want to know
+
+Have a second look
+  How can I extend a book? / How can I return a book? the same? no
+  limit 0.5 with a check by the small model at home: 23 calls, 0 wrong answers
