@@ -1,0 +1,21 @@
+A notebook for two
+  12 attempts, 6 by Mia and 6 by Tom
+  all with the same data: yes
+
+The best three
+   5 bends, calm 0.001  off by 8.25, by Tom
+  12 bends, calm 0.001  off by 8.38, by Tom
+  12 bends, calm 0.1    off by 8.44, by Tom
+
+Ask the notebook
+  metrics.off < 8.5: 3 attempts
+  params.bends = '12' and metrics.off < 8.5: 2 attempts
+  tags.who = 'Mia' and metrics.off > 12: 4 attempts
+
+The simplest one that is good enough
+  the best is off by 8.25, and its five exams differ by 0.71
+  the choice: 5 bends, calm 0.001, off by 8.25
+
+Out of the cupboard
+  the model of this attempt has 6 weights
+  on a warm day, it says: 88 ice creams

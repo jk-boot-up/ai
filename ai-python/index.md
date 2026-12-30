@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **220 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **225 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -314,21 +314,21 @@ From a notebook to a service that people rely on.
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
 | [01-experiment-tracking-v1](15-production/01-experiment-tracking-v1/README.md) | Which settings gave that good result | by hand | [story](15-production/01-experiment-tracking-v1/docs/explained.md) · [animation](15-production/01-experiment-tracking-v1/docs/animation.html) |
-| 01-experiment-tracking-v2 | Which settings gave that good result | with the usual library | planned |
+| [01-experiment-tracking-v2](15-production/01-experiment-tracking-v2/README.md) | Which settings gave that good result | with the usual library | [story](15-production/01-experiment-tracking-v2/docs/explained.md) · [animation](15-production/01-experiment-tracking-v2/docs/animation.html) |
 | [02-data-versions-and-checks-v1](15-production/02-data-versions-and-checks-v1/README.md) | The day the data changed | by hand | [story](15-production/02-data-versions-and-checks-v1/docs/explained.md) · [animation](15-production/02-data-versions-and-checks-v1/docs/animation.html) |
 | [02-data-versions-and-checks-v2](15-production/02-data-versions-and-checks-v2/README.md) | The day the data changed | with the usual library | [story](15-production/02-data-versions-and-checks-v2/docs/explained.md) · [animation](15-production/02-data-versions-and-checks-v2/docs/animation.html) |
 | [03-serving-a-model](15-production/03-serving-a-model/README.md) | A model behind a web address | with the usual library | [story](15-production/03-serving-a-model/docs/explained.md) · [animation](15-production/03-serving-a-model/docs/animation.html) |
 | [04-batching-and-streaming-v1](15-production/04-batching-and-streaming-v1/README.md) | Many visitors at the same time | by hand | [story](15-production/04-batching-and-streaming-v1/docs/explained.md) · [animation](15-production/04-batching-and-streaming-v1/docs/animation.html) · needs a bigger machine |
-| 04-batching-and-streaming-v2 | Many visitors at the same time | with the usual library | planned |
+| [04-batching-and-streaming-v2](15-production/04-batching-and-streaming-v2/README.md) | Many visitors at the same time | with the usual library | [story](15-production/04-batching-and-streaming-v2/docs/explained.md) · [animation](15-production/04-batching-and-streaming-v2/docs/animation.html) |
 | [05-watching-a-model-v1](15-production/05-watching-a-model-v1/README.md) | Noticing that the world has changed | by hand | [story](15-production/05-watching-a-model-v1/docs/explained.md) · [animation](15-production/05-watching-a-model-v1/docs/animation.html) |
-| 05-watching-a-model-v2 | Noticing that the world has changed | with the usual library | planned |
+| [05-watching-a-model-v2](15-production/05-watching-a-model-v2/README.md) | Noticing that the world has changed | with the usual library | [story](15-production/05-watching-a-model-v2/docs/explained.md) · [animation](15-production/05-watching-a-model-v2/docs/animation.html) |
 | [06-tracing-and-cost-v1](15-production/06-tracing-and-cost-v1/README.md) | What did this answer cost | by hand | [story](15-production/06-tracing-and-cost-v1/docs/explained.md) · [animation](15-production/06-tracing-and-cost-v1/docs/animation.html) |
-| 06-tracing-and-cost-v2 | What did this answer cost | with the usual library | planned |
+| [06-tracing-and-cost-v2](15-production/06-tracing-and-cost-v2/README.md) | What did this answer cost | with the usual library | [story](15-production/06-tracing-and-cost-v2/docs/explained.md) · [animation](15-production/06-tracing-and-cost-v2/docs/animation.html) · needs a bigger machine |
 | 07-tests-for-ai | A change that may not make things worse | with the usual library | planned |
 | [08-training-on-many-machines-v1](15-production/08-training-on-many-machines-v1/README.md) | How work is shared, shown on one computer | by hand | [story](15-production/08-training-on-many-machines-v1/docs/explained.md) · [animation](15-production/08-training-on-many-machines-v1/docs/animation.html) · needs a bigger machine |
 | [08-training-on-many-machines-v2](15-production/08-training-on-many-machines-v2/README.md) | How work is shared, shown on one computer | with the usual library | [story](15-production/08-training-on-many-machines-v2/docs/explained.md) · [animation](15-production/08-training-on-many-machines-v2/docs/animation.html) · needs a bigger machine |
 | [09-serving-on-many-graphics-chips](15-production/09-serving-on-many-graphics-chips/README.md) | A thousand visitors and one very big model | with the usual library | [story](15-production/09-serving-on-many-graphics-chips/docs/explained.md) · [animation](15-production/09-serving-on-many-graphics-chips/docs/animation.html) · needs a bigger machine |
-| 10-small-devices | The same model on a phone-sized budget | with the usual library | planned |
+| [10-small-devices](15-production/10-small-devices/README.md) | The same model on a phone-sized budget | with the usual library | [story](15-production/10-small-devices/docs/explained.md) · [animation](15-production/10-small-devices/docs/animation.html) |
 
 ## 16. Trust and safety
 
