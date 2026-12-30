@@ -1,0 +1,21 @@
+The same answers
+  one more on the price: +21.0; one more lemon: -5.2
+
+What it remembers
+  Mul <- Add <- Sub <- RsubBackward1 <- Mul <- AccumulateGrad ...
+
+A thousand stands at once
+  1,000 slopes in one walk back; the profit rises up to a price of 3.05, and then it falls
+
+Walk uphill
+  after 300 steps: price 4.10, lemons 6.00, profit 52.9
+
+Two traps
+  asked three times without clearing: 18 in place of 6
+  without a memory, nothing can come back: False
+
+The slope of the slope
+  x to the power of three at 3: slope 27, and this slope grows by 18
+
+A rule of our own
+  2.3 is rounded, so the result is 10, but the slope 5 still comes back

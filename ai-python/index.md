@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **70 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **74 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -105,11 +105,11 @@ Many small, simple units that learn together.
 | [02-multilayer-network](05-neural-networks/02-multilayer-network/README.md) | The puzzle one neuron cannot solve | by hand | [story](05-neural-networks/02-multilayer-network/docs/explained.md) · [animation](05-neural-networks/02-multilayer-network/docs/animation.html) |
 | [03-backpropagation](05-neural-networks/03-backpropagation/README.md) | Who is to blame for the mistake | by hand | [story](05-neural-networks/03-backpropagation/docs/explained.md) · [animation](05-neural-networks/03-backpropagation/docs/animation.html) |
 | [04-automatic-gradients-v1](05-neural-networks/04-automatic-gradients-v1/README.md) | A small engine that works out every slope by itself | by hand | [story](05-neural-networks/04-automatic-gradients-v1/docs/explained.md) · [animation](05-neural-networks/04-automatic-gradients-v1/docs/animation.html) |
-| 04-automatic-gradients-v2 | A small engine that works out every slope by itself | with the usual library | planned |
+| [04-automatic-gradients-v2](05-neural-networks/04-automatic-gradients-v2/README.md) | A small engine that works out every slope by itself | with the usual library | [story](05-neural-networks/04-automatic-gradients-v2/docs/explained.md) · [animation](05-neural-networks/04-automatic-gradients-v2/docs/animation.html) |
 | [05-activations-and-starting-values-v1](05-neural-networks/05-activations-and-starting-values-v1/README.md) | Why some networks never begin to learn | by hand | [story](05-neural-networks/05-activations-and-starting-values-v1/docs/explained.md) · [animation](05-neural-networks/05-activations-and-starting-values-v1/docs/animation.html) |
-| 05-activations-and-starting-values-v2 | Why some networks never begin to learn | with the usual library | planned |
-| 06-optimisers-v1 | Different ways down the same hill | by hand | planned |
-| 06-optimisers-v2 | Different ways down the same hill | with the usual library | planned |
+| [05-activations-and-starting-values-v2](05-neural-networks/05-activations-and-starting-values-v2/README.md) | Why some networks never begin to learn | with the usual library | [story](05-neural-networks/05-activations-and-starting-values-v2/docs/explained.md) · [animation](05-neural-networks/05-activations-and-starting-values-v2/docs/animation.html) |
+| [06-optimisers-v1](05-neural-networks/06-optimisers-v1/README.md) | Different ways down the same hill | by hand | [story](05-neural-networks/06-optimisers-v1/docs/explained.md) · [animation](05-neural-networks/06-optimisers-v1/docs/animation.html) |
+| [06-optimisers-v2](05-neural-networks/06-optimisers-v2/README.md) | Different ways down the same hill | with the usual library | [story](05-neural-networks/06-optimisers-v2/docs/explained.md) · [animation](05-neural-networks/06-optimisers-v2/docs/animation.html) |
 | 07-training-loop-v1 | Reading handwritten digits | by hand | planned |
 | 07-training-loop-v2 | Reading handwritten digits | with the usual library | planned |
 | 08-dropout-and-normalisation-v1 | A team that does not depend on one player | by hand | planned |
