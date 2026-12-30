@@ -1,0 +1,26 @@
+Four quiet days
+  takings: 2,868, 2,805, 2,822, 2,588 euros
+
+The day the data changed
+  takings on day 5: 71,012 euros
+  no error message, and all programs are running
+
+A guard at the door
+  learned from 1,600 good rows: a price lies between 0.21 and 4.18
+  day 4: 0 rows have to wait outside
+  day 5: 99 rows have to wait outside
+    price is out of range: 99
+    kind is missing: 23
+
+Stop or let through
+  25% are bad, more than 5%, so everything stops: yes
+  they all come from till 3
+
+Every state has a name
+  1c1cafbd  as delivered: 71,012 euros
+  9c9b39e6  cents turned into euros: 2,499 euros
+  keep the same again: 1c1cafbd, still 2 states in the archive
+
+What is different
+  new: 0, gone: 23, changed: 76
+  after the repair, 0 rows have to wait outside

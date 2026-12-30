@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **184 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **186 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -315,14 +315,14 @@ From a notebook to a service that people rely on.
 | --- | --- | --- | --- |
 | [01-experiment-tracking-v1](15-production/01-experiment-tracking-v1/README.md) | Which settings gave that good result | by hand | [story](15-production/01-experiment-tracking-v1/docs/explained.md) · [animation](15-production/01-experiment-tracking-v1/docs/animation.html) |
 | 01-experiment-tracking-v2 | Which settings gave that good result | with the usual library | planned |
-| 02-data-versions-and-checks-v1 | The day the data changed | by hand | planned |
+| [02-data-versions-and-checks-v1](15-production/02-data-versions-and-checks-v1/README.md) | The day the data changed | by hand | [story](15-production/02-data-versions-and-checks-v1/docs/explained.md) · [animation](15-production/02-data-versions-and-checks-v1/docs/animation.html) |
 | 02-data-versions-and-checks-v2 | The day the data changed | with the usual library | planned |
 | 03-serving-a-model | A model behind a web address | with the usual library | planned |
 | [04-batching-and-streaming-v1](15-production/04-batching-and-streaming-v1/README.md) | Many visitors at the same time | by hand | [story](15-production/04-batching-and-streaming-v1/docs/explained.md) · [animation](15-production/04-batching-and-streaming-v1/docs/animation.html) · needs a bigger machine |
 | 04-batching-and-streaming-v2 | Many visitors at the same time | with the usual library | planned |
 | [05-watching-a-model-v1](15-production/05-watching-a-model-v1/README.md) | Noticing that the world has changed | by hand | [story](15-production/05-watching-a-model-v1/docs/explained.md) · [animation](15-production/05-watching-a-model-v1/docs/animation.html) |
 | 05-watching-a-model-v2 | Noticing that the world has changed | with the usual library | planned |
-| 06-tracing-and-cost-v1 | What did this answer cost | by hand | planned |
+| [06-tracing-and-cost-v1](15-production/06-tracing-and-cost-v1/README.md) | What did this answer cost | by hand | [story](15-production/06-tracing-and-cost-v1/docs/explained.md) · [animation](15-production/06-tracing-and-cost-v1/docs/animation.html) |
 | 06-tracing-and-cost-v2 | What did this answer cost | with the usual library | planned |
 | 07-tests-for-ai | A change that may not make things worse | with the usual library | planned |
 | 08-training-on-many-machines-v1 | How work is shared, shown on one computer | by hand | planned |
