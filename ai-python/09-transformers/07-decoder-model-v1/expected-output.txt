@@ -1,0 +1,25 @@
+A book of short stories
+  ben had a red drum . one day ben lost the drum . a neighbour found it near the lake . ben took the drum home and was happy .
+  400 stories, 47 different words
+
+Before the training
+  29,504 weights, all of them by chance
+  mia bed tom policeman doll ida home mia postman ball ...
+
+Always guess the next word
+  after   1 steps: surprise 3.81
+  after  50 steps: surprise 0.42
+  after 100 steps: surprise 0.24
+  after 300 steps: surprise 0.24
+
+It writes
+  mia had a red ball . one day mia lost the ball . a neighbour found it under the bed . mia took the ball home and was happy .
+  ben had a yellow kite . one day ben lost the kite . the baker found it under the bed . ben took the kite home and was happy .
+
+Does it make sense
+  93 of 100 stories make sense, and 88 of 100 were not in the book
+
+How sure is it
+  tom had a ... blue 23%, green 22%, red 22%
+  tom had a blue boat . one day tom lost the ... boat 99%, ball 0%, kite 0%
+  tom had a blue boat . one day tom ... lost 100%, a 0%, day 0%
