@@ -1,0 +1,25 @@
+One question
+  the visitor sees one answer, after 2.7 seconds
+  behind it there were 3 steps
+
+The receipt
+  question                 2.7 s    3.27 cents
+    search                 0.2 s    0.00 cents
+    write, attempt 1       2.1 s    2.75 cents
+    check                  0.4 s    0.53 cents
+
+A whole day
+  1,000 questions cost 75.51 euros, half of them less than 3.0 cents each
+  the most expensive one cost 216 cents
+
+Where does the money go
+  the 50 most expensive questions make up 58% of the bill
+  the worst one was written 30 times
+  writing: 87%, checking: 13%
+  6.2 million words were read, and 0.3 million written
+
+A purse for each question
+  at most   the day   broken off
+  no limit  75.51 €            0
+  20 cents  42.20 €           44
+  10 cents  36.76 €           51
