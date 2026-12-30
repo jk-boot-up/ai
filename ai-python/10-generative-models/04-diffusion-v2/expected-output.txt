@@ -1,0 +1,44 @@
+A digit disappears
+        ##::               ##oo  ::     ..::  OOOO  ##     ::OO  ooOO::##
+      ::##               oo##..  ..     ..  ooOOoo..::::   ::::oo::##ooOOOO
+      OOoo             ..oo......       ..oo::  oo::  ..   oo##..  ##OO::oo
+      ##::           ..oo##....  oo     ::####  oo::##     OO####  ##OO##::
+    ..##oooo..           ##OOoo..         ..ooOOoo..::     ..::..OOoo::OO
+      ##OOOO##::         ####oo##oo..     ..####..OOOOoo   ::oooo##  ooOO##
+      ##oo..OOOO       ooOOoo::  ##       ##oo::oo  ##     ..##..::OO  ##::
+        OO##OO..     ..    ##OOoooo::   oo    ##::::##OO   ##    ##  ..####
+
+Which part is fog
+  433,728 weights; the error falls from 1.15 to 0.18
+
+Out of the fog
+      ::..##OO..         ::oo##OO           ::OO##OO           ooOO####
+  oo  OOOOoo####::   ..  ####oo##OO         ####OO##::         ####OO##::
+      OO##OO  ..##       ##OOoo    ##       OOoooo..  ::       OO::oo::
+  ##..::oo######     ::  ::oo####OO     ..  ..OO##OO::         ..OO##OO..
+  ..::..ooOOoo##OO     ....oo##oooo..       ..oo##OO::         ..oo##OO..
+  ::##::ooOO##         ::::..OO##         ......OO##           ....OO##
+    ####oo::..OO..     oo##OOoo..::       ::OOOOoo..         ..OOOOOO..
+  ..######    ##..     ::####    OO       ..####..  ::         OO##::
+  after 10 of 40 steps:   0% are clear digits
+  after 20 of 40 steps:   0% are clear digits
+  after 30 of 40 steps:   0% are clear digits
+  after 40 of 40 steps:  61% are clear digits
+
+New digits
+      ::OO##OO             ::##           ..######               OO##::
+      ####oo..           ..##::           ####..OO::           oo##OOOO
+      ##oo               ##oo  ....       ##..  ##..         ..OO    oo
+    oo####OO::         oo##    OO::         ::OOOO           ::##    ::::
+    ..OOOOOO##         oo##::OOOO..           ##..           ::OO    ::::
+      ......##::       ..oo####::           ::##..           ::##  ..##..
+      ..::####..           oo##           ..##OO##OO..         ####::##
+      ::##OO..             ::##           ..######oo::           oo####
+  all ten digits occur: True, the rarest 48 and the most frequent 74 times
+  copies of a digit from the book: 0 of 1,000
+
+How many steps
+   1 step :   0% clear
+   3 steps:  61% clear
+  10 steps:  63% clear
+  40 steps:  61% clear
