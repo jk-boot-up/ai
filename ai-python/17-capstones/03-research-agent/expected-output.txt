@@ -1,0 +1,33 @@
+Without a library
+  The lighthouse at Cape Morrow is over 100 feet tall. It was built in 1885 by the Cape Cod Light House Association.
+
+Find
+  8 papers, and 4 questions about the lighthouse at Cape Morrow
+  How tall is the lighthouse, in metres?
+    [1] Report of the harbour office, 2021
+    [2] Travel guide to the coast, 1996
+    [3] Building file from the town archive, 1874
+    [4] School book about the region, 2004
+
+Read
+  16 readings, 9 notes with a sentence that really stands there
+    [1] 41 metres: It is 41 metres tall.
+    [2] 52 metres: With its 52 metres, it is the tallest on this coast.
+
+Compare
+  height: 41 metres, from [1]
+    but [2], retold in 1996, says 52 metres
+  year: 1874, from [3], [4]
+    but [5], retold in 2015, says 1901
+  builder: Marta Lindqvist, from [3]
+    but [5], retold in 2015, says Peter Holm
+  lamp: switched off, from [1], [6]
+
+Write
+  The lighthouse at Cape Morrow stands 41 metres tall [1].  (proved)
+  It was built in 1874 [3].  (proved)
+  The builder of the lighthouse was Marta Lindqvist [3].  (proved)
+  The lamp was switched off in 2023 [1].  (not in the source: 2023)
+
+A forger
+  The lighthouse at Cape Morrow stands 45 metres tall [1].  (not in the source: 45)

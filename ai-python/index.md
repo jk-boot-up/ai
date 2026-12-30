@@ -1,6 +1,6 @@
 # AI in Python: all projects
 
-In learning order. **237 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
+In learning order. **238 of 241 projects are finished.** What every project has to be is in [SPEC.md](../SPEC.md).
 
 ## 1. Python for AI
 
@@ -358,6 +358,6 @@ Larger projects that join the chapters.
 | --- | --- | --- | --- |
 | 01-tiny-assistant-from-nothing | Tokeniser, training, tuning and chat, all your own | one form | planned |
 | [02-company-help-desk](17-capstones/02-company-help-desk/README.md) | Documents, retrieval, evaluation and service | one form | [story](17-capstones/02-company-help-desk/docs/explained.md) · [animation](17-capstones/02-company-help-desk/docs/animation.html) · needs a bigger machine |
-| 03-research-agent | Finds, reads, compares and cites | one form | planned |
+| [03-research-agent](17-capstones/03-research-agent/README.md) | Finds, reads, compares and cites | one form | [story](17-capstones/03-research-agent/docs/explained.md) · [animation](17-capstones/03-research-agent/docs/animation.html) · needs a bigger machine |
 | 04-voice-assistant | Hears, thinks, uses tools and speaks, all on this computer | one form | planned |
 | 05-game-master | Self-play, a language model and a picture maker in one game | one form | planned |
