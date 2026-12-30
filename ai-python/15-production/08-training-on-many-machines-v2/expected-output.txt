@@ -1,0 +1,20 @@
+Two programs meet
+  program A brings 10, and afterwards it knows the sum: 30
+  program B brings 20, and afterwards it knows the sum: 30
+
+Train together
+  512 examples, 256 for each program, 5,313 weights
+  error before 1.534, after 60 rounds 0.419
+  both have the same weights: yes
+
+The same as alone
+  one program with all the examples: error 0.419
+  largest difference between the weights: less than a hundred-thousandth
+
+One of them disappears
+  program B is gone in round 50, and the others get through: no
+  what is left: saved.pt
+
+Go on from the last save
+  both begin again after round 40
+  error after 60 rounds: 0.419
