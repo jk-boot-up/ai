@@ -1,0 +1,2 @@
+# Needed from the chapter about neural networks on. Install after base.txt.
+torch==2.16.0
