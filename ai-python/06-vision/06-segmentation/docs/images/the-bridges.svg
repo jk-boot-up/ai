@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402 224" width="402" height="224" role="img"><rect width="402" height="224" rx="12" fill="#0f172a"/><rect x="25" y="25" width="116" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="83" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">32, sharp</text>
+<rect x="143" y="25" width="116" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="201" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">bridge</text>
+<rect x="261" y="25" width="116" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="319" y="46" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">32, exact</text>
+<rect x="25" y="69" width="116" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="83" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">16</text>
+<rect x="143" y="69" width="116" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="201" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">bridge</text>
+<rect x="261" y="69" width="116" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="319" y="90" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">16</text>
+<rect x="25" y="113" width="116" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="83" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">8</text>
+<rect x="143" y="113" width="116" height="42" rx="3" style="fill:none;stroke:#475569;stroke-width:1.5"/>
+<text x="201" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#94a3b8">bridge</text>
+<rect x="261" y="113" width="116" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="319" y="134" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">8</text>
+<rect x="25" y="157" width="116" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<rect x="143" y="157" width="116" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="201" y="178" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">4: the whole</text>
+<rect x="261" y="157" width="116" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/></svg>
