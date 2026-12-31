@@ -1,0 +1,22 @@
+A question and an answer
+  Which book would you give to a child who loves the sea? Answer in one short sentence.
+  A book that would be perfect for a child who loves the sea is *"The Sea and the Sand"* by David Wiesner.
+
+What was sent
+  model     the name of the small model on this computer
+  messages  user: Which book would you give ...
+  options   temperature 0, seed 1
+  read 35 pieces, wrote 28
+
+Rules first
+  without: I don't have an umbrella, but I can tell you that many people carry umbrellas for rain protection. If you're in a place where it might rain, you might want to bring one! 🌧️
+  with:    Yes, we have umbrellas in the storage room.
+
+It remembers nothing
+  told it the name: I love books about the sea too!
+  asked anew:       Your name is unknown to us.
+  all sent along:   Your name is Olga.
+  read 51 pieces at first, and 74 with everything sent along
+
+When it goes wrong
+  the model says 404: model 'no-such-model' not found

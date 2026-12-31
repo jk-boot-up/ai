@@ -1,0 +1,37 @@
+{
+  "/api/chat 08961b82203573b6" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:27:51.613549Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Yes, we have umbrellas in the storage room.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":911185458,\"load_duration\":4471458,\"prompt_eval_count\":43,\"prompt_eval_cached_count\":1,\"prompt_eval_duration\":271462000,\"eval_count\":12,\"eval_duration\":627514000}"
+  },
+  "/api/chat 592307128385fb2f" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:27:47.262252Z\",\"message\":{\"role\":\"assistant\",\"content\":\"A book that would be perfect for a child who loves the sea is *\\\"The Sea and the Sand\\\"* by David Wiesner.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":6756718167,\"load_duration\":4975787000,\"prompt_eval_count\":35,\"prompt_eval_cached_count\":0,\"prompt_eval_duration\":137779000,\"eval_count\":28,\"eval_duration\":1624889000}"
+  },
+  "/api/chat 6c17db1ffdb07546" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:27:52.944746Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Your name is unknown to us.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":565830959,\"load_duration\":1985500,\"prompt_eval_count\":42,\"prompt_eval_cached_count\":24,\"prompt_eval_duration\":166114000,\"eval_count\":8,\"eval_duration\":391782000}"
+  },
+  "/api/chat 6d50b0c6e5061049" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:27:53.610014Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Your name is Olga.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":608774084,\"load_duration\":1821584,\"prompt_eval_count\":74,\"prompt_eval_cached_count\":38,\"prompt_eval_duration\":261260000,\"eval_count\":7,\"eval_duration\":338495000}"
+  },
+  "/api/chat 7a520772577b8544" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:27:50.64274Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I don't have an umbrella, but I can tell you that many people carry umbrellas for rain protection. If you're in a place where it might rain, you might want to bring one! 🌧️\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":2759182000,\"load_duration\":12159458,\"prompt_eval_count\":22,\"prompt_eval_cached_count\":3,\"prompt_eval_duration\":91490000,\"eval_count\":45,\"eval_duration\":2647855000}"
+  },
+  "/api/chat b538fc6036f61568" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:27:52.342302Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I love books about the sea too!\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":532800250,\"load_duration\":1818834,\"prompt_eval_count\":51,\"prompt_eval_cached_count\":24,\"prompt_eval_duration\":95675000,\"eval_count\":9,\"eval_duration\":430227000}"
+  },
+  "/api/chat f030fe69d37e7aad" : {
+    "status" : 404,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"error\":\"model 'no-such-model' not found\"}"
+  }
+}
