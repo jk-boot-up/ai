@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 606 180" width="606" height="180" role="img"><rect width="606" height="180" rx="12" fill="#0f172a"/><line x1="299.595" y1="68" x2="97.16" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="299.595" y1="68" x2="214.04" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="299.595" y1="68" x2="335.85" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="299.595" y1="68" x2="502.03" y2="110" style="stroke:#475569;stroke-width:2"/>
+<rect x="255.085" y="28" width="89.02" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="299.595" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">Invoice</text>
+<rect x="28" y="110" width="138.32" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="97.16" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">seller: text</text>
+<rect x="184.32" y="110" width="59.44" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="214.04" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">date</text>
+<rect x="261.76" y="110" width="148.18" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="335.85" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">items: a list</text>
+<rect x="427.94" y="110" width="148.18" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="502.03" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">total: number</text></svg>

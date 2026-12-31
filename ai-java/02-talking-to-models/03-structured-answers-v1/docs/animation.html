@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structured Answers, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+#voice { max-width: 15em; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Structured Answers</h1><p class="sub">An invoice arrives as a friendly mail. The model fills in a form, Java makes a record of it, and then Java does not believe a word.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="voice" aria-label="Voice"></select>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <p class="sub" id="note" role="status" hidden></p>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "An invoice in a friendly mail", "say": "You have a small workshop, and invoices arrive as mails. Hello, thank you for your order. You get three wooden chairs for forty-five fifty each, and one table for two hundred and ten. Please pay three hundred and forty-six fifty. A person understands this at once. But your bookkeeping program wants fields. Seller, date, items, prices, total. Until now, somebody types this in every evening. Every seller writes a little differently, so a fixed pattern soon fails. Could a language model do the typing?", "caption": "people write text, programs need fields", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 856 96\" width=\"856\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"144\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">a friendly mail<\/text>\n<rect x=\"308\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"428\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">?<\/text>\n<line x1=\"266\" y1=\"48\" x2=\"305\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"305,48 292,41.5 292,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"592\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"712\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">fields for the books<\/text>\n<line x1=\"550\" y1=\"48\" x2=\"589\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"589,48 576,41.5 576,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["Hello! Thank you for your order of 12 March 2026. You get 3 wooden chairs for 45.50 each", "and 1 table for 210.00. Please pay 346.50 to us, the Oak Workshop."]}, {"title": "Asking nicely", "say": "We simply ask. Read the invoice out of the mail. And we get: sure! Here is the invoice from the workshop. Then a line, bold headings, and a list with the chairs. Everything is right, and for a person it even looks pretty. But our program can do nothing with it. Where does the price begin? And look closely: the model has written dollars. There was no currency in the mail at all. Tomorrow, with the next mail, it will look a little different again. We do not want a nice letter. We want a form that has been filled in.", "caption": "pretty, but useless for a program", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 304 180\" width=\"304\" height=\"180\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"25\" y=\"25\" width=\"254\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"152\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">Sure! Here is the invoice<\/text>\n<rect x=\"25\" y=\"69\" width=\"254\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"152\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">three chairs, in dollars<\/text>\n<rect x=\"25\" y=\"113\" width=\"254\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"152\" y=\"134\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">a table<\/text><\/svg>", "printed": ["Sure! Here's the invoice from the Oak Workshop:", "---", "**Invoice for Order Date: 12 March 2026**  ", "**Items Purchased:**  ", "- 3 Wooden Chairs @ $45.50 each  ", "- 1 Table @ $210.00  "]}, {"title": "A form to fill in", "say": "So we give it a form. It says: there is a seller, and that is a text. There is a list of items, each with a name, a whole number, and a price. And there is a total. This is called a schema. Now something clever happens. At each step, the model may only choose word pieces that fit the form. Where a number belongs, it cannot write a word, even if it wanted to. Out comes clean JSON, every time. Java makes a record of it in one line, and the three chairs are now three real objects. That was the hard part, wasn't it?", "caption": "it can only write what fits the form", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 606 180\" width=\"606\" height=\"180\" role=\"img\" style=\"max-width:100%;height:auto\"><line x1=\"299.595\" y1=\"68\" x2=\"97.16\" y2=\"110\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"299.595\" y1=\"68\" x2=\"214.04\" y2=\"110\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"299.595\" y1=\"68\" x2=\"335.85\" y2=\"110\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"299.595\" y1=\"68\" x2=\"502.03\" y2=\"110\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<rect x=\"255.085\" y=\"28\" width=\"89.02\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"299.595\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">Invoice<\/text>\n<rect x=\"28\" y=\"110\" width=\"138.32\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"97.16\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">seller: text<\/text>\n<rect x=\"184.32\" y=\"110\" width=\"59.44\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"214.04\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">date<\/text>\n<rect x=\"261.76\" y=\"110\" width=\"148.18\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"335.85\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">items: a list<\/text>\n<rect x=\"427.94\" y=\"110\" width=\"148.18\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"502.03\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">total: number<\/text><\/svg>", "printed": ["Oak Workshop, 2026-03-12, total 346.50", "  3 x Wooden Chair at 45.50", "  1 x Table at 210.00"]}, {"title": "Java does not believe a word", "say": "No, the hard part comes now. Two more mails arrive. We let Java check each invoice. Do the items really add up to the total? Is the price somewhere in the mail? The workshop is fine, and goes into the books. At the bakery, the rolls and the bread make twenty-four eighty. But the total says twenty-eight forty. Who is wrong here? This time it is not the model! The bakery itself has swapped two digits. The model has read it correctly, and the check has saved you some money. A person will write to the bakery.", "caption": "a sum is quickly checked", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 626 166\" width=\"626\" height=\"166\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"230.72\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">items<\/text>\n<text x=\"379.36\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">total<\/text>\n<text x=\"528\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\"><\/text>\n<text x=\"146.4\" y=\"76\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">Oak Workshop<\/text>\n<rect x=\"157.4\" y=\"55\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"230.72\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">346.50<\/text>\n<rect x=\"306.04\" y=\"55\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"379.36\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">346.50<\/text>\n<rect x=\"454.68\" y=\"55\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"528\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">into the books<\/text>\n<text x=\"146.4\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">Bakery<\/text>\n<rect x=\"157.4\" y=\"99\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"230.72\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">24.80<\/text>\n<rect x=\"306.04\" y=\"99\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"379.36\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">28.40<\/text>\n<rect x=\"454.68\" y=\"99\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"528\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">to a person<\/text><\/svg>", "printed": ["Oak Workshop  goes into the books", "Bakery        to a person: the items make 24.80, but the total says 28.40", "Green Thumb   to a person: the year 2026 is not in the text, the items make 94.80, but the total says 39.50"]}, {"title": "Invented, and in perfect form", "say": "The third mail comes from the garden shop. Five bags of soil, and no date anywhere. What does the model do? It writes: the thirty-first of January. Where does it get that from? From us! In the instructions, we had shown what a date looks like, with exactly this example. It simply copied it. And because it was in full swing, it added seven more bags of soil. Everything is in perfect form. No program would complain. If you only look at the shape, then you now pay for twelve bags.", "caption": "the right shape, and the wrong content", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 493 210\" width=\"493\" height=\"210\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"187.84\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">in the mail<\/text>\n<text x=\"375.52\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">on the form<\/text>\n<text x=\"84\" y=\"76\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">date<\/text>\n<rect x=\"95\" y=\"55\" width=\"185.68\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"187.84\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">no date<\/text>\n<rect x=\"282.68\" y=\"55\" width=\"185.68\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"375.52\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">31 January<\/text>\n<text x=\"84\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">soil<\/text>\n<rect x=\"95\" y=\"99\" width=\"185.68\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"187.84\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">5 bags<\/text>\n<rect x=\"282.68\" y=\"99\" width=\"185.68\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"375.52\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">5 bags, and 7 more<\/text>\n<text x=\"84\" y=\"164\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">total<\/text>\n<rect x=\"95\" y=\"143\" width=\"185.68\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"187.84\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">39.50<\/text>\n<rect x=\"282.68\" y=\"143\" width=\"185.68\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"375.52\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">39.50<\/text><\/svg>", "printed": ["Bakery, 2026-04-02, total 28.40", "  20 x rolls at 0.60", "  4 x loaves of bread at 3.20", "Green Thumb, 2026-01-31, total 39.50", "  5 x soil at 7.90", "  7 x soil at 7.90"]}, {"title": "Two questions catch it", "say": "But our checks have noticed it, twice. The year is not in the text at all. And the items make ninety-four eighty, although the total says thirty-nine fifty. So this invoice also goes to a person. Notice how simple these checks are. No artificial intelligence, only a little addition, and a search in the text. Is what you claim written there? That is one of the most useful questions that you can ask a model. And money is calculated by Java, with exact decimal numbers. Never let a language model do sums if a computer is standing right next to it.", "caption": "the model reads, and Java calculates", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 698 96\" width=\"698\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"117.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">the model reads<\/text>\n<rect x=\"255.5\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"349.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">Java checks<\/text>\n<line x1=\"213.5\" y1=\"48\" x2=\"252.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"252.5,48 239.5,41.5 239.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"487\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"580.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">into the books<\/text>\n<line x1=\"445\" y1=\"48\" x2=\"484\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"484,48 471,41.5 471,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["Oak Workshop  goes into the books", "Bakery        to a person: the items make 24.80, but the total says 28.40", "Green Thumb   to a person: the year 2026 is not in the text, the items make 94.80, but the total says 39.50"]}, {"title": "What to remember", "say": "To sum up. For a program, you need fields and not chat. Give the model a form, and it can only write what fits. Java turns that into a record. Allow a field to stay empty, or something will be invented for it. Put no example values into your instructions, because they like to come back. And then check. Does the sum match, and is it written in the text? What fails goes to a person. The form takes care of the shape. For the truth, you have to take care yourself.", "caption": "the shape is guaranteed, the truth is not", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 762 96\" width=\"762\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"96.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">a form<\/text>\n<rect x=\"213.5\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"286.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">a record<\/text>\n<line x1=\"171.5\" y1=\"48\" x2=\"210.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"210.5,48 197.5,41.5 197.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"403\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"475.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">a check<\/text>\n<line x1=\"361\" y1=\"48\" x2=\"400\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"400,48 387,41.5 387,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"592.5\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"665.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">or a person<\/text>\n<line x1=\"550.5\" y1=\"48\" x2=\"589.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"589.5,48 576.5,41.5 576.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["Oak Workshop, 2026-03-12, total 346.50", "  3 x Wooden Chair at 45.50", "  1 x Table at 210.00"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: a recorded one, or one of this device. Amy speaks unless somebody else is chosen ----
+const CLIPS = "02-talking-to-models/03-structured-answers-v1", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"]];
+const atHome = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
+let chosen = store.get("course-voice") || "amy";
+const JOKES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
+const deviceVoices = () => !window.speechSynthesis ? [] : speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("en") && !JOKES.test(v.name));
+function listVoices() {
+  const box = $("voice"), own = deviceVoices();
+  const group = (label, all) => {
+    const g = document.createElement("optgroup"); g.label = label;
+    all.forEach(([value, name]) => g.append(new Option(name, value)));
+    if (all.length) box.append(g);
+  };
+  box.replaceChildren();
+  group("Recorded", VOICES);
+  group("Voices of this device", own.map(v => ["device:" + v.voiceURI, v.name]));
+  box.value = chosen;
+  if (box.selectedIndex < 0) box.value = "amy";
+}
+function sources(voice) {
+  const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
+}
+function note(text) { $("note").textContent = text; $("note").hidden = !text; }
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = clip.onplaying = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const voice = $("voice").value;
+  const deviceVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say), who = deviceVoices().find(v => "device:" + v.voiceURI === voice);
+    if (who) words.voice = who;
+    words.lang = who ? who.lang : "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  if (voice.startsWith("device:")) { note(""); deviceVoice(); return; }
+  const waiting = sources(voice);
+  const nextSource = () => {
+    if (mine !== turn) return;
+    if (!waiting.length) { note("The recorded voice cannot be reached, so your device is speaking."); deviceVoice(); return; }
+    clip = new Audio(waiting.shift());
+    clip.onended = finish; clip.onerror = nextSource; clip.onplaying = () => note("");
+    clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+  };
+  nextSource();
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+$("voice").onchange = e => { chosen = e.target.value; store.set("course-voice", chosen); note(""); if (playing) tell(); else silence(); };
+if (window.speechSynthesis) speechSynthesis.addEventListener?.("voiceschanged", listVoices);
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); listVoices(); draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "/api/chat 07584d51fa3d8e9a" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:38:43.273764Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"seller\\\": \\\"Oak Workshop\\\",\\n  \\\"date\\\": \\\"2026-03-12\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"name\\\": \\\"Wooden Chair\\\",\\n      \\\"count\\\": 3,\\n      \\\"price\\\": 45.50\\n    },\\n    {\\n      \\\"name\\\": \\\"Table\\\",\\n      \\\"count\\\": 1,\\n      \\\"price\\\": 210.00\\n    }\\n  ],\\n  \\\"total\\\": 346.50\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":7274983750,\"load_duration\":4492791,\"prompt_eval_count\":127,\"prompt_eval_cached_count\":11,\"prompt_eval_duration\":511240000,\"eval_count\":107,\"eval_duration\":6725176000}"
+  },
+  "/api/chat 5e100ad926c1fb82" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:38:50.538799Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\n  \\\"seller\\\": \\\"Bakery\\\",\\n  \\\"date\\\": \\\"2026-04-02\\\",\\n  \\\"items\\\": [\\n    {\\n      \\\"name\\\": \\\"rolls\\\",\\n      \\\"count\\\": 20,\\n      \\\"price\\\": 0.60\\n    },\\n    {\\n      \\\"name\\\": \\\"loaves of bread\\\",\\n      \\\"count\\\": 4,\\n      \\\"price\\\": 3.20\\n    }\\n  ],\\n  \\\"total\\\": 28.40\\n}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":6771230583,\"load_duration\":7965041,\"prompt_eval_count\":114,\"prompt_eval_cached_count\":52,\"prompt_eval_duration\":221161000,\"eval_count\":106,\"eval_duration\":6489622000}"
+  },
+  "/api/chat def243eff7a09438" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:38:35.587248Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Sure! Here's the invoice from the Oak Workshop:\\n\\n---\\n\\n**Invoice for Order Date: 12 March 2026**  \\n**Items Purchased:**  \\n- 3 Wooden Chairs @ $45.50 each  \\n- 1 Table @ $210.00  \\n\\n**Total Amount Due:** $346.50  \\n\\n**Payment Instructions:**  \\nPlease pay $346.50 to the Oak Workshop.\\n\\n---\\n\\nLet me know if you need help with anything else!\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":7111016583,\"load_duration\":79330583,\"prompt_eval_count\":91,\"prompt_eval_cached_count\":3,\"prompt_eval_duration\":367641000,\"eval_count\":107,\"eval_duration\":6543729000}"
+  },
+  "/api/chat eddb56e6c26364f9" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:38:56.358912Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"seller\\\": \\\"Green Thumb\\\", \\\"date\\\": \\\"2026-01-31\\\", \\\"items\\\": [ { \\\"name\\\": \\\"soil\\\", \\\"count\\\": 5, \\\"price\\\": 7.90 }, { \\\"name\\\": \\\"soil\\\", \\\"count\\\": 7, \\\"price\\\": 7.90 } ], \\\"total\\\": 39.50 }\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":5589968083,\"load_duration\":4114166,\"prompt_eval_count\":101,\"prompt_eval_cached_count\":52,\"prompt_eval_duration\":197406000,\"eval_count\":86,\"eval_duration\":5340299000}"
+  }
+}

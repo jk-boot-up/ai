@@ -1,0 +1,29 @@
+The mail
+  Hello! Thank you for your order of 12 March 2026. You get 3 wooden chairs for 45.50 each
+  and 1 table for 210.00. Please pay 346.50 to us, the Oak Workshop.
+
+Just asking
+  Sure! Here's the invoice from the Oak Workshop:
+  ---
+  **Invoice for Order Date: 12 March 2026**  
+  **Items Purchased:**  
+  - 3 Wooden Chairs @ $45.50 each  
+  - 1 Table @ $210.00  
+
+With a form
+  Oak Workshop, 2026-03-12, total 346.50
+    3 x Wooden Chair at 45.50
+    1 x Table at 210.00
+
+Checking
+  Oak Workshop  goes into the books
+  Bakery        to a person: the items make 24.80, but the total says 28.40
+  Green Thumb   to a person: the year 2026 is not in the text, the items make 94.80, but the total says 39.50
+
+The other two
+  Bakery, 2026-04-02, total 28.40
+    20 x rolls at 0.60
+    4 x loaves of bread at 3.20
+  Green Thumb, 2026-01-31, total 39.50
+    5 x soil at 7.90
+    7 x soil at 7.90
