@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 168" width="446" height="168" role="img"><rect width="446" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="103.5" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="75.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">a guess</text>
+<rect x="171.5" y="24" width="103.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="223.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">try it</text>
+<line x1="129.5" y1="48" x2="168.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="168.5,48 155.5,41.5 155.5,54.5" style="fill:#94a3b8"/>
+<rect x="319" y="24" width="103.5" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="370.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">wrong</text>
+<line x1="277" y1="48" x2="316" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="316,48 303,41.5 303,54.5" style="fill:#94a3b8"/>
+<path d="M 370.75 72 v 40 H 75.75 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="75.75,74 69.25,87 82.25,87" style="fill:#fbbf24"/>
+<text x="223.25" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">think again</text></svg>

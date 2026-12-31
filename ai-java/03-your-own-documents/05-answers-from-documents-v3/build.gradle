@@ -1,0 +1,8 @@
+dependencies {
+    implementation project(':tape')      // plays the recorded answers of the model
+    implementation libs.spring.ai.ollama
+    implementation libs.spring.ai.client
+    implementation libs.spring.ai.store       // keeps texts with their places on the map
+    implementation libs.spring.ai.lookup      // looks up before each answer
+    runtimeOnly libs.slf4j.nop           // no log on the screen
+}
