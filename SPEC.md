@@ -11,15 +11,14 @@ taught all the same.
 
 | Folder | Language | State |
 | --- | --- | --- |
-| `ai-python/` | Python | first |
-| `ai-java/` | Java, built with Gradle | later, when the Python course is far enough |
+| `ai-python/` | Python | everything, from the first neuron to agents: finished |
+| `ai-java/` | Java, built with Gradle | smaller: AI for Java developers, see [its plan](ai-java/PLAN.md) |
 
 - It is **one repository** for all of AI. Machine learning is not a separate one: it is a part of AI, it has the largest chapter here, and
   the chapters after it, from neural networks to agents, are built on it.
-- Both courses have the same chapters, topics, worked examples and order, and share this specification
-  and the tool that makes the animations.
-- Java has fewer libraries for training big models. There the form "by hand" stays the same, and the library form
-  uses what Java programmers really use. A topic that makes no sense in Java is left out, and the index says so.
+- Both courses share this specification and the tool that makes the animations. The Java course is not a copy: it teaches what Java programmers do with AI,
+  which is putting models into real applications, and links to the Python animations for the theory.
+- Models are built and trained in Python, so those topics are left out in Java, and the plan says which.
 
 ## 2. How AI went from zero to hero
 
@@ -551,4 +550,4 @@ Larger projects that join the chapters. Folder `17-capstones/`.
 | | Python | Java |
 | --- | --- | --- |
 | Specification | ready | ready |
-| Topics finished | 159 of 159 | not started |
+| Topics finished | 159 of 159 | 0 of 36 |
