@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **22 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **23 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -44,7 +44,7 @@ The model has never read the company's papers. This is how it gets to know them.
 | [05-answers-from-documents-v1](03-your-own-documents/05-answers-from-documents-v1/README.md) | The staff handbook answers, and names the page | plain Java | [story](03-your-own-documents/05-answers-from-documents-v1/docs/explained.md) · [animation](03-your-own-documents/05-answers-from-documents-v1/docs/animation.html) |
 | [05-answers-from-documents-v2](03-your-own-documents/05-answers-from-documents-v2/README.md) | The staff handbook answers, and names the page | with a library | [story](03-your-own-documents/05-answers-from-documents-v2/docs/explained.md) · [animation](03-your-own-documents/05-answers-from-documents-v2/docs/animation.html) |
 | [05-answers-from-documents-v3](03-your-own-documents/05-answers-from-documents-v3/README.md) | The staff handbook answers, and names the page | with Spring AI | [story](03-your-own-documents/05-answers-from-documents-v3/docs/explained.md) · [animation](03-your-own-documents/05-answers-from-documents-v3/docs/animation.html) |
-| 06-better-retrieval | Words and meaning together, then sorted again | with a library | planned |
+| [06-better-retrieval](03-your-own-documents/06-better-retrieval/README.md) | Words and meaning together, then sorted again | with a library | [story](03-your-own-documents/06-better-retrieval/docs/explained.md) · [animation](03-your-own-documents/06-better-retrieval/docs/animation.html) |
 | 07-evaluation | Is the new version really better? Count it | one form | planned |
 
 ## 4. Agents

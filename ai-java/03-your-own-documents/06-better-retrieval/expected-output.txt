@@ -1,0 +1,27 @@
+Each has a weakness
+  How long does the BX-200 have to charge?                 words: right  meaning: wrong
+  How long does the BX-210 have to charge?                 words: right  meaning: wrong
+  How long does the BX-220 have to charge?                 words: right  meaning: right
+  How long does the BX-230 have to charge?                 words: right  meaning: right
+  When does the KR-7 need a new blade?                     words: right  meaning: wrong
+  When does the KR-8 need a new blade?                     words: right  meaning: right
+  What does E17 mean?                                      words: right  meaning: right
+  What does E18 mean?                                      words: right  meaning: right
+  What does E71 mean?                                      words: right  meaning: right
+  What does E81 mean?                                      words: right  meaning: right
+  I do not like it, can I get my money back?               words: right  meaning: right
+  It is broken, who can fix it?                            words: wrong  meaning: right
+  I only need a big machine once                           words: wrong  meaning: right
+  When will my order be here?                              words: wrong  meaning: right
+  How do I protect my eyes?                                words: wrong  meaning: right
+  How much do I need for a wall of twenty square metres?   words: right  meaning: right
+
+Together
+  words                12 of 16 in first place, 12 of 16 among the first three
+  meaning              13 of 16 in first place, 16 of 16 among the first three
+  both                 15 of 16 in first place, 15 of 16 among the first three
+  both, then a judge   15 of 16 in first place, 15 of 16 among the first three
+
+What is still wrong
+  both                 I only need a big machine once -> Repairs
+  both, then a judge   I only need a big machine once -> Error E17

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 96" width="888" height="96" role="img"><rect width="888" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="177" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="112.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">words</text>
+<rect x="245" y="24" width="177" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="333.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">and meaning</text>
+<line x1="203" y1="48" x2="242" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="242,48 229,41.5 229,54.5" style="fill:#94a3b8"/>
+<rect x="466" y="24" width="177" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="554.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">joined by rank</text>
+<line x1="424" y1="48" x2="463" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="463,48 450,41.5 450,54.5" style="fill:#94a3b8"/>
+<rect x="687" y="24" width="177" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="775.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">then count</text>
+<line x1="645" y1="48" x2="684" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="684,48 671,41.5 671,54.5" style="fill:#94a3b8"/></svg>
