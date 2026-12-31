@@ -1,0 +1,39 @@
+// What all projects share. A project's own build.gradle only names the libraries that it needs on top.
+subprojects {
+    if (!file('build.gradle').exists()) return       // the folder of a chapter
+
+    apply plugin: 'application'
+
+    // 02-calling-a-model-v1 has the package course.callingamodel
+    def pack = 'course.' + name.replaceAll(/^\d+-|-v\d$/, '').replace('-', '')
+
+    java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+
+    dependencies {
+        testImplementation libs.junit
+        testRuntimeOnly libs.junit.launcher
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.compilerArgs += ['-Xlint:all,-processing', '-Werror']
+    }
+
+    application {
+        applicationName = pack - 'course.'           // the start script may not begin with a digit
+        mainClass = "${pack}.Demo"
+        applicationDefaultJvmArgs = ['-Xmx512m', '-XX:+UseSerialGC', '-Dstdout.encoding=UTF-8', '--enable-native-access=ALL-UNNAMED']
+    }
+
+    tasks.named('run') { standardInput = System.in }
+
+    tasks.named('test') {
+        useJUnitPlatform()
+        maxHeapSize = '512m'
+        jvmArgs '--enable-native-access=ALL-UNNAMED'
+        testLogging { events 'failed'; exceptionFormat = 'full' }
+        afterSuite { suite, result ->
+            if (!suite.parent) println "${result.successfulTestCount} passed, ${result.failedTestCount} failed"
+        }
+    }
+}

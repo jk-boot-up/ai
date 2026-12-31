@@ -1,0 +1,14 @@
+// Every folder with a build.gradle, two levels down, is a project of the course.
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'    // fetches the right Java if it is missing
+}
+
+dependencyResolutionManagement {
+    repositories { mavenCentral() }
+}
+
+rootProject.name = 'ai-java'
+
+rootDir.listFiles().findAll { it.name ==~ /\d\d-.+/ }.sort().each { chapter ->
+    chapter.listFiles().findAll { new File(it, 'build.gradle').exists() }.sort().each { include "${chapter.name}:${it.name}" }
+}

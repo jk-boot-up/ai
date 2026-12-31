@@ -15,7 +15,7 @@ It is for somebody who knows Java. Nothing about AI is assumed.
 Those of [SPEC.md](../SPEC.md), as for Python: one connected story, nothing numbered in it, best, average and worst case, tests, Amy as the voice with a list of other voices, audio on and off, light,
 medium and dark, and a page on how to run it as Markdown, HTML and PDF. In addition:
 
-- **Java 25 and Gradle**, one Gradle project for each folder, with the wrapper. Libraries are pinned to stable releases close to the latest.
+- **Java 25 and Gradle**, with one wrapper and one list of libraries for the whole course, pinned to stable releases close to the latest. Each project still runs alone.
 - **It runs on 8 GB.** The model is the same small one as in Python. Its recorded answers are part of the project, so that demo and tests run without it, and
   `LIVE=1` asks the real one.
 - **No account and no key.** A model on the internet is explained, and never needed.

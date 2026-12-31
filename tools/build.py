@@ -26,13 +26,13 @@ import howto
 import pictures
 from catalogue import FORMS, ROOT
 
-COURSE = ROOT / "ai-python"
+COURSE, LANGUAGE = ROOT / "ai-python", "python"      # tools/javabuild.py sets these for the Java course
 VOICE_HOME = Path(os.environ.get("VOICE_HOME") or Path.home() / ".cache/ai-course-voice")
 CLIPS_FROM = "https://jk-boot-up.github.io/ai-voices/"       # tools/voices.py makes what is there
 VOICES = [["amy", "Amy (American)"]]          # one recorded voice takes about 230 MB there; the list also has the voices of the device
 OLD_VOICE = Path.home() / ".cache/videokit"          # an installation of the same voice, used if it is there
 NUMBERED = re.compile(r"(?i)\b(1st|2nd|3rd|first|second|third|fourth) (demo|act)\b|\b(demo|act) (\d|one|two|three)\b|\bTODO\b|"
-                      r"\bversion \d|\bv[1-4]\b|\bPython \d|\b(NumPy|PyTorch|scikit-learn|pandas) \d")
+                      r"\bversion \d|\bv[1-4]\b|\b(Python|Java|Gradle) \d|\b(NumPy|PyTorch|scikit-learn|pandas|LangChain4j|Spring AI|Spring Boot|Lucene) \d")
 # The narration has to be clear without the picture: no signs that cannot be spoken, and no pointing at the screen.
 UNSPOKEN = re.compile(r"[=<>*^_{}\[\]|/\\%#~`$€→]|\w\(|\be\.g\.|\bi\.e\.|\betc\b")
 POINTING = re.compile(r"(?i)\b(as (you|we) (can )?see|you can see|we see here|look at the (picture|screen|chart|figure)|shown here|(on|in) (the|this) (screen|picture|chart|figure|slide|animation)|"
@@ -126,13 +126,18 @@ def code_of(pdir, name):
             if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)) and node.name == name.split(".")[-1]:
                 first = min([node.lineno] + [d.lineno for d in node.decorator_list])
                 lines = text.split("\n")[first - 1:node.end_lineno]
-                return path.name, "\n".join(t[node.col_offset:] for t in lines)
+                return path.name, path.name, "\n".join(t[node.col_offset:] for t in lines)
     fail(pdir.name, "no function or class %r for the README" % name)
 
 
 def first_words(path):
     doc = ast.get_docstring(ast.parse(path.read_text())) or fail(path, "has no description at the top")
     return " ".join(doc.split("\n\n")[0].split())
+
+
+def files(pdir):
+    """The files that the README explains: name, link, first words."""
+    return [(p.name, p.name, first_words(p)) for p in [*sources(pdir), pdir / "demo.py", *sorted(pdir.glob("test_*.py"))]]
 
 
 def table(head, rows):
@@ -186,10 +191,10 @@ def documents(pdir, m, text, memory, seconds):
     out += ["## The code", ""]
     last = None
     for name in m.CODE:
-        file, source = code_of(pdir, name)
-        out += (["From [%s](%s):" % (file, file), ""] if file != last else []) + ["```python", source, "```", ""]
+        file, link, source = code_of(pdir, name)
+        out += (["From [%s](%s):" % (file, link), ""] if file != last else []) + ["```" + LANGUAGE, source, "```", ""]
         last = file
-    out += table(("File", "What is in it"), [("[%s](%s)" % (p.name, p.name), first_words(p)) for p in [*sources(pdir), pdir / "demo.py", *sorted(pdir.glob("test_*.py"))]]) + [""]
+    out += table(("File", "What is in it"), [("[%s](%s)" % (name, link), words) for name, link, words in files(pdir)]) + [""]
     out += ["## Common mistakes", "", *table(("The mistake", "What to do"), m.MISTAKES), ""]
     out += ["## When to use it, and when not", "", *["- **Yes:** " + t for t in m.USE], *["- **No:** " + t for t in m.AVOID], ""]
     out += ["## Try it yourself", ""]
