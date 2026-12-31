@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 586 180" width="586" height="180" role="img"><rect width="586" height="180" rx="12" fill="#0f172a"/><line x1="292.2" y1="68" x2="82.37" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="292.2" y1="68" x2="209.11" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="292.2" y1="68" x2="355.57" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="292.2" y1="68" x2="502.03" y2="110" style="stroke:#475569;stroke-width:2"/>
+<rect x="252.62" y="28" width="79.16" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="292.2" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">manual</text>
+<rect x="28" y="110" width="108.74" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="82.37" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">First use</text>
+<rect x="154.74" y="110" width="108.74" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="209.11" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">Milk foam</text>
+<rect x="281.48" y="110" width="148.18" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="355.57" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">Removing lime</text>
+<rect x="447.66" y="110" width="108.74" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="502.03" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">Guarantee</text></svg>
