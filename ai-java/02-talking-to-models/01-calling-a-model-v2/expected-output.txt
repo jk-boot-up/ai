@@ -1,0 +1,21 @@
+One line
+  the sea: A book that would be perfect for a child who loves the sea is *"The Sea and the Sand"* by David Wiesner.
+
+The details, if you want them
+  read 35 pieces, wrote 28, ended with STOP
+
+The model behind a Java interface
+  umbrellas: Yes, we have umbrellas in the storage room.
+
+It remembers, customer by customer
+  Olga: I love books about the sea too!
+  Ben:  Great! I love books about space too. What's your favorite book?
+  Olga asks for her name: Your name is Olga.
+  Ben asks for his name:  Your name is Ben.
+
+Testing without a model
+  the page shows: Our helper says: Of course, olga!
+  no model was asked, and it took no time
+
+When it goes wrong
+  ModelNotFoundException: the program can react to it

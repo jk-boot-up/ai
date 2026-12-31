@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 597 262" width="597" height="262" role="img"><rect width="597" height="262" rx="12" fill="#0f172a"/><line x1="280.595" y1="68" x2="280.595" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="280.595" y1="150" x2="102.09" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="280.595" y1="150" x2="263.34" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="280.595" y1="150" x2="459.1" y2="192" style="stroke:#475569;stroke-width:2"/>
+<rect x="226.225" y="28" width="108.74" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="280.595" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">your shop</text>
+<rect x="186.785" y="110" width="187.62" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="280.595" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">Clerk: one method</text>
+<rect x="28" y="192" width="148.18" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="102.09" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">a small model</text>
+<rect x="194.18" y="192" width="138.32" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="263.34" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">a paid model</text>
+<rect x="350.5" y="192" width="217.2" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="459.1" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">a stand-in for tests</text></svg>
