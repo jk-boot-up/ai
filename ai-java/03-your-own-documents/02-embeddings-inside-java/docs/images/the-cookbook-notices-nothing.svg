@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 597 262" width="597" height="262" role="img"><rect width="597" height="262" rx="12" fill="#0f172a"/><line x1="322.5" y1="68" x2="322.5" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="322.5" y1="150" x2="126.74" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="322.5" y1="150" x2="347.15" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="322.5" y1="150" x2="518.26" y2="192" style="stroke:#475569;stroke-width:2"/>
+<rect x="273.06" y="28" width="98.88" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="322.5" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">cookbook</text>
+<rect x="248.41" y="110" width="148.18" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="322.5" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">one interface</text>
+<rect x="28" y="192" width="197.48" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="126.74" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">inside the program</text>
+<rect x="243.48" y="192" width="207.34" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="347.15" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">a program next door</text>
+<rect x="468.82" y="192" width="98.88" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="518.26" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">far away</text></svg>

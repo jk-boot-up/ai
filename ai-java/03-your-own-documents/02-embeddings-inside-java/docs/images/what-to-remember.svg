@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 635 96" width="635" height="96" role="img"><rect width="635" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="166.5" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="107.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">add a library</text>
+<rect x="234.5" y="24" width="166.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="317.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">make it once</text>
+<line x1="192.5" y1="48" x2="231.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="231.5,48 218.5,41.5 218.5,54.5" style="fill:#94a3b8"/>
+<rect x="445" y="24" width="166.5" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="528.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">share it</text>
+<line x1="403" y1="48" x2="442" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="442,48 429,41.5 429,54.5" style="fill:#94a3b8"/></svg>

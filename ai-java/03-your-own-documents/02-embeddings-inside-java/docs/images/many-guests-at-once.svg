@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 389 180" width="389" height="180" role="img"><rect width="389" height="180" rx="12" fill="#0f172a"/><line x1="193.6" y1="68" x2="62.65" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="193.6" y1="68" x2="149.95" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="193.6" y1="68" x2="237.25" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="193.6" y1="68" x2="324.55" y2="110" style="stroke:#475569;stroke-width:2"/>
+<rect x="139.23" y="28" width="108.74" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="193.6" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">one model</text>
+<rect x="28" y="110" width="69.3" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="62.65" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">guest</text>
+<rect x="115.3" y="110" width="69.3" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="149.95" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">guest</text>
+<rect x="202.6" y="110" width="69.3" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="237.25" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">guest</text>
+<rect x="289.9" y="110" width="69.3" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="324.55" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">guest</text></svg>
