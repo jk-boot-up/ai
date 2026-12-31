@@ -20,7 +20,7 @@ Convenient things have defaults, and somebody has chosen them. Here, one of them
 ./test.sh    # the tests, which also check what the demo prints
 ```
 
-The demo took about 3 seconds and about 110 MB of memory on a computer with 8 GB.
+The demo took about 4 seconds and about 90 MB of memory on a computer with 8 GB.
 
 ## New words
 
@@ -101,7 +101,7 @@ static String answer(Assistant assistant, ContentRetriever search, String questi
 
    <details><summary>Answer</summary>
 
-   Look at the pages: number eleven was found, and the price is on it. So it was the model. A single page instead of two, or a larger model, could help.
+   Look at the pages: number eleven was found, and the price is on it. So it was the model. The Spring AI form of this project puts the pages next to the rules instead, and then the hotel is right, too.
 
    </details>
 

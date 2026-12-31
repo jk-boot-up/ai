@@ -120,7 +120,7 @@ What is the capital of France?
 
 *this time, it was the model*
 
-The hotel is still missing. Page eleven was found, and the price is written on it. So the search is innocent, and this time it really is the model. Along with it came the page about bicycles, with another amount in euros. Perhaps that confused it. What could you do? Only give it one page, or take a larger model. But be careful, and do not turn all the knobs at once. Change one thing, repeat the exam, and look at all six questions. Otherwise you repair the hotel, and break the dog. How to do this properly is shown at the end of this chapter.
+The hotel is still missing. Page eleven was found, and the price is written on it. So the search is innocent, and this time it really is the model. Along with it came the page about bicycles, with another amount in euros. Perhaps that confused it. What could you do? Put the pages in another place, or take a larger model. But be careful, and do not turn all the knobs at once. Change one thing, repeat the exam, and look at all six questions. Otherwise you repair the hotel, and break the dog. How to do this properly is shown at the end of this chapter.
 
 ```text
 right How many days of holiday do I get? [3, 8]
