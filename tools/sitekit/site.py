@@ -79,6 +79,8 @@ def build():
         plan.append('<details><summary>%s</summary><p>%s</p><ul>%s</ul></details>' % (e(title), e(about), items))
     if paths:
         state = "The course is still growing: %d of about %d planned projects are ready." % (len(paths), planned)
+        if len(paths) >= planned:
+            state = "The course in Python is complete: all %d projects are ready." % len(paths)
         found = ('<h2>Ready now</h2>\n<label for="find" class="sub">Find a project</label>\n<input id="find" type="search" autocomplete="off">\n'
                  '<p id="none" role="status" hidden>Nothing found. Try a shorter word.</p>\n' + "\n".join(ready))
     else:
