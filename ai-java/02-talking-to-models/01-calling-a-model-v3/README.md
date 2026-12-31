@@ -20,7 +20,7 @@ This project uses it without Spring Boot, so that you see all the parts. In a re
 ./test.sh    # the tests, which also check what the demo prints
 ```
 
-The demo took about 3 seconds and about 140 MB of memory on a computer with 8 GB.
+The demo took about 2 seconds and about 140 MB of memory on a computer with 8 GB.
 
 ## New words
 

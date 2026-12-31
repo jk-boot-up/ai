@@ -1,6 +1,6 @@
 """The bookshop once more, with Spring AI."""
 
-from course import bars, flow, step
+from course import flow, step
 
 TITLE = "Calling a Model with Spring AI"
 SUBTITLE = "The same bookshop for a team that works with Spring: a question reads like a sentence, and the memory is plugged in."
