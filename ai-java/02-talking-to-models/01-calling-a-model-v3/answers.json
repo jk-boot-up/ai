@@ -1,0 +1,37 @@
+{
+  "/api/chat 3186831b70348dd4" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:03.76159Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I love books about the sea too!\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":582198667,\"load_duration\":5310959,\"prompt_eval_count\":51,\"prompt_eval_cached_count\":38,\"prompt_eval_duration\":111819000,\"eval_count\":9,\"eval_duration\":380593000}"
+  },
+  "/api/chat 56a4fd56c93755eb" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:06.543615Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Your name is Ben.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":196035083,\"load_duration\":3178541,\"prompt_eval_count\":79,\"prompt_eval_cached_count\":78,\"prompt_eval_duration\":27660000,\"eval_count\":6,\"eval_duration\":129646999}"
+  },
+  "/api/chat 585e8426c5783f10" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:04.932866Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Great! I love books about space too. What's your favorite book?\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":979611000,\"load_duration\":2138375,\"prompt_eval_count\":49,\"prompt_eval_cached_count\":27,\"prompt_eval_duration\":100362000,\"eval_count\":16,\"eval_duration\":869092000}"
+  },
+  "/api/chat 61abc622e96d717e" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:01.430388Z\",\"message\":{\"role\":\"assistant\",\"content\":\"A book that would be perfect for a child who loves the sea is *\\\"The Sea and the Sand\\\"* by David Wiesner.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1814743083,\"load_duration\":58418917,\"prompt_eval_count\":35,\"prompt_eval_cached_count\":34,\"prompt_eval_duration\":105223000,\"eval_count\":28,\"eval_duration\":1498847000}"
+  },
+  "/api/chat 930975fcf459d050" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:06.047323Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Your name is Olga.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":556569083,\"load_duration\":12798666,\"prompt_eval_count\":74,\"prompt_eval_cached_count\":38,\"prompt_eval_duration\":174505000,\"eval_count\":7,\"eval_duration\":342660000}"
+  },
+  "/api/chat b491bf44c6cf4157" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:08.162954Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Yes, I have umbrellas, but they are not very popular among my customers.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1307299000,\"load_duration\":4069166,\"prompt_eval_count\":41,\"prompt_eval_cached_count\":5,\"prompt_eval_duration\":177244000,\"eval_count\":18,\"eval_duration\":1092241000}"
+  },
+  "/api/chat dddcc9558f4938ed" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:30:02.784099Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Yes, we have umbrellas in the storage room.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":620904375,\"load_duration\":2834708,\"prompt_eval_count\":43,\"prompt_eval_cached_count\":42,\"prompt_eval_duration\":41092000,\"eval_count\":12,\"eval_duration\":499887000}"
+  }
+}

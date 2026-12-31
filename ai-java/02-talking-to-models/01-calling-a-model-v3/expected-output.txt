@@ -1,0 +1,17 @@
+One line
+  the sea: A book that would be perfect for a child who loves the sea is *"The Sea and the Sand"* by David Wiesner.
+
+A sentence of small steps
+  umbrellas: Yes, we have umbrellas in the storage room.
+
+The details, if you want them
+  read 43 pieces, wrote 12, ended with stop
+
+It remembers, customer by customer
+  Olga: I love books about the sea too!
+  Ben:  Great! I love books about space too. What's your favorite book?
+  Olga asks for her name: Your name is Olga.
+  Ben asks for his name:  Your name is Ben.
+
+Other rules for one question
+  a pirate: Yes, I have umbrellas, but they are not very popular among my customers.

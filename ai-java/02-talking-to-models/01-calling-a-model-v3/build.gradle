@@ -1,0 +1,7 @@
+dependencies {
+    implementation project(':tape')      // plays the recorded answers of the model
+    implementation libs.spring.ai.ollama
+    implementation libs.spring.ai.client
+    implementation libs.spring.ai.session     // remembers conversations
+    runtimeOnly libs.slf4j.nop           // no log on the screen
+}

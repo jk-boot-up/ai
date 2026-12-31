@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **5 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **7 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -20,8 +20,8 @@ A language model as one more service that a Java program calls.
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
 | [01-calling-a-model-v1](02-talking-to-models/01-calling-a-model-v1/README.md) | A shop's first question to a model on this computer | plain Java | [story](02-talking-to-models/01-calling-a-model-v1/docs/explained.md) · [animation](02-talking-to-models/01-calling-a-model-v1/docs/animation.html) |
-| 01-calling-a-model-v2 | A shop's first question to a model on this computer | with a library | planned |
-| 01-calling-a-model-v3 | A shop's first question to a model on this computer | with Spring AI | planned |
+| [01-calling-a-model-v2](02-talking-to-models/01-calling-a-model-v2/README.md) | A shop's first question to a model on this computer | with a library | [story](02-talking-to-models/01-calling-a-model-v2/docs/explained.md) · [animation](02-talking-to-models/01-calling-a-model-v2/docs/animation.html) |
+| [01-calling-a-model-v3](02-talking-to-models/01-calling-a-model-v3/README.md) | A shop's first question to a model on this computer | with Spring AI | [story](02-talking-to-models/01-calling-a-model-v3/docs/explained.md) · [animation](02-talking-to-models/01-calling-a-model-v3/docs/animation.html) |
 | 02-prompts | The same complaint, sorted with worse and better instructions | one form | planned |
 | 03-structured-answers-v1 | An invoice becomes a Java record | plain Java | planned |
 | 03-structured-answers-v2 | An invoice becomes a Java record | with a library | planned |
