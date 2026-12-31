@@ -1,0 +1,33 @@
+The cookbook
+  take the stew out of a big pot and let it rest for five minutes
+  serve the sauce with warm bread while it is thick
+  stir the rice with a big spoon and add sugar
+  150 sentences to read, and 50 that it never gets to see
+
+Counting
+  after "the":    stew 9%, cake 9%, oven 9%, pie 9%
+  after "into":   big 37%, thin 33%, small 30%
+  after "wooden": spoon 100%
+
+Writing
+  always the most likely word: stir the stew with a big spoon and add a big spoon and add a big spoon and add a big spoon and add a big spoon and add a
+  with a little chance: take the stew out of the bread while it rest for twenty minutes
+  with a little chance: cook the rice with a little water
+  with a little chance: serve the apples into thin pieces
+
+Looking further back
+  1 word  back: take the oven until it rest for two minutes
+  2 words back: take the omelette out of the oven and let it rest for five minutes
+  4 words back: take the omelette out of a small pan and let it rest for twenty minutes
+
+The price of a long memory
+  0 back: has an idea in 100% of the places, first guess right in  9%,   68 entries
+  1 back: has an idea in 100% of the places, first guess right in 65%,  148 entries
+  2 back: has an idea in 100% of the places, first guess right in 71%,  268 entries
+  4 back: has an idea in  92% of the places, first guess right in 64%,  523 entries
+  8 back: has an idea in  77% of the places, first guess right in 52%,  817 entries
+
+Warm and cold
+  warmth 0.2: takes the favourite "stew" in 204 of 1000 cases
+  warmth 1.0: takes the favourite "stew" in 104 of 1000 cases
+  warmth 5.0: takes the favourite "stew" in  74 of 1000 cases

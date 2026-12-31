@@ -1,0 +1,99 @@
+# AI for Java developers: all projects
+
+In learning order. **3 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+
+## 1. How it works inside
+
+Just enough from scratch, in plain Java, so that nothing later feels like magic.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| [01-one-neuron](01-how-it-works/01-one-neuron/README.md) | Will this customer come back? One neuron learns it | plain Java | [story](01-how-it-works/01-one-neuron/docs/explained.md) · [animation](01-how-it-works/01-one-neuron/docs/animation.html) |
+| [02-small-network](01-how-it-works/02-small-network/README.md) | A small network learns what one neuron cannot | plain Java | [story](01-how-it-works/02-small-network/docs/explained.md) · [animation](01-how-it-works/02-small-network/docs/animation.html) |
+| [03-next-word](01-how-it-works/03-next-word/README.md) | A tiny model that guesses the next word of a recipe | plain Java | [story](01-how-it-works/03-next-word/docs/explained.md) · [animation](01-how-it-works/03-next-word/docs/animation.html) |
+| 04-attention | Which words of a sentence look at each other | plain Java | planned |
+
+## 2. Talking to models
+
+A language model as one more service that a Java program calls.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-calling-a-model-v1 | A shop's first question to a model on this computer | plain Java | planned |
+| 01-calling-a-model-v2 | A shop's first question to a model on this computer | with a library | planned |
+| 01-calling-a-model-v3 | A shop's first question to a model on this computer | with Spring AI | planned |
+| 02-prompts | The same complaint, sorted with worse and better instructions | one form | planned |
+| 03-structured-answers-v1 | An invoice becomes a Java record | plain Java | planned |
+| 03-structured-answers-v2 | An invoice becomes a Java record | with a library | planned |
+| 04-chat-and-streaming | A travel desk that remembers, and answers word by word | one form | planned |
+| 05-saving-calls | The same questions every day: answer from memory | one form | planned |
+| 06-choosing-a-model | Which model for which job: quality, speed, price, memory | one form | planned |
+
+## 3. Answers from your own documents
+
+The model has never read the company's papers. This is how it gets to know them.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-embedding-search-v1 | Find the recipe by its meaning, not by its words | plain Java | planned |
+| 01-embedding-search-v2 | Find the recipe by its meaning, not by its words | with a library | planned |
+| 02-embeddings-inside-java | The same search with no other program running | with a library | planned |
+| 03-splitting-documents | A manual, cut so that no answer is torn apart | plain Java | planned |
+| 04-vector-index-v1 | A hundred thousand texts, searched in no time | plain Java | planned |
+| 04-vector-index-v2 | A hundred thousand texts, searched in no time | with a library | planned |
+| 05-answers-from-documents-v1 | The staff handbook answers, and names the page | plain Java | planned |
+| 05-answers-from-documents-v2 | The staff handbook answers, and names the page | with a library | planned |
+| 05-answers-from-documents-v3 | The staff handbook answers, and names the page | with Spring AI | planned |
+| 06-better-retrieval | Words and meaning together, then sorted again | with a library | planned |
+| 07-evaluation | Is the new version really better? Count it | one form | planned |
+
+## 4. Agents
+
+A model that may use the methods of a Java program.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-tool-use-v1 | Ask for the stock, and a Java method answers | plain Java | planned |
+| 01-tool-use-v2 | Ask for the stock, and a Java method answers | with a library | planned |
+| 02-agent-loop-v1 | An order goes wrong, and the agent repairs it step by step | plain Java | planned |
+| 02-agent-loop-v2 | An order goes wrong, and the agent repairs it step by step | with a library | planned |
+| 03-agent-memory | An assistant that still knows you tomorrow | one form | planned |
+| 04-tool-protocol-v1 | The library's catalogue, open to every assistant | plain Java | planned |
+| 04-tool-protocol-v2 | The library's catalogue, open to every assistant | with a library | planned |
+| 05-agent-workflows-v1 | A holiday request that waits for the boss | plain Java | planned |
+| 05-agent-workflows-v2 | A holiday request that waits for the boss | with a library | planned |
+| 06-several-agents | A writer, a checker and one who decides | with a library | planned |
+| 07-measuring-agents | It says it is done. Is it? | one form | planned |
+
+## 5. In a real system
+
+What changes when other people depend on it.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-ai-in-a-spring-service | A help desk behind a web address | with Spring AI | planned |
+| 02-slow-and-broken-models | The model hangs, and the shop stays open | one form | planned |
+| 03-model-from-python-in-java | Trained in Python, running inside Java | with a library | planned |
+| 04-tracing-and-cost | Where did the time and the money go | with a library | planned |
+| 05-tests-for-ai | A test that passes although the words differ | one form | planned |
+| 06-watching-a-model | The customers change, and nobody has noticed | one form | planned |
+
+## 6. Safety
+
+What can go wrong, and what a Java program can do about it.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-prompt-injection | A letter that gives orders to the assistant | one form | planned |
+| 02-invented-answers | No source, no answer | one form | planned |
+| 03-personal-data | Names and numbers never leave the house | one form | planned |
+| 04-red-teaming | Attack your own assistant before others do | one form | planned |
+
+## 7. Putting it together
+
+Larger projects that join the chapters.
+
+| Project | Worked example | How | |
+| --- | --- | --- | --- |
+| 01-company-help-desk | Documents, search, tools, tests and a service in one | one form | planned |
+| 02-research-agent | Finds, reads, compares, and proves every sentence | one form | planned |
