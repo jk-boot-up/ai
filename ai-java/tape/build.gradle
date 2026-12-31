@@ -1,0 +1,11 @@
+// A small helper, no project of the course: see Tape.java.
+plugins { id 'java-library' }
+
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+
+dependencies { implementation libs.jackson }
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xlint:all,-processing', '-Werror']
+}

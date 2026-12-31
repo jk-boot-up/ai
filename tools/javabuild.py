@@ -126,7 +126,7 @@ class DemoTest {
 
 def gradle(pdir, *tasks):
     path = ":%s:%s:" % (pdir.parent.name, pdir.name)
-    done = subprocess.run([str(COURSE / "gradlew"), "--console=plain", "-q", *(path + t for t in tasks)], cwd=COURSE, capture_output=True, text=True)
+    done = subprocess.run([str(COURSE / "gradlew"), "--console=plain", "-q", *(t if t.startswith("-") else path + t for t in tasks)], cwd=COURSE, capture_output=True, text=True)
     if done.returncode:
         build.fail(pdir.name, "gradle %s:\n%s" % (" ".join(tasks), (done.stdout + done.stderr)[-4500:]))
     return done.stdout
@@ -233,9 +233,7 @@ def make(pdir):
     if build.NUMBERED.search(text):
         build.fail(pdir.name, "the demo says %r" % build.NUMBERED.search(text).group())
     build.documents(pdir, m, text, memory, seconds)
-    said = gradle(pdir, "test")
-    if "0 failed" not in said:
-        said = gradle(pdir, "cleanTest", "test")
+    said = gradle(pdir, "test", "--rerun")
     build.speak(pdir, m)
     print("%-40s %s, %d steps, %.1f s, %d MB" % (pdir.name, said.strip().split("\n")[-1], len(m.STEPS), seconds, memory))
 

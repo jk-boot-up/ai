@@ -1,6 +1,6 @@
 // What all projects share. A project's own build.gradle only names the libraries that it needs on top.
 subprojects {
-    if (!file('build.gradle').exists()) return       // the folder of a chapter
+    if (!file('build.gradle').exists() || name == 'tape') return       // the folder of a chapter, or the helper
 
     apply plugin: 'application'
 

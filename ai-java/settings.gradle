@@ -12,3 +12,5 @@ rootProject.name = 'ai-java'
 rootDir.listFiles().findAll { it.name ==~ /\d\d-.+/ }.sort().each { chapter ->
     chapter.listFiles().findAll { new File(it, 'build.gradle').exists() }.sort().each { include "${chapter.name}:${it.name}" }
 }
+
+include 'tape'      // records the answers of a model once, and plays them back
