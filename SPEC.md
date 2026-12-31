@@ -1,4 +1,4 @@
-# Specification: AI from zero to hero
+# Specification: AI from beginner to advanced
 
 What this repository teaches, in which order, and what every project in it has to be.
 
