@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **12 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **13 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -25,7 +25,7 @@ A language model as one more service that a Java program calls.
 | [02-prompts](02-talking-to-models/02-prompts/README.md) | The same complaint, sorted with worse and better instructions | one form | [story](02-talking-to-models/02-prompts/docs/explained.md) · [animation](02-talking-to-models/02-prompts/docs/animation.html) |
 | [03-structured-answers-v1](02-talking-to-models/03-structured-answers-v1/README.md) | An invoice becomes a Java record | plain Java | [story](02-talking-to-models/03-structured-answers-v1/docs/explained.md) · [animation](02-talking-to-models/03-structured-answers-v1/docs/animation.html) |
 | [03-structured-answers-v2](02-talking-to-models/03-structured-answers-v2/README.md) | An invoice becomes a Java record | with a library | [story](02-talking-to-models/03-structured-answers-v2/docs/explained.md) · [animation](02-talking-to-models/03-structured-answers-v2/docs/animation.html) |
-| 04-chat-and-streaming | A travel desk that remembers, and answers word by word | one form | planned |
+| [04-chat-and-streaming](02-talking-to-models/04-chat-and-streaming/README.md) | A travel desk that remembers, and answers word by word | one form | [story](02-talking-to-models/04-chat-and-streaming/docs/explained.md) · [animation](02-talking-to-models/04-chat-and-streaming/docs/animation.html) |
 | [05-saving-calls](02-talking-to-models/05-saving-calls/README.md) | The same questions every day: answer from memory | one form | [story](02-talking-to-models/05-saving-calls/docs/explained.md) · [animation](02-talking-to-models/05-saving-calls/docs/animation.html) |
 | [06-choosing-a-model](02-talking-to-models/06-choosing-a-model/README.md) | Which model for which job: quality, speed, price, memory | one form | [story](02-talking-to-models/06-choosing-a-model/docs/explained.md) · [animation](02-talking-to-models/06-choosing-a-model/docs/animation.html) |
 

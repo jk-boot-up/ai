@@ -1,0 +1,17 @@
+Word by word
+  the pieces: R|ome| is| famous| for| its| ancient| ruins| ...
+  26 pieces, and the first one can be shown at once
+  complete: Rome is famous for its ancient ruins, iconic landmarks like the Colosseum and Vatican City, and its rich history.
+
+Everything is sent along
+  pieces read: 53, 89, 122, 157, 181, 224
+  at the end: Your name is Ida, and you are afraid of flying.
+
+Only the last two
+  pieces read: 53, 89, 75, 73, 65, 72
+  at the end: I don't have access to your personal information.
+
+The last two, and a note
+  pieces read: 53, 89, 101, 110, 94, 107
+  at the end: You are Ida, and you are afraid of flying.
+  the note: Ida is afraid of flying, wants to go to Rome, and asks how long the train takes from Vienna.
