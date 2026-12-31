@@ -1,0 +1,22 @@
+Always asking
+  What does a ticket cost?         A ticket costs 6 euros for adults and 3 euros for children.
+  When do you open on Saturday?    You open on Saturday from 9 to 20.
+  what does a ticket cost          A ticket costs 6 euros for adults and 3 euros for children.
+  Are dogs allowed?                Dogs are not allowed.
+  10 questions, 10 calls
+
+The same question
+  10 questions, 7 calls, 3 saved
+
+How similar are they?
+  0.95  What does a ticket cost?  /  How much is a ticket?
+  0.72  Are dogs allowed?  /  Can I bring my dog?
+  0.93  When do you open on Saturday?  /  When do you open on Sunday?
+  0.13  When do you open on Saturday?  /  What does a ticket cost?
+
+A similar question
+  near enough at 0.95: 8 calls, 2 saved, 0 wrong
+  near enough at 0.80: When do you open on Sunday? You open on Saturday from 9 to 20.
+  near enough at 0.80: 4 calls, 6 saved, 1 wrong
+  near enough at 0.60: When do you open on Sunday? You open on Saturday from 9 to 20.
+  near enough at 0.60: 3 calls, 7 saved, 1 wrong
