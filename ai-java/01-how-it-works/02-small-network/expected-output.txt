@@ -1,0 +1,37 @@
+What the customers did
+  nothing   did not buy
+  a coupon  bought something
+  a letter  bought something
+  both      did not buy
+
+One neuron tries
+  nothing   50%
+  a coupon  50%
+  a letter  50%
+  both      50%
+
+Three neurons in between
+  13 adjustable numbers
+  before learning: nothing 79%, a coupon 67%, a letter 78%, both 65%
+
+The blame goes backwards
+  the letter: the truth is yes, the network says 78%
+  blame of the hidden neurons: +0.010, -0.036, +0.006
+  one weight, calculated +0.009813, measured +0.009813
+
+Learning
+  after  100 rounds: nothing 40%, a coupon 52%, a letter 52%, both 54%
+  after 1000 rounds: nothing 0%, a coupon 99%, a letter 99%, both 1%
+  after 5000 rounds: nothing 0%, a coupon 100%, a letter 100%, both 0%
+
+What the neurons in between look for
+  nothing   off on  off
+  a coupon  on  off off
+  a letter  off off on 
+  both      off off off
+
+Does it always work
+  1 in between: learned from  0 of 50 different starts
+  2 in between: learned from 44 of 50 different starts
+  3 in between: learned from 50 of 50 different starts
+  8 in between: learned from 50 of 50 different starts

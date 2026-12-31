@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 180" width="262" height="180" role="img"><rect width="262" height="180" rx="12" fill="#0f172a"/><line x1="125.3" y1="68" x2="52.79" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="125.3" y1="68" x2="120.37" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="125.3" y1="68" x2="197.81" y2="110" style="stroke:#475569;stroke-width:2"/>
+<rect x="90.65" y="28" width="69.3" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="125.3" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">buys?</text>
+<rect x="28" y="110" width="49.58" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="52.79" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">one</text>
+<rect x="95.58" y="110" width="49.58" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="120.37" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">two</text>
+<rect x="163.16" y="110" width="69.3" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="197.81" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">three</text></svg>

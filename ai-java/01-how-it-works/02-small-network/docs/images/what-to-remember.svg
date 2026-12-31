@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 168" width="856" height="168" role="img"><rect width="856" height="168" rx="12" fill="#0f172a"/><rect x="24" y="24" width="240" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="144" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">forwards: the answer</text>
+<rect x="308" y="24" width="240" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="428" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">backwards: the blame</text>
+<line x1="266" y1="48" x2="305" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="305,48 292,41.5 292,54.5" style="fill:#94a3b8"/>
+<rect x="592" y="24" width="240" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="712" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">a small step</text>
+<line x1="550" y1="48" x2="589" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="589,48 576,41.5 576,54.5" style="fill:#94a3b8"/>
+<path d="M 712 72 v 40 H 144 v -36" style="fill:none;stroke:#fbbf24;stroke-width:2.5"/>
+<polygon points="144,74 137.5,87 150.5,87" style="fill:#fbbf24"/>
+<text x="428" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:#fbbf24">again and again</text></svg>
