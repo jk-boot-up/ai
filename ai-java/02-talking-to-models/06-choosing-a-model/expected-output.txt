@@ -1,0 +1,28 @@
+The exam
+  word list        9 of 12 right
+  nearest         11 of 12 right
+  language model  10 of 12 right
+
+What they need
+  word list          0 ms for a letter,    0 MB to download
+  nearest           17 ms for a letter,   45 MB to download
+  language model   260 ms for a letter, 1359 MB to download
+
+What the small one is unsure about
+  0.32 delivery  right My parcel was supposed to come on Monday. It is Friday.
+  0.33 damage    right The cup has a crack from top to bottom.
+  0.32 bill      right You took the money twice from my account.
+  0.18 question  right Do you also sell the blue one in large?
+  0.20 damage    right The driver left it in the rain, and now the book is a sponge.
+  0.12 delivery  right According to your page it is at my door. My door knows nothing about it.
+  0.08 bill      right Why do I pay for shipping if I collect it myself?
+  0.06 damage    wrong Is the lamp also suitable for a bathroom?
+  0.07 damage    right One leg is shorter than the others, the table wobbles.
+  0.10 delivery  right I moved. Please send it to the new address, it is still on its way.
+  0.16 bill      right The discount is missing on the invoice.
+  0.35 question  right Until when are you open on Saturday?
+
+The small one first
+  sure from 0.05: 11 of 12 right,  0 passed on
+  sure from 0.10: 11 of 12 right,  4 passed on
+  sure from 0.20: 10 of 12 right,  8 passed on
