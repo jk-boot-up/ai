@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vector Index with Lucene, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+#voice { max-width: 15em; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Vector Index with Lucene</h1><p class="sub">The photos move into a real search engine that is simply a Java library. It walks from photo to photo like through a town, and also knows which country they are from.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="voice" aria-label="Voice"></select>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <p class="sub" id="note" role="status" hidden></p>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "A search engine in a folder", "say": "Our holiday photos already have a cabinet with drawers. We built it by hand, to see how it works. For a real website, we would rather take something that others have tested for many years. Lucene is a search engine, but not a server. It is a Java library. You give it a folder on the disk, and hand over your photos. Each one has a number, a country, and its place on the map of meanings. When everything is written, the folder is the index. Tomorrow, the program opens it again, and nothing has to be sorted a second time.", "caption": "a search engine without a server", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 856 96\" width=\"856\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"144\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">photos<\/text>\n<rect x=\"308\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"428\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">Lucene<\/text>\n<line x1=\"266\" y1=\"48\" x2=\"305\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"305,48 292,41.5 292,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"592\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"712\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">a folder on the disk<\/text>\n<line x1=\"550\" y1=\"48\" x2=\"589\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"589,48 576,41.5 576,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["10000 photos are in the index"]}, {"title": "Asking the way through the town", "say": "Lucene does not use drawers. It builds a net of paths. Each photo knows some of its neighbours. A search is like asking the way in a strange town. You start somewhere, and ask: who of your neighbours is nearer to my goal? You go there, and ask again. Soon you have arrived. So that the way is not too long, there are several levels. On top are the motorways, with few exits, for big jumps. Below are the small streets, for the last few metres. So even in a huge town, a few steps are enough.", "caption": "big jumps first, then small steps", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 577 262\" width=\"577\" height=\"262\" role=\"img\" style=\"max-width:100%;height:auto\"><line x1=\"335.697\" y1=\"68\" x2=\"192.575\" y2=\"110\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"335.697\" y1=\"68\" x2=\"478.82\" y2=\"110\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"192.575\" y1=\"150\" x2=\"97.16\" y2=\"192\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"192.575\" y1=\"150\" x2=\"287.99\" y2=\"192\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<line x1=\"478.82\" y1=\"150\" x2=\"478.82\" y2=\"192\" style=\"stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<rect x=\"286.257\" y=\"28\" width=\"98.88\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"335.697\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">motorway<\/text>\n<rect x=\"138.205\" y=\"110\" width=\"108.74\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"192.575\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">main road<\/text>\n<rect x=\"424.45\" y=\"110\" width=\"108.74\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"478.82\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">main road<\/text>\n<rect x=\"28\" y=\"192\" width=\"138.32\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"97.16\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">small street<\/text>\n<rect x=\"184.32\" y=\"192\" width=\"207.34\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"287.99\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">small street: here!<\/text>\n<rect x=\"409.66\" y=\"192\" width=\"138.32\" height=\"40\" rx=\"7\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"478.82\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">small street<\/text><\/svg>", "printed": ["effort  10:  97.7 percent of the best ten found", "effort  20:  99.4 percent of the best ten found", "effort  50: 100.0 percent of the best ten found", "effort 100: 100.0 percent of the best ten found"]}, {"title": "How much effort?", "say": "If you only ever follow the best neighbour, you may end up in a dead end. So it is better to keep several good places in view while you walk. How many, that is the effort. With an effort of ten, almost ninety-eight percent of the ten best photos are found. With twenty, it is more than ninety-nine. And with fifty, all of them, in our test. More effort means more steps, so a little more time. It is the same deal as with the drawers: a knob between fast and certain. And again, we only know it because we have compared it with the exact way.", "caption": "a little more effort, and nothing is missing", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 543 204\" width=\"543\" height=\"204\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"24\" y=\"36\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-94a3b8, #94a3b8)\">of the best ten<\/text>\n<text x=\"113.5\" y=\"75\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">effort 10<\/text>\n<rect x=\"123.5\" y=\"60\" width=\"263.79\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-fbbf24, #fbbf24);fill-opacity:.85\"/>\n<text x=\"396.29\" y=\"75\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">97.7 percent<\/text>\n<text x=\"113.5\" y=\"115\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">effort 20<\/text>\n<rect x=\"123.5\" y=\"100\" width=\"268.38\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"400.88\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">99.4 percent<\/text>\n<text x=\"113.5\" y=\"155\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17px;font-weight:400;fill:var(--vk-34d399, #34d399)\">effort 50<\/text>\n<rect x=\"123.5\" y=\"140\" width=\"270\" height=\"30\" rx=\"4\" style=\"fill:var(--vk-34d399, #34d399);fill-opacity:.85\"/>\n<text x=\"402.5\" y=\"155\" text-anchor=\"start\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">100 percent<\/text><\/svg>", "printed": ["effort  10:  97.7 percent of the best ten found", "effort  20:  99.4 percent of the best ten found", "effort  50: 100.0 percent of the best ten found", "effort 100: 100.0 percent of the best ten found"]}, {"title": "Only photos from Japan", "say": "Now somebody clicks on a photo, and says: but only from Japan, please. The obvious way is this. We search for the ten most similar ones, and throw away whatever is not from Japan. And what is left? One single photo. The other nine were from Italy, Norway, or Peru. The visitor sees an almost empty page, though there are thousands of photos from Japan. That is a very common mistake, and it is hard to notice. With a frequent country, it still works quite well. With a rare one, suddenly nothing comes at all.", "caption": "filtered afterwards, almost nothing is left", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 122\" width=\"256\" height=\"122\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"76\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">found<\/text>\n<text x=\"180\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">from Japan<\/text>\n<rect x=\"25\" y=\"55\" width=\"102\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"76\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">10 photos<\/text>\n<rect x=\"129\" y=\"55\" width=\"102\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"180\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">1 photo<\/text><\/svg>", "printed": ["filtered afterwards: 1 of 10 photos are left", "filtered while searching: 10 photos, all from Japan: true"]}, {"title": "The condition comes along", "say": "So we give the condition to the search itself. While Lucene walks through the town, it goes on through streets with foreign photos. But it only collects the ones from Japan, and does not stop until it has enough. Now we get ten photos, and all ten are from Japan. In Java, this is one more parameter. The same holds for everything that must be strictly true. Is it in stock? May this user see it at all? Particularly with rights, this matters. What somebody is not allowed to see should not even take part in the search.", "caption": "strict conditions belong into the search", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 307 136\" width=\"307\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"174\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">afterwards<\/text>\n<rect x=\"185\" y=\"25\" width=\"97.84\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"233.92\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">1 photo<\/text>\n<text x=\"174\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">while searching<\/text>\n<rect x=\"185\" y=\"69\" width=\"97.84\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"233.92\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">10 photos<\/text><\/svg>", "printed": ["filtered afterwards: 1 of 10 photos are left", "filtered while searching: 10 photos, all from Japan: true"]}, {"title": "Library or server?", "say": "Do you need a big search server, or a special database for your map? Often not. As long as one application writes and searches, a library is enough. There is nothing to install and nothing to look after, and the data stay in your folder. If several applications write at the same time, or if one computer is no longer enough, it is time for a server. Many of them have exactly this library inside. So what you have learned here is still true there: a net of paths, some effort, and the condition in the search.", "caption": "begin with the library", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464 136\" width=\"464\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"174\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">one application<\/text>\n<rect x=\"185\" y=\"25\" width=\"254\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"312\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">a library in your program<\/text>\n<text x=\"174\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">many, or huge<\/text>\n<rect x=\"185\" y=\"69\" width=\"254\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"312\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-38bdf8, #38bdf8)\">a server or a database<\/text><\/svg>", "printed": ["10000 photos are in the index"]}, {"title": "What to remember", "say": "To sum up. Lucene is a search engine that lives inside your Java program, and keeps everything in a folder. For places on the map, it builds a net of paths, with big jumps on top and small steps below. The effort says how many good candidates it keeps in view. More effort finds more, and takes a little longer. Conditions belong into the search, and not behind it, or the page stays empty. And as always, compare a few questions with the exact way. Then you do not have to hope that it is good enough. You know it.", "caption": "a net of paths, and the condition comes along", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 856 96\" width=\"856\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"144\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">big jumps<\/text>\n<rect x=\"308\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"428\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">small steps<\/text>\n<line x1=\"266\" y1=\"48\" x2=\"305\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"305,48 292,41.5 292,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"592\" y=\"24\" width=\"240\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"712\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">only what is allowed<\/text>\n<line x1=\"550\" y1=\"48\" x2=\"589\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"589,48 576,41.5 576,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["effort  10:  97.7 percent of the best ten found", "effort  20:  99.4 percent of the best ten found", "effort  50: 100.0 percent of the best ten found", "effort 100: 100.0 percent of the best ten found"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: a recorded one, or one of this device. Amy speaks unless somebody else is chosen ----
+const CLIPS = "03-your-own-documents/04-vector-index-v2", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"]];
+const atHome = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
+let chosen = store.get("course-voice") || "amy";
+const JOKES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
+const deviceVoices = () => !window.speechSynthesis ? [] : speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("en") && !JOKES.test(v.name));
+function listVoices() {
+  const box = $("voice"), own = deviceVoices();
+  const group = (label, all) => {
+    const g = document.createElement("optgroup"); g.label = label;
+    all.forEach(([value, name]) => g.append(new Option(name, value)));
+    if (all.length) box.append(g);
+  };
+  box.replaceChildren();
+  group("Recorded", VOICES);
+  group("Voices of this device", own.map(v => ["device:" + v.voiceURI, v.name]));
+  box.value = chosen;
+  if (box.selectedIndex < 0) box.value = "amy";
+}
+function sources(voice) {
+  const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
+}
+function note(text) { $("note").textContent = text; $("note").hidden = !text; }
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = clip.onplaying = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const voice = $("voice").value;
+  const deviceVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say), who = deviceVoices().find(v => "device:" + v.voiceURI === voice);
+    if (who) words.voice = who;
+    words.lang = who ? who.lang : "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  if (voice.startsWith("device:")) { note(""); deviceVoice(); return; }
+  const waiting = sources(voice);
+  const nextSource = () => {
+    if (mine !== turn) return;
+    if (!waiting.length) { note("The recorded voice cannot be reached, so your device is speaking."); deviceVoice(); return; }
+    clip = new Audio(waiting.shift());
+    clip.onended = finish; clip.onerror = nextSource; clip.onplaying = () => note("");
+    clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+  };
+  nextSource();
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+$("voice").onchange = e => { chosen = e.target.value; store.set("course-voice", chosen); note(""); if (playing) tell(); else silence(); };
+if (window.speechSynthesis) speechSynthesis.addEventListener?.("voiceschanged", listVoices);
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); listVoices(); draw();
+</script>
+</body>
+</html>

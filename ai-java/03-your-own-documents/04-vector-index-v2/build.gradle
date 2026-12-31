@@ -1,0 +1,3 @@
+dependencies {
+    implementation libs.lucene      // a search engine as a library
+}

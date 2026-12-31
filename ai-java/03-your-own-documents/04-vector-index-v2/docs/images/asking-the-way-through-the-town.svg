@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 577 262" width="577" height="262" role="img"><rect width="577" height="262" rx="12" fill="#0f172a"/><line x1="335.697" y1="68" x2="192.575" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="335.697" y1="68" x2="478.82" y2="110" style="stroke:#475569;stroke-width:2"/>
+<line x1="192.575" y1="150" x2="97.16" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="192.575" y1="150" x2="287.99" y2="192" style="stroke:#475569;stroke-width:2"/>
+<line x1="478.82" y1="150" x2="478.82" y2="192" style="stroke:#475569;stroke-width:2"/>
+<rect x="286.257" y="28" width="98.88" height="40" rx="7" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="335.697" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#38bdf8">motorway</text>
+<rect x="138.205" y="110" width="108.74" height="40" rx="7" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="192.575" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#fbbf24">main road</text>
+<rect x="424.45" y="110" width="108.74" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="478.82" y="130" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">main road</text>
+<rect x="28" y="192" width="138.32" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="97.16" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">small street</text>
+<rect x="184.32" y="192" width="207.34" height="40" rx="7" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="287.99" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#34d399">small street: here!</text>
+<rect x="409.66" y="192" width="138.32" height="40" rx="7" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="478.82" y="212" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:17px;font-weight:400;fill:#e2e8f0">small street</text></svg>

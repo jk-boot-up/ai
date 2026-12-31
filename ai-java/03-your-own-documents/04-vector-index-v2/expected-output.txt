@@ -1,0 +1,12 @@
+Writing the index
+  10000 photos are in the index
+
+How much effort?
+  effort  10:  97.7 percent of the best ten found
+  effort  20:  99.4 percent of the best ten found
+  effort  50: 100.0 percent of the best ten found
+  effort 100: 100.0 percent of the best ten found
+
+Only photos from Japan
+  filtered afterwards: 1 of 10 photos are left
+  filtered while searching: 10 photos, all from Japan: true
