@@ -1,0 +1,28 @@
+The riddle
+  the lamp does not fit into the box because it is too large: what is too large?
+  the lamp does not fit into the box because it is too small: what is too small?
+
+Question and label
+  it asks for a thing that can be too large: 2.0 2.0 0.0
+  label of lamp: 4.0 3.0 0.0, fits with 14
+  label of box:  4.0 0.0 3.0, fits with 8
+  label of the:  0.0 0.0 0.0, fits with 0
+
+Where it looks
+  too large: lamp 97%, box 3%, all the others together 0%
+  too small: lamp 3%, box 97%, all the others together 0%
+
+What it knows afterwards
+  before: 0.0 0.0 0.0
+  after:  4.0 2.9 0.1, almost the lamp
+
+No looking ahead
+  100%   0%   0%   0%
+   50%  50%   0%   0%
+   33%  33%  33%   0%
+   25%  25%  25%  25%
+
+The price
+    10 words:       100 looks
+   100 words:    10,000 looks
+  1000 words: 1,000,000 looks

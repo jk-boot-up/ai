@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **3 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **4 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -11,7 +11,7 @@ Just enough from scratch, in plain Java, so that nothing later feels like magic.
 | [01-one-neuron](01-how-it-works/01-one-neuron/README.md) | Will this customer come back? One neuron learns it | plain Java | [story](01-how-it-works/01-one-neuron/docs/explained.md) · [animation](01-how-it-works/01-one-neuron/docs/animation.html) |
 | [02-small-network](01-how-it-works/02-small-network/README.md) | A small network learns what one neuron cannot | plain Java | [story](01-how-it-works/02-small-network/docs/explained.md) · [animation](01-how-it-works/02-small-network/docs/animation.html) |
 | [03-next-word](01-how-it-works/03-next-word/README.md) | A tiny model that guesses the next word of a recipe | plain Java | [story](01-how-it-works/03-next-word/docs/explained.md) · [animation](01-how-it-works/03-next-word/docs/animation.html) |
-| 04-attention | Which words of a sentence look at each other | plain Java | planned |
+| [04-attention](01-how-it-works/04-attention/README.md) | Which words of a sentence look at each other | plain Java | [story](01-how-it-works/04-attention/docs/explained.md) · [animation](01-how-it-works/04-attention/docs/animation.html) |
 
 ## 2. Talking to models
 
