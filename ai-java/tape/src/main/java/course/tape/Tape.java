@@ -40,7 +40,6 @@ public final class Tape implements AutoCloseable {
     private final Map<String, JsonNode> answers = new TreeMap<>();
     private final HttpServer server;
     private final String live = System.getenv().getOrDefault("LIVE", "");
-    private boolean changed;
 
     private Tape(Path file) throws IOException {
         this.file = file;
@@ -100,7 +99,7 @@ public final class Tape implements AutoCloseable {
             throw new IOException(e);
         }
         answers.put(key, fresh);
-        changed = true;
+        Files.writeString(file, JSON.writerWithDefaultPrettyPrinter().writeValueAsString(answers) + "\n");    // at once, so that nothing is lost
         return fresh;
     }
 
@@ -117,12 +116,5 @@ public final class Tape implements AutoCloseable {
     @Override
     public synchronized void close() {
         server.stop(0);
-        if (changed) {
-            try {
-                Files.writeString(file, JSON.writerWithDefaultPrettyPrinter().writeValueAsString(answers) + "\n");
-            } catch (IOException e) {
-                throw new UncheckedIOException(e);
-            }
-        }
     }
 }
