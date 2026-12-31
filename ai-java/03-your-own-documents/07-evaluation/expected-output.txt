@@ -1,0 +1,24 @@
+Trying it once
+  old: The handbook says nothing about that.
+  new: A hotel may cost up to 120 euros a night.
+
+The same exam for both
+  old: 18 of 24 right
+  new: 20 of 24 right
+
+Better and worse
+  better now: Until when can I use holidays that are left over?
+  better now: How much may a hotel cost?
+  better now: When do I get a new laptop?
+  better now: How often can I get a bicycle?
+  worse now:  How many days of holiday are there in the first year?
+  worse now:  How early do I tell my team that I will be at home?
+
+With fewer questions
+   3 questions: the new one looks better in 342 of 1000 exams, equal in 493, worse in 165
+   6 questions: the new one looks better in 474 of 1000 exams, equal in 345, worse in 181
+  12 questions: the new one looks better in 592 of 1000 exams, equal in 229, worse in 179
+  24 questions: the new one looks better in 753 of 1000 exams, equal in 122, worse in 125
+
+A model as the teacher
+  the teacher agrees with us 11 times of 24, is too kind 0 times, and too strict 13 times
