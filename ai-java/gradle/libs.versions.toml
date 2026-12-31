@@ -1,5 +1,6 @@
 # The libraries of the course, in one place.
 [versions]
+lucene = "10.6.1"
 junit = "6.1.3"
 jackson = "2.23.1"
 langchain4j = "1.26.0"
@@ -17,3 +18,4 @@ slf4j-nop = { module = "org.slf4j:slf4j-nop", version = "2.0.20" }
 spring-ai-client = { module = "org.springframework.ai:spring-ai-client-chat", version = "2.1.1" }
 spring-ai-session = { module = "org.springframework.ai:spring-ai-session-advisor", version = "2.1.1" }
 jackson-time = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jsr310", version.ref = "jackson" }
+lucene = { module = "org.apache.lucene:lucene-core", version.ref = "lucene" }
