@@ -1,0 +1,33 @@
+Without the handbook
+  How many days of holiday do I get?
+    You are entitled to 28 days of holiday per year.
+  Can I bring my dog?
+    Yes, you may bring your dog to the workplace, provided it is properly trained and follows the company's policies.
+
+Looking it up
+  How many days of holiday do I get?             page 3 0.81, page 8 0.34
+  Can I bring my dog?                            page 20 0.38, page 5 0.17
+  I feel terrible today. What do I have to do?   page 5 0.43, page 3 0.11
+  How much may a hotel cost?                     page 11 0.41, page 17 0.28
+  My phone is gone!                              page 14 0.40, page 5 0.20
+  Does the company pay for my gym?               page 17 0.31, page 11 0.26
+
+What the model gets to read
+  You answer questions of the staff. Use only the pages below, and answer in one short sentence.
+  If the answer is not on these pages, write exactly: The handbook says nothing about that.
+  
+  Page 20, Dogs: Dogs are welcome on the ground floor, if all colleagues in the room agree.
+
+With the handbook
+  How many days of holiday do I get?
+    Everybody has 27 days of holiday a year. In the first year, it is 25. (read: page 3, page 8)
+  Can I bring my dog?
+    Yes, you can bring your dog on the ground floor if all colleagues in the room agree. (read: page 20)
+  I feel terrible today. What do I have to do?
+    Call the office before nine o'clock. A note from the doctor is needed from the third day on. (read: page 5)
+  How much may a hotel cost?
+    A hotel may cost up to 120 euros a night. (read: page 11, page 17)
+  My phone is gone!
+    Tell the help desk at once, on number 4455. (read: page 14, page 5)
+  Does the company pay for my gym?
+    The handbook says nothing about that. (read: page 17, page 11)
