@@ -1,0 +1,20 @@
+The same wishes
+  something spicy from India               Vegetable curry 0.79, Tomato salad 0.72
+  a dessert for a birthday                 Chocolate cake 0.79, Pancakes 0.72
+  seafood                                  Grilled trout 0.77, Beef stew 0.70
+
+Wishes with a condition
+  something spicy from India               Vegetable curry 0.79, Tomato salad 0.72
+  ... ready in half an hour                Tomato salad 0.72, Iced melon 0.67
+  dinner without meat                      Beef stew 0.77, Grilled trout 0.69
+  ... with a real condition                Lentil soup 0.67, Tomato salad 0.67
+
+Nothing fits
+  repair a bicycle, from 0.0               Chocolate cake 0.54
+  seafood, from 0.0                        Grilled trout 0.77
+  repair a bicycle, from 0.6               nothing
+  seafood, from 0.6                        Grilled trout 0.77
+
+Saved for tomorrow
+  8 recipes in 39 kilobytes
+  seafood, from the saved book             Grilled trout 0.77
