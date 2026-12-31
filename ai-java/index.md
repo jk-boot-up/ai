@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **20 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **21 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -42,7 +42,7 @@ The model has never read the company's papers. This is how it gets to know them.
 | [04-vector-index-v1](03-your-own-documents/04-vector-index-v1/README.md) | A hundred thousand texts, searched in no time | plain Java | [story](03-your-own-documents/04-vector-index-v1/docs/explained.md) · [animation](03-your-own-documents/04-vector-index-v1/docs/animation.html) |
 | [04-vector-index-v2](03-your-own-documents/04-vector-index-v2/README.md) | A hundred thousand texts, searched in no time | with a library | [story](03-your-own-documents/04-vector-index-v2/docs/explained.md) · [animation](03-your-own-documents/04-vector-index-v2/docs/animation.html) |
 | [05-answers-from-documents-v1](03-your-own-documents/05-answers-from-documents-v1/README.md) | The staff handbook answers, and names the page | plain Java | [story](03-your-own-documents/05-answers-from-documents-v1/docs/explained.md) · [animation](03-your-own-documents/05-answers-from-documents-v1/docs/animation.html) |
-| 05-answers-from-documents-v2 | The staff handbook answers, and names the page | with a library | planned |
+| [05-answers-from-documents-v2](03-your-own-documents/05-answers-from-documents-v2/README.md) | The staff handbook answers, and names the page | with a library | [story](03-your-own-documents/05-answers-from-documents-v2/docs/explained.md) · [animation](03-your-own-documents/05-answers-from-documents-v2/docs/animation.html) |
 | 05-answers-from-documents-v3 | The staff handbook answers, and names the page | with Spring AI | planned |
 | 06-better-retrieval | Words and meaning together, then sorted again | with a library | planned |
 | 07-evaluation | Is the new version really better? Count it | one form | planned |

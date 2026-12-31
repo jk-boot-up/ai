@@ -1,0 +1,37 @@
+One more line
+  right How many days of holiday do I get? [3, 8]
+        Everybody has 27 days of holiday a year.
+  right Can I bring my dog? [20]
+        Yes, you can bring your dog if all colleagues in the room agree.
+  right I feel terrible today. What do I have to do? [5]
+        Call the office before nine o'clock. A note from the doctor is needed from the third day on.
+  wrong How much may a hotel cost? [11, 17]
+        The handbook says nothing about that.
+  wrong My phone is gone! [14]
+        The handbook says nothing about that.
+  wrong Does the company pay for my gym? [17, 11]
+        The company pays half of the price of a bicycle, up to 600 euros, once in three years.
+  3 of 6 right
+
+The pages first, then the question
+  right How many days of holiday do I get? [3, 8]
+        Everybody has 27 days of holiday a year.
+  right Can I bring my dog? [20]
+        Yes, you can bring your dog on the ground floor if all colleagues in the room agree.
+  right I feel terrible today. What do I have to do? [5]
+        Call the office before nine o'clock.
+  wrong How much may a hotel cost? [11, 17]
+        The handbook says nothing about that.
+  right My phone is gone! [14]
+        Tell the help desk at once, on number 4455.
+  right Does the company pay for my gym? [17, 11]
+        The handbook says nothing about that.
+  5 of 6 right
+
+When no page is found
+  What is the capital of France?
+    the library passes it on: The capital of France is Paris.
+    we check first: The handbook says nothing about that.
+
+What it costs
+  read 98 pieces, wrote 20
