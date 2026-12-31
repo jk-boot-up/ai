@@ -2,7 +2,7 @@
 
     python tools/build.py <project folder>...     demo output, README.md, docs/, pictures, animation, voice
     python tools/build.py --check                 checks every finished project
-    python tools/build.py --redraw <folder>...     only the pictures, after tools/pictures.py has changed
+    python tools/build.py --redraw <folder>...     only pictures and page, after pictures.py or page.html has changed
     python tools/build.py --index                 only the index of the course
 
 A project is finished only if its tests pass, its demo prints the same twice, it stays inside the limits for
@@ -28,6 +28,8 @@ from catalogue import FORMS, ROOT
 
 COURSE = ROOT / "ai-python"
 VOICE_HOME = Path(os.environ.get("VOICE_HOME") or Path.home() / ".cache/ai-course-voice")
+CLIPS_FROM = "https://jk-boot-up.github.io/ai-voices/"       # tools/voices.py makes what is there
+VOICES = [["amy", "Amy (American)"], ["alba", "Alba (Scottish)"]]
 OLD_VOICE = Path.home() / ".cache/videokit"          # an installation of the same voice, used if it is there
 NUMBERED = re.compile(r"(?i)\b(1st|2nd|3rd|first|second|third|fourth) (demo|act)\b|\b(demo|act) (\d|one|two|three)\b|\bTODO\b|"
                       r"\bversion \d|\bv[1-4]\b|\bPython \d|\b(NumPy|PyTorch|scikit-learn|pandas) \d")
@@ -163,9 +165,7 @@ def documents(pdir, m, text, memory, seconds):
         data.append(dict(title=s.title, say=s.say, caption=s.caption, svg=pictures.svg(s.picture), printed=lines))
     story += ["## Everything the demo prints", "", "```text", text.rstrip(), "```", "", "[Back to the project](../README.md)", ""]
     (pdir / "docs" / "explained.md").write_text("\n".join(story))
-    html = (Path(__file__).with_name("page.html").read_text().replace("__TITLE__", escape(m.TITLE)).replace("__SUBTITLE__", escape(m.SUBTITLE))
-            .replace("__STEPS__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
-    (pdir / "docs" / "animation.html").write_text(html)
+    page(pdir, m, data)
 
     out = ["# %s" % m.TITLE, "", "**%s**" % m.SUBTITLE, ""]
     if getattr(m, "BIGGER", None):
@@ -212,12 +212,18 @@ def documents(pdir, m, text, memory, seconds):
             fail(where, "%s says %r near %r" % (what, bad.group(), words[max(0, bad.start() - 40):bad.end() + 30]))
 
 
+def page(pdir, m, data):
+    """The animation: tools/page.html, filled with the steps and with the list of voices."""
+    fill = dict(TITLE=escape(m.TITLE), SUBTITLE=escape(m.SUBTITLE), CLIPS="%s/%s" % (pdir.parent.name, pdir.name), FROM=CLIPS_FROM, VOICES=json.dumps(VOICES),
+                STEPS=json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+    html = Path(__file__).with_name("page.html").read_text()
+    (pdir / "docs" / "animation.html").write_text(re.sub(r"__(%s)__" % "|".join(fill), lambda t: fill[t.group(1)], html))
+
+
 def redraw(pdir):
-    """Only draws the pictures again, after tools/pictures.py has become better. Nothing is run, and no text changes."""
-    page, names = pdir / "docs/animation.html", {}
-    html, m = page.read_text(), load_story(pdir)
-    old = re.search(r"const STEPS = (\[.*\]);\n", html).group(1)
-    data = json.loads(old)
+    """Only makes the pictures and the page again, after tools/pictures.py or page.html has become better. Nothing is run, and no text changes."""
+    names, m = {}, load_story(pdir)
+    data = json.loads(re.search(r"const STEPS = (\[.*\]);\n", (pdir / "docs/animation.html").read_text()).group(1))
     if [s.title for s in m.STEPS] != [d["title"] for d in data]:
         fail(pdir.name, "the story has changed: build the project")
     for s, d in zip(m.STEPS, data, strict=True):
@@ -228,7 +234,7 @@ def redraw(pdir):
         if not file.exists():
             fail(pdir.name, "there is no %s: build the project" % file.name)
         file.write_text(pictures.file_svg(s.picture))
-    page.write_text(html.replace(old, json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
+    page(pdir, m, data)
 
 
 def guide(pdir, m, text):
@@ -362,8 +368,8 @@ def check():
         clips += len(list(pdir.glob("docs/audio/step-*.m4a")))
         if len(list(pdir.glob("docs/audio/step-*.m4a"))) != len(steps):
             bad.append("%s: a step has no voice" % p[1])
-        if not all(t in html for t in ("Audio: off", "☀ Light", "◐ Medium", "☾ Dark")):
-            bad.append("%s: no audio switch or themes" % p[1])
+        if not all(t in html for t in ("Audio: off", 'id="voice"', "☀ Light", "◐ Medium", "☾ Dark")):
+            bad.append("%s: no audio switch, voices or themes" % p[1])
         for kind in ("md", "html", "pdf"):
             if not (pdir / "docs" / ("how-to-run." + kind)).exists():
                 bad.append("%s: no how-to-run.%s" % (p[1], kind))

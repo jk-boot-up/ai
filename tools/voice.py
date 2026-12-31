@@ -102,4 +102,5 @@ def main():
     print(new)
 
 
-main()
+if __name__ == "__main__":
+    main()

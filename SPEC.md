@@ -204,9 +204,12 @@ Choosing one is a skill of its own: task, quality on your own test, speed, price
 - Every project has a narrated animation, `docs/animation.html`, that draws the real numbers step by step: a line that moves towards the
   points, weights that change, words that look at each other.
 - **Every** animation has a switch that turns the audio on and off.
+- **Amy speaks every narration, unless the listener chooses another voice.** A list on the page offers the other recorded voices and the voices of the
+  listener's own device, and remembers the choice.
 - Every animation has at least the themes light, medium and dark.
 - The narration tells the same connected story as the demo, and what it shows is what the demo really prints.
-- Without a recorded clip the page speaks with the voice of the browser, so that every copy of the repository can speak.
+- The recorded clips are not in this repository, so that it stays small. `tools/voices.py` makes them, and the page fetches them from the website.
+  Only when they cannot be reached does the voice of the browser speak, and the page says so.
 - One tool in `tools/` makes all pages for both languages from one story for each topic, and checks every page for the switch, the
   themes and a voice for every step. The voice is a free one that runs on this computer.
 
@@ -258,7 +261,7 @@ it, and is never needed. This holds for every animation, and for every video mad
    needs.
 4. Its narration is clear with the ears alone.
 5. Best, average and worst case are there: time, space and quality, against a very simple rival.
-6. Its animation has a voice for every step, the audio switch and the three themes.
+6. Its animation has a voice for every step, the audio switch, the list of voices and the three themes.
 7. Its page about running it exists as Markdown, HTML and PDF, and its commands work.
 8. Its documents are written, sources and licences are named, the index links to it, and no link is broken.
 
