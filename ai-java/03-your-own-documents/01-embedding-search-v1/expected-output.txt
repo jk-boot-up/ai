@@ -1,0 +1,22 @@
+Searching for words
+  something spicy from India               Grilled trout, Pancakes, Vegetable curry
+  a dessert for a birthday                 nothing
+  seafood                                  nothing
+  it is so hot today                       nothing
+
+A place on the map
+  soup is a list of 384 numbers: -0.112, -0.000, 0.007 ...
+  soup and stew     0.47
+  soup and salad    0.56
+  soup and bicycle  0.20
+
+Searching for meaning
+  something spicy from India               Vegetable curry 0.58, Tomato salad 0.43
+  a dessert for a birthday                 Chocolate cake 0.59, Pancakes 0.44
+  seafood                                  Grilled trout 0.54, Beef stew 0.41
+  it is so hot today                       Iced melon 0.24, Lentil soup 0.20
+
+What the map does not understand
+  something for a freezing winter evening  Iced melon 0.43
+  dinner without meat                      Beef stew 0.55
+  repair a bicycle                         Chocolate cake 0.07

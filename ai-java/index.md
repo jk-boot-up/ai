@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **13 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **15 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -35,8 +35,8 @@ The model has never read the company's papers. This is how it gets to know them.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-embedding-search-v1 | Find the recipe by its meaning, not by its words | plain Java | planned |
-| 01-embedding-search-v2 | Find the recipe by its meaning, not by its words | with a library | planned |
+| [01-embedding-search-v1](03-your-own-documents/01-embedding-search-v1/README.md) | Find the recipe by its meaning, not by its words | plain Java | [story](03-your-own-documents/01-embedding-search-v1/docs/explained.md) · [animation](03-your-own-documents/01-embedding-search-v1/docs/animation.html) |
+| [01-embedding-search-v2](03-your-own-documents/01-embedding-search-v2/README.md) | Find the recipe by its meaning, not by its words | with a library | [story](03-your-own-documents/01-embedding-search-v2/docs/explained.md) · [animation](03-your-own-documents/01-embedding-search-v2/docs/animation.html) |
 | 02-embeddings-inside-java | The same search with no other program running | with a library | planned |
 | 03-splitting-documents | A manual, cut so that no answer is torn apart | plain Java | planned |
 | 04-vector-index-v1 | A hundred thousand texts, searched in no time | plain Java | planned |
