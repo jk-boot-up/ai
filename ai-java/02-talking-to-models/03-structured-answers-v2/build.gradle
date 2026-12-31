@@ -1,0 +1,7 @@
+dependencies {
+    implementation project(':tape')      // plays the recorded answers of the model
+    implementation libs.jackson          // to mark what must not be missing
+    implementation libs.langchain4j
+    implementation libs.langchain4j.ollama
+    runtimeOnly libs.slf4j.nop           // no log on the screen
+}

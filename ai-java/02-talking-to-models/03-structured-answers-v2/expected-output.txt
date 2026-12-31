@@ -1,0 +1,14 @@
+A mail goes in, a record comes out
+  Oak Workshop, 2026-03-12, total 346.50
+    3 x Wooden Chair at 45.50
+    1 x Table at 210.00
+
+Checking stays your job
+  Oak Workshop  goes into the books
+  Bakery        to a person: the items make 24.80, but the total says 28.40
+  Green Thumb   to a person: the date is missing
+
+One of a few answers
+  FRIENDLY Thank you so much for the lovely chairs!
+  ANGRY    Please send the invoice again.
+  ANGRY    This is the third time I am asking. I have had enough!
