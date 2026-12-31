@@ -1,0 +1,18 @@
+Looking at everything
+  100000 photos, 100000 comparisons for one question
+
+Drawers
+  300 drawers, with 333 photos on average, the fullest with 1004
+
+Opening only some
+    1 open:    681 comparisons,  92.6 percent of the best ten found
+    2 open:   1003 comparisons,  96.7 percent of the best ten found
+    4 open:   1668 comparisons,  98.1 percent of the best ten found
+    8 open:   2989 comparisons,  99.2 percent of the best ten found
+   16 open:   5619 comparisons,  99.9 percent of the best ten found
+  300 open: 100300 comparisons, 100.0 percent of the best ten found
+
+How many drawers?
+    30 drawers, one open:  3367 comparisons
+   300 drawers, one open:   681 comparisons
+  1000 drawers, one open:  1138 comparisons
