@@ -1,0 +1,242 @@
+{
+  "/api/chat 00040cfa358adb8a" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:21.779252Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":191971291,\"load_duration\":1931416,\"prompt_eval_count\":103,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":138785000,\"eval_count\":2,\"eval_duration\":47077000}"
+  },
+  "/api/chat 00891c8a8ed88b8b" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:16.02613Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":148332541,\"load_duration\":3365500,\"prompt_eval_count\":60,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":92991000,\"eval_count\":2,\"eval_duration\":32877000}"
+  },
+  "/api/chat 1c732e7c2ca5ba45" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:19.154214Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":172910250,\"load_duration\":1875416,\"prompt_eval_count\":104,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":126072000,\"eval_count\":2,\"eval_duration\":41246000}"
+  },
+  "/api/chat 24ad259fa2978eca" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:14.606418Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The question \\\"Until when are you open on Saturday?\\\" is a **request for information** about the **hours of operation** for a business or location on a **Saturday**.\\n\\n### What you're asking:\\nYou want to know **how long the business is open on Saturdays**.\\n\\n### What you\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3921736458,\"load_duration\":3846750,\"prompt_eval_count\":33,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":130523000,\"eval_count\":60,\"eval_duration\":3756010000}"
+  },
+  "/api/chat 24c07d4101931b1e" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:22.003744Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":188878125,\"load_duration\":1714209,\"prompt_eval_count\":108,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":140632000,\"eval_count\":2,\"eval_duration\":42864000}"
+  },
+  "/api/chat 36b540bc7894edb1" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:25.455736Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":137188875,\"load_duration\":1122833,\"prompt_eval_count\":161,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":97780000,\"eval_count\":2,\"eval_duration\":34103000}"
+  },
+  "/api/chat 36ce2161781b918d" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:51.436528Z\",\"message\":{\"role\":\"assistant\",\"content\":\"It seems like there might be a misunderstanding or a mix-up. If the letter is at your door, it's likely that you're the one who received it. The phrase \\\"my door knows nothing about it\\\" suggests that you're not sure who sent it or that you're confused about the situation\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3747398291,\"load_duration\":3598125,\"prompt_eval_count\":42,\"prompt_eval_cached_count\":41,\"prompt_eval_duration\":20857000,\"eval_count\":60,\"eval_duration\":3596013000}"
+  },
+  "/api/chat 3a8bd96ddbb364af" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:55.309211Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The question \\\"Why do I pay for shipping if I collect it myself?\\\" is a common one, and the answer depends on the **type of shipping service** and **delivery method** you're using. Here's a breakdown:\\n\\n---\\n\\n### 🔍 **Why do you pay for shipping if you collect\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3796508417,\"load_duration\":2227375,\"prompt_eval_count\":37,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":117250000,\"eval_count\":60,\"eval_duration\":3650931000}"
+  },
+  "/api/chat 442d9412716a687a" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:14.969231Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":175655584,\"load_duration\":4817959,\"prompt_eval_count\":56,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":84591000,\"eval_count\":2,\"eval_duration\":24564000}"
+  },
+  "/api/chat 472383bad3a7b43d" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:26.408306Z\",\"message\":{\"role\":\"assistant\",\"content\":\"delivery\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":236422167,\"load_duration\":2116625,\"prompt_eval_count\":167,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":182737000,\"eval_count\":2,\"eval_duration\":45674000}"
+  },
+  "/api/chat 4d8da298598a743f" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:16.282816Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":158156167,\"load_duration\":2403667,\"prompt_eval_count\":55,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":106801000,\"eval_count\":2,\"eval_duration\":38896000}"
+  },
+  "/api/chat 58fca238612e7031" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:17.095987Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":125701792,\"load_duration\":3111917,\"prompt_eval_count\":61,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":88856000,\"eval_count\":2,\"eval_duration\":29020000}"
+  },
+  "/api/chat 5ac7c47b51fd10b3" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:30.43961Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The sentence you provided is a bit of a riddle or a play on words. Let's break it down:\\n\\n---\\n\\n**Original sentence:**  \\n*\\\"The driver left it in the rain, and now the book is a sponge.\\\"*\\n\\n**Meaning:**  \\nThe driver left something in the rain,\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":4063551375,\"load_duration\":18338709,\"prompt_eval_count\":41,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":198664000,\"eval_count\":60,\"eval_duration\":3818350000}"
+  },
+  "/api/chat 5efc4b12e40612de" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:16.78399Z\",\"message\":{\"role\":\"assistant\",\"content\":\"delivery\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":168008083,\"load_duration\":3983041,\"prompt_eval_count\":57,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":119368000,\"eval_count\":2,\"eval_duration\":39945000}"
+  },
+  "/api/chat 6a29150a6b14cf28" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:16.546178Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":193064292,\"load_duration\":3062334,\"prompt_eval_count\":52,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":136297000,\"eval_count\":2,\"eval_duration\":44120000}"
+  },
+  "/api/chat 6aea49b7c2498c3a" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:15.273025Z\",\"message\":{\"role\":\"assistant\",\"content\":\"damage\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":133744084,\"load_duration\":1808917,\"prompt_eval_count\":53,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":97872000,\"eval_count\":2,\"eval_duration\":28887000}"
+  },
+  "/api/chat 6b06e3b9df574430" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:23.448049Z\",\"message\":{\"role\":\"assistant\",\"content\":\"damage\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":142830459,\"load_duration\":1766334,\"prompt_eval_count\":159,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":103535000,\"eval_count\":2,\"eval_duration\":32505000}"
+  },
+  "/api/chat 70167173215c76b5" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:26.872086Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":201992000,\"load_duration\":2323083,\"prompt_eval_count\":157,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":145497000,\"eval_count\":2,\"eval_duration\":49464000}"
+  },
+  "/api/chat 7f4b8db9d3bab022" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:06.503442Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Sure! Here's the sorted letter:\\n\\n**From:** You  \\n**To:** The Person  \\n**Subject:** I moved. Please send it to the new address, it is still on its way.  \\n\\nLet me know if you'd like it formatted in a specific way!\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":3420907875,\"load_duration\":3114583,\"prompt_eval_count\":43,\"prompt_eval_cached_count\":42,\"prompt_eval_duration\":21831000,\"eval_count\":56,\"eval_duration\":3370329000}"
+  },
+  "/api/chat 8aa43f2628bdb991" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:18.633857Z\",\"message\":{\"role\":\"assistant\",\"content\":\"crack\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":235718334,\"load_duration\":1975250,\"prompt_eval_count\":104,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":132232000,\"eval_count\":3,\"eval_duration\":97992000}"
+  },
+  "/api/chat 92acf7e01dd0905d" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:25.157647Z\",\"message\":{\"role\":\"assistant\",\"content\":\"answer: delivery\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":262948125,\"load_duration\":1934708,\"prompt_eval_count\":166,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":115995000,\"eval_count\":4,\"eval_duration\":140449000}"
+  },
+  "/api/chat 972508189982a561" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:31.169901Z\",\"message\":{\"role\":\"assistant\",\"content\":\"delivery\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":221090917,\"load_duration\":7630292,\"prompt_eval_count\":59,\"prompt_eval_cached_count\":58,\"prompt_eval_duration\":45300000,\"eval_count\":2,\"eval_duration\":24623000}"
+  },
+  "/api/chat 9e738e773e0e2c85" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:26.637561Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":199804667,\"load_duration\":3364709,\"prompt_eval_count\":157,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":144582000,\"eval_count\":2,\"eval_duration\":45946000}"
+  },
+  "/api/chat a261817c61f13ca8" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:25.779332Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":125319459,\"load_duration\":1884167,\"prompt_eval_count\":158,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":90767000,\"eval_count\":2,\"eval_duration\":26378000}"
+  },
+  "/api/chat a51d74fac639047c" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:24.785921Z\",\"message\":{\"role\":\"assistant\",\"content\":\"answer: damage\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":291391125,\"load_duration\":2165916,\"prompt_eval_count\":165,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":122335000,\"eval_count\":4,\"eval_duration\":161612000}"
+  },
+  "/api/chat ab4926565e8bd312" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:18.340564Z\",\"message\":{\"role\":\"assistant\",\"content\":\"delivery\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":377810250,\"load_duration\":1762792,\"prompt_eval_count\":107,\"prompt_eval_cached_count\":24,\"prompt_eval_duration\":302219000,\"eval_count\":2,\"eval_duration\":48333000}"
+  },
+  "/api/chat af17763e2c7a76b0" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:22.467623Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":170696875,\"load_duration\":1049500,\"prompt_eval_count\":102,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":124152000,\"eval_count\":2,\"eval_duration\":41674000}"
+  },
+  "/api/chat b2aea5e425303254" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:18.923648Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":152163042,\"load_duration\":1781125,\"prompt_eval_count\":103,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":110717000,\"eval_count\":2,\"eval_duration\":35899000}"
+  },
+  "/api/chat bfa8a0033f163471" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:35.086821Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Sure! Let's sort this letter based on the date.\\n\\n---\\n\\n**Original message:**\\n\\n\\u003e My parcel was supposed to come on Monday. It is Friday.\\n\\n---\\n\\n### Step 1: Identify the key information\\n- The parcel was supposed to arrive on **Monday**.\\n- It is currently **\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3888591084,\"load_duration\":1891750,\"prompt_eval_count\":38,\"prompt_eval_cached_count\":3,\"prompt_eval_duration\":178130000,\"eval_count\":60,\"eval_duration\":3687443000}"
+  },
+  "/api/chat c045eb16d3669670" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:02.958167Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The sentence you provided is a **description of a problem**. To \\\"sort this letter\\\" in the context of a letter, we need to know **what the letter is about**. \\n\\nIf you're referring to a letter that contains the sentence:\\n\\n\\u003e \\\"One leg is shorter than the others\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3736575417,\"load_duration\":3764625,\"prompt_eval_count\":39,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":127086000,\"eval_count\":60,\"eval_duration\":3584492000}"
+  },
+  "/api/chat c4b2134a7f8fb769" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:22.237355Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":203692542,\"load_duration\":1686375,\"prompt_eval_count\":112,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":151245000,\"eval_count\":2,\"eval_duration\":46231000}"
+  },
+  "/api/chat c6e014a79c765604" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:24.448003Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":142032333,\"load_duration\":8894625,\"prompt_eval_count\":159,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":92149000,\"eval_count\":2,\"eval_duration\":30204000}"
+  },
+  "/api/chat c9f4cd37c84b9ed9" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:20.987365Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The driver left it in the rain, and now the book is a sponge.  \\nThe correct answer is: **damage**.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1754162250,\"load_duration\":1874958,\"prompt_eval_count\":110,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":122598000,\"eval_count\":27,\"eval_duration\":1625002000}"
+  },
+  "/api/chat caeaccfb0d5ddb75" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:17.815401Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":106219125,\"load_duration\":9540625,\"prompt_eval_count\":51,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":69242000,\"eval_count\":2,\"eval_duration\":23520000}"
+  },
+  "/api/chat cf291089f42ccb67" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:22.6861Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":185763416,\"load_duration\":1667958,\"prompt_eval_count\":102,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":138732000,\"eval_count\":2,\"eval_duration\":42250000}"
+  },
+  "/api/chat d271a8aa27ce2a51" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:23.763536Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":132939625,\"load_duration\":4600416,\"prompt_eval_count\":158,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":83902000,\"eval_count\":2,\"eval_duration\":28276000}"
+  },
+  "/api/chat d36bbb81b78f2cce" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:23.185749Z\",\"message\":{\"role\":\"assistant\",\"content\":\"delivery\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":454189500,\"load_duration\":2649584,\"prompt_eval_count\":162,\"prompt_eval_cached_count\":75,\"prompt_eval_duration\":379006000,\"eval_count\":2,\"eval_duration\":46427000}"
+  },
+  "/api/chat dc9360f8ba33b65c" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:15.500148Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":149331750,\"load_duration\":3426292,\"prompt_eval_count\":52,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":104506000,\"eval_count\":2,\"eval_duration\":36893000}"
+  },
+  "/api/chat df45b3a6f43ace35" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:15.75395Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":155986709,\"load_duration\":4559542,\"prompt_eval_count\":53,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":107664000,\"eval_count\":2,\"eval_duration\":37587000}"
+  },
+  "/api/chat dfaa5b802c143cc7" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:21.281725Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":163164667,\"load_duration\":2098834,\"prompt_eval_count\":111,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":114462000,\"eval_count\":2,\"eval_duration\":40991000}"
+  },
+  "/api/chat e1c77d5416f62e18" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:21.545591Z\",\"message\":{\"role\":\"assistant\",\"content\":\"question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":162239208,\"load_duration\":1896917,\"prompt_eval_count\":106,\"prompt_eval_cached_count\":81,\"prompt_eval_duration\":117255000,\"eval_count\":2,\"eval_duration\":39189000}"
+  },
+  "/api/chat e6b382813ad9e0e7" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:17.401646Z\",\"message\":{\"role\":\"assistant\",\"content\":\"bill\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":132574000,\"load_duration\":5168958,\"prompt_eval_count\":51,\"prompt_eval_cached_count\":30,\"prompt_eval_duration\":89900000,\"eval_count\":2,\"eval_duration\":30017000}"
+  },
+  "/api/chat e7b8b6af47c49ba2" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:26.141251Z\",\"message\":{\"role\":\"assistant\",\"content\":\"answer: question\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":245293041,\"load_duration\":2003750,\"prompt_eval_count\":163,\"prompt_eval_cached_count\":136,\"prompt_eval_duration\":93356000,\"eval_count\":4,\"eval_duration\":139842000}"
+  },
+  "/api/chat ed45c13fa99fb2f6" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:47.572791Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Sure! Let me sort this letter.\\n\\n**Original message:**\\n\\n\\u003e Do you also sell the blue one in large?\\n\\n**Sorting by:**\\n\\n1. **Subject:** Ask about availability  \\n2. **Tone:** Friendly and polite  \\n3. **Key phrase:** \\\"blue one in large\\\"\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3774903208,\"load_duration\":4804916,\"prompt_eval_count\":35,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":68996000,\"eval_count\":60,\"eval_duration\":3685927000}"
+  },
+  "/api/chat f0f3a42f2fc97e46" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:37:10.616805Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The sentence **\\\"The discount is missing on the invoice.\\\"** is already in a **correct and clear** form. It is a straightforward statement that can be understood without further modification.\\n\\nIf you were asking to **sort** this sentence in a specific way (e.g., by subject-verb order\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3957314375,\"load_duration\":2353750,\"prompt_eval_count\":33,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":100919000,\"eval_count\":60,\"eval_duration\":3824690000}"
+  },
+  "/api/chat f5d7d3f6bb53843c" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:39.189578Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The sentence is already sorted and makes sense. Here's the corrected version:\\n\\n**\\\"The cup has a crack from top to bottom.\\\"**\\n\\nThis is a complete and grammatically correct sentence. If you meant to ask something else, like how to fix the cup or how to write this sentence in a\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3831898000,\"load_duration\":5689833,\"prompt_eval_count\":35,\"prompt_eval_cached_count\":34,\"prompt_eval_duration\":34177000,\"eval_count\":60,\"eval_duration\":3692069000}"
+  },
+  "/api/chat fdbc49368d47c2a9" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:59.116266Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Sure! Let's sort this letter based on the content.\\n\\n---\\n\\n**Original Letter:**\\n\\n\\u003e Is the lamp also suitable for a bathroom?\\n\\n---\\n\\n**Sorting by Topic:**\\n\\n- **Product Inquiry**  \\n- **Usage/Compatibility**  \\n- **Bathroom Use**\\n\\n---\\n\\n**Sorted Letter:**\\n\\n\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3733987708,\"load_duration\":2438875,\"prompt_eval_count\":34,\"prompt_eval_cached_count\":33,\"prompt_eval_duration\":21853000,\"eval_count\":60,\"eval_duration\":3642395000}"
+  },
+  "/api/chat feac925682aeee8b" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T09:36:43.469472Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The sentence **\\\"You took the money twice from my account.\\\"** is already in a **correct and clear** form. However, if you're asking to **sort** it in a specific way (e.g., by sentence structure, grammar, or punctuation), here's how it could be sorted\"},\"done\":true,\"done_reason\":\"length\",\"total_duration\":3935987375,\"load_duration\":4006750,\"prompt_eval_count\":34,\"prompt_eval_cached_count\":12,\"prompt_eval_duration\":96100000,\"eval_count\":60,\"eval_duration\":3818800000}"
+  }
+}

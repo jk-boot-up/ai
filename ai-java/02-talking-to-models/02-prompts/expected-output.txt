@@ -1,0 +1,36 @@
+The letters
+  delivery  My parcel was supposed to come on Monday. It is Friday.
+  damage    The cup has a crack from top to bottom.
+  bill      You took the money twice from my account.
+  question  Do you also sell the blue one in large?
+  damage    The driver left it in the rain, and now the book is a sponge.
+
+A vague wish
+  The driver left it in the rain, and now the book is a sponge.
+  the model writes: The sentence you provided is a bit of a riddle or a play on words. Let's break it down: -- ...
+
+A clear task
+  the model writes: delivery
+
+Counting instead of guessing
+  vague           1 of 12 right, 11 unusable,   3 words of instructions
+  clear           5 of 12 right,  0 unusable,  17 words of instructions
+  explained       5 of 12 right,  1 unusable,  58 words of instructions
+  with examples  11 of 12 right,  0 unusable,  96 words of instructions
+
+What is still wrong
+  clear          says bill      for: My parcel was supposed to come on Monday. It is Friday.
+  clear          says bill      for: Do you also sell the blue one in large?
+  clear          says delivery  for: The driver left it in the rain, and now the book is a sponge.
+  clear          says bill      for: According to your page it is at my door. My door knows nothing about it.
+  clear          says bill      for: Is the lamp also suitable for a bathroom?
+  clear          says delivery  for: One leg is shorter than the others, the table wobbles.
+  clear          says bill      for: I moved. Please send it to the new address, it is still on its way.
+  explained      says unusable  for: The cup has a crack from top to bottom.
+  explained      says question  for: You took the money twice from my account.
+  explained      says question  for: According to your page it is at my door. My door knows nothing about it.
+  explained      says question  for: Why do I pay for shipping if I collect it myself?
+  explained      says question  for: One leg is shorter than the others, the table wobbles.
+  explained      says question  for: I moved. Please send it to the new address, it is still on its way.
+  explained      says question  for: The discount is missing on the invoice.
+  with examples  says question  for: One leg is shorter than the others, the table wobbles.
