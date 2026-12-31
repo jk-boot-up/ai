@@ -204,11 +204,12 @@ Choosing one is a skill of its own: task, quality on your own test, speed, price
 - Every project has a narrated animation, `docs/animation.html`, that draws the real numbers step by step: a line that moves towards the
   points, weights that change, words that look at each other.
 - **Every** animation has a switch that turns the audio on and off.
-- **Amy speaks every narration, unless the listener chooses another voice.** A list on the page offers the other recorded voices and the voices of the
-  listener's own device, and remembers the choice.
+- **Amy speaks every narration, unless the listener chooses another voice.** A list on the page also offers the voices of the listener's own
+  device, and remembers the choice.
 - Every animation has at least the themes light, medium and dark.
 - The narration tells the same connected story as the demo, and what it shows is what the demo really prints.
 - The recorded clips are not in this repository, so that it stays small. `tools/voices.py` makes them, and the page fetches them from the website.
+  Only Amy is recorded, and in one format, to save storage. The format plays on every usual system: Windows, macOS, Linux, Android and iOS.
   Only when they cannot be reached does the voice of the browser speak, and the page says so.
 - One tool in `tools/` makes all pages for both languages from one story for each topic, and checks every page for the switch, the
   themes and a voice for every step. The voice is a free one that runs on this computer.

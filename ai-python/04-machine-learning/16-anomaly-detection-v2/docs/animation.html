@@ -33,6 +33,7 @@ h1 { font-size: 1.45rem; margin: 0 0 4px; }
 .printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
 .printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
 .controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+#voice { max-width: 15em; }
 button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
 button:hover { border-color: var(--soft); }
 button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
@@ -48,9 +49,11 @@ progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); 
     <div><h1>Anomaly Detection with scikit-learn</h1><p class="sub">Five thousand payments, twenty-five thefts, and one clerk who can only check fifty.</p></div>
     <div class="controls">
       <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="voice" aria-label="Voice"></select>
       <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
     </div>
   </header>
+  <p class="sub" id="note" role="status" hidden></p>
   <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
   <div class="stage">
     <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
@@ -71,10 +74,33 @@ let at = 0, playing = false, wait = null, turn = 0;
 let audioOn = store.get("course-audio") !== "off";
 let clip = null;
 
-// ---- the voice: the recorded clip, or the browser's own voice when there is no clip ----
+// ---- the voice: a recorded one, or one of this device. Amy speaks unless somebody else is chosen ----
+const CLIPS = "04-machine-learning/16-anomaly-detection-v2", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"]];
+const atHome = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
+let chosen = store.get("course-voice") || "amy";
+const JOKES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
+const deviceVoices = () => !window.speechSynthesis ? [] : speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("en") && !JOKES.test(v.name));
+function listVoices() {
+  const box = $("voice"), own = deviceVoices();
+  const group = (label, all) => {
+    const g = document.createElement("optgroup"); g.label = label;
+    all.forEach(([value, name]) => g.append(new Option(name, value)));
+    if (all.length) box.append(g);
+  };
+  box.replaceChildren();
+  group("Recorded", VOICES);
+  group("Voices of this device", own.map(v => ["device:" + v.voiceURI, v.name]));
+  box.value = chosen;
+  if (box.selectedIndex < 0) box.value = "amy";
+}
+function sources(voice) {
+  const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
+}
+function note(text) { $("note").textContent = text; $("note").hidden = !text; }
 function silence() {
   turn += 1;
-  if (clip) { clip.onended = clip.onerror = null; clip.pause(); clip = null; }
+  if (clip) { clip.onended = clip.onerror = clip.onplaying = null; clip.pause(); clip = null; }
   if (window.speechSynthesis) speechSynthesis.cancel();
   clearTimeout(wait);
 }
@@ -83,16 +109,25 @@ function speak(done) {
   const mine = turn, finish = () => { if (mine === turn) done(); };
   const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
   if (!audioOn) { read(); return; }
-  const browserVoice = () => {
+  const voice = $("voice").value;
+  const deviceVoice = () => {
     if (mine !== turn) return;
     if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
-    const words = new SpeechSynthesisUtterance(STEPS[at].say);
-    words.lang = "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    const words = new SpeechSynthesisUtterance(STEPS[at].say), who = deviceVoices().find(v => "device:" + v.voiceURI === voice);
+    if (who) words.voice = who;
+    words.lang = who ? who.lang : "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
     speechSynthesis.speak(words);
   };
-  clip = new Audio("audio/step-" + (at + 1) + ".m4a");
-  clip.onended = finish; clip.onerror = browserVoice;
-  clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+  if (voice.startsWith("device:")) { note(""); deviceVoice(); return; }
+  const waiting = sources(voice);
+  const nextSource = () => {
+    if (mine !== turn) return;
+    if (!waiting.length) { note("The recorded voice cannot be reached, so your device is speaking."); deviceVoice(); return; }
+    clip = new Audio(waiting.shift());
+    clip.onended = finish; clip.onerror = nextSource; clip.onplaying = () => note("");
+    clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+  };
+  nextSource();
 }
 
 function draw() {
@@ -121,6 +156,8 @@ $("audio").onclick = () => {
   audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
   if (playing) tell(); else silence();
 };
+$("voice").onchange = e => { chosen = e.target.value; store.set("course-voice", chosen); note(""); if (playing) tell(); else silence(); };
+if (window.speechSynthesis) speechSynthesis.addEventListener?.("voiceschanged", listVoices);
 function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
 $("theme").onchange = e => theme(e.target.value);
 document.addEventListener("keydown", e => {
@@ -129,7 +166,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowLeft") $("back").click();
   if (e.key === " ") { e.preventDefault(); $("play").click(); }
 });
-theme(store.get("course-theme") || "dark"); showAudio(); draw();
+theme(store.get("course-theme") || "dark"); showAudio(); listVoices(); draw();
 </script>
 </body>
 </html>

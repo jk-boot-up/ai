@@ -18,7 +18,7 @@ from pathlib import Path
 import voice as piper_voice
 
 ROOT = Path(__file__).resolve().parent.parent
-MODELS = {"amy": "en_US-amy-medium", "alba": "en_GB-alba-medium", "john": "en_US-john-medium"}
+MODELS = {"amy": "en_US-amy-medium", "alba": "en_GB-alba-medium"}
 
 
 def small(source, target):

@@ -29,7 +29,7 @@ from catalogue import FORMS, ROOT
 COURSE = ROOT / "ai-python"
 VOICE_HOME = Path(os.environ.get("VOICE_HOME") or Path.home() / ".cache/ai-course-voice")
 CLIPS_FROM = "https://jk-boot-up.github.io/ai-voices/"       # tools/voices.py makes what is there
-VOICES = [["amy", "Amy (American)"], ["alba", "Alba (Scottish)"]]
+VOICES = [["amy", "Amy (American)"]]          # one recorded voice takes about 230 MB there; the list also has the voices of the device
 OLD_VOICE = Path.home() / ".cache/videokit"          # an installation of the same voice, used if it is there
 NUMBERED = re.compile(r"(?i)\b(1st|2nd|3rd|first|second|third|fourth) (demo|act)\b|\b(demo|act) (\d|one|two|three)\b|\bTODO\b|"
                       r"\bversion \d|\bv[1-4]\b|\bPython \d|\b(NumPy|PyTorch|scikit-learn|pandas) \d")

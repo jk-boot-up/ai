@@ -95,7 +95,7 @@ function listVoices() {
 }
 function sources(voice) {
   const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
-  return voice !== "amy" ? [web] : atHome ? ["audio/" + name, web] : [web, "audio/" + name];
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
 }
 function note(text) { $("note").textContent = text; $("note").hidden = !text; }
 function silence() {

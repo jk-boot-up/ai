@@ -75,7 +75,7 @@ let audioOn = store.get("course-audio") !== "off";
 let clip = null;
 
 // ---- the voice: a recorded one, or one of this device. Amy speaks unless somebody else is chosen ----
-const CLIPS = "16-trust/01-fairness-v2", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"], ["alba", "Alba (Scottish)"]];
+const CLIPS = "16-trust/01-fairness-v2", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"]];
 const atHome = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
 let chosen = store.get("course-voice") || "amy";
 const JOKES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
@@ -95,7 +95,7 @@ function listVoices() {
 }
 function sources(voice) {
   const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
-  return voice !== "amy" ? [web] : atHome ? ["audio/" + name, web] : [web, "audio/" + name];
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
 }
 function note(text) { $("note").textContent = text; $("note").hidden = !text; }
 function silence() {
