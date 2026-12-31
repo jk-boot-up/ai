@@ -1,0 +1,37 @@
+Twelve guests
+  Ana   9 visits             came back
+  Ben   1 visit              stayed away
+  Cleo  7 visits, complained came back
+  Dan   3 visits, complained stayed away
+  Eva   5 visits             came back
+  Finn  2 visits, complained stayed away
+  Gus   8 visits             came back
+  Hana  4 visits, complained stayed away
+  Ivo   3 visits             came back
+  Jule  6 visits, complained stayed away
+  Kai   6 visits             came back
+  Lea   2 visits             stayed away
+
+Before learning
+  chance for Ana: 50%, for Ben: 50%
+  right: 6 of 12, surprise 0.69
+
+One small step
+  Ana came back, and the neuron had said 50%
+  visits +0.225, complaint +0.000, bias +0.250
+  chance for Ana now: 61%
+
+Many small steps
+  after    1 rounds: right 10 of 12, surprise 0.59
+  after   10 rounds: right 11 of 12, surprise 0.36
+  after  100 rounds: right 12 of 12, surprise 0.17
+  after 1000 rounds: right 12 of 12, surprise 0.06
+
+What it has learned
+  one more visit: +3.3, a complaint: -13.4, bias -8.5
+  a complaint costs as much as 4.0 visits
+
+New guests
+  Mia   7 visits             100%
+  Noah  5 visits, complained   1%
+  Olga  3 visits              82%
