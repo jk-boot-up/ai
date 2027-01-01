@@ -3,6 +3,7 @@ package course.tape;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
+import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;
@@ -19,6 +20,8 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
+import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HexFormat;
 import java.util.Map;
 import java.util.TreeMap;
@@ -103,9 +106,19 @@ public final class Tape implements AutoCloseable {
         return fresh;
     }
 
-    /** The same question has the same fingerprint, whatever the order of its fields. */
+    /** The same question has the same fingerprint, whatever the order of its fields and of its tools. Java lists the methods of a class in any order. */
     private static String fingerprint(byte[] body) throws IOException {
-        byte[] plain = body.length == 0 ? body : JSON.writeValueAsBytes(JSON.treeToValue(JSON.readTree(body), Object.class));
+        byte[] plain = body;
+        if (body.length > 0) {
+            JsonNode question = JSON.readTree(body);
+            if (question.path("tools") instanceof ArrayNode tools && tools.size() > 1) {
+                var sorted = new ArrayList<JsonNode>();
+                tools.forEach(sorted::add);
+                sorted.sort(Comparator.comparing(t -> t.at("/function/name").asText()));
+                tools.removeAll().addAll(sorted);
+            }
+            plain = JSON.writeValueAsBytes(JSON.treeToValue(question, Object.class));
+        }
         try {
             return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(plain)).substring(0, 16);
         } catch (NoSuchAlgorithmException e) {
