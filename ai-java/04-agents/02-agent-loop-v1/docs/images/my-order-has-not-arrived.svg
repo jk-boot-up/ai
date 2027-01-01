@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 678 96" width="678" height="96" role="img"><rect width="678" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="124.5" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="86.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">late?</text>
+<rect x="192.5" y="24" width="124.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="254.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">lost?</text>
+<line x1="150.5" y1="48" x2="189.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="189.5,48 176.5,41.5 176.5,54.5" style="fill:#94a3b8"/>
+<rect x="361" y="24" width="124.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="423.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">sold out?</text>
+<line x1="319" y1="48" x2="358" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="358,48 345,41.5 345,54.5" style="fill:#94a3b8"/>
+<rect x="529.5" y="24" width="124.5" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="591.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">and then?</text>
+<line x1="487.5" y1="48" x2="526.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="526.5,48 513.5,41.5 513.5,54.5" style="fill:#94a3b8"/></svg>

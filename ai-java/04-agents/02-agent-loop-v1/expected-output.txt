@@ -1,0 +1,34 @@
+Step by step
+  Ida writes: my order 812 has not arrived. Please repair this.
+  order (812)
+    -> order 812: one red lamp for Ida, parcel P55
+  send (red lamp)
+    -> error: red lamp is not in stock
+  ask_customer (red lamp)
+    -> error: red lamp is not in stock, offer something that is
+  ask_customer (blue lamp)
+    -> Ida says: yes, the blue lamp is fine, please send it
+  send (blue lamp)
+    -> blue lamp is on its way to Ida, parcel P71
+  parcel (The blue lamp has been sent to Ida via parcel P55. Thank you for your patience!)
+    -> parcel P55: lost by the carrier, it will not arrive
+  the end: The blue lamp is on its way to Ida via parcel P71. Please wait, and let us know if you need further assistance.
+  really sent: blue lamp
+
+Not enough steps
+  order (812)
+    -> order 812: one red lamp for Ida, parcel P55
+  send (red lamp)
+    -> error: red lamp is not in stock
+  ask_customer (red lamp)
+    -> error: red lamp is not in stock, offer something that is
+  the end: stopped after 2 steps, a person has to take over
+  really sent: nothing
+
+An agent that only claims it
+  says: Everything is done, dear Ida!
+    -> not finished yet
+  says: Everything is done, dear Ida!
+    -> not finished yet
+  the end: stopped after 2 steps, a person has to take over
+  really sent: nothing
