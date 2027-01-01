@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **29 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **30 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -58,7 +58,7 @@ A model that may use the methods of a Java program.
 | [02-agent-loop-v1](04-agents/02-agent-loop-v1/README.md) | An order goes wrong, and the agent repairs it step by step | plain Java | [story](04-agents/02-agent-loop-v1/docs/explained.md) · [animation](04-agents/02-agent-loop-v1/docs/animation.html) |
 | [02-agent-loop-v2](04-agents/02-agent-loop-v2/README.md) | An order goes wrong, and the agent repairs it step by step | with a library | [story](04-agents/02-agent-loop-v2/docs/explained.md) · [animation](04-agents/02-agent-loop-v2/docs/animation.html) |
 | [03-agent-memory](04-agents/03-agent-memory/README.md) | An assistant that still knows you tomorrow | one form | [story](04-agents/03-agent-memory/docs/explained.md) · [animation](04-agents/03-agent-memory/docs/animation.html) |
-| 04-tool-protocol-v1 | The library's catalogue, open to every assistant | plain Java | planned |
+| [04-tool-protocol-v1](04-agents/04-tool-protocol-v1/README.md) | The library's catalogue, open to every assistant | plain Java | [story](04-agents/04-tool-protocol-v1/docs/explained.md) · [animation](04-agents/04-tool-protocol-v1/docs/animation.html) |
 | 04-tool-protocol-v2 | The library's catalogue, open to every assistant | with a library | planned |
 | 05-agent-workflows-v1 | A holiday request that waits for the boss | plain Java | planned |
 | 05-agent-workflows-v2 | A holiday request that waits for the boss | with a library | planned |

@@ -1,0 +1,22 @@
+Getting to know each other
+  -> {"jsonrpc":"2.0","id":1,"method":"initialize","params":{"capabilities":{},"clientInfo":{"name":"course","version":"1"},"protocolVersion":"2025-06-18"}}
+  <- {"jsonrpc":"2.0","id":1,"result":{"capabilities":{"tools":{}},"protocolVersion":"2025-06-18","serverInfo":{"name":"town library","version":"1"}}}
+  -> {"jsonrpc":"2.0","method":"notifications/initialized"}
+
+What can you do?
+  -> {"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}
+  <- {"jsonrpc":"2.0","id":2,"result":{"tools":[{"description":"Finds books by a word in the title or by the author, and says whether they are on the shelf","inputSchema":{"properties":{"word":{"type":"string"}},"required":["word"],"type":"object"},"name":"find_book"}]}}
+
+Using it
+  -> {"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"arguments":{"word":"whale"},"name":"find_book"}}
+  <- {"jsonrpc":"2.0","id":3,"result":{"content":[{"text":"The Whale at Night by R. Olsen, on the shelf; Whales and Men by T. Brandt, borrowed","type":"text"}],"isError":false}}
+
+The assistant only knows the protocol
+  find_book: Finds books by a word in the title or by the author, and says whether they are on the shelf
+  whale -> The Whale at Night by R. Olsen, on the shelf; Whales and Men by T. Brandt, borrowed
+  keller -> Bread from the Village by A. Keller, on the shelf
+  dragon -> no book found
+
+When something is wrong
+  without a word -> word is missing
+  burn_book -> unknown tool burn_book
