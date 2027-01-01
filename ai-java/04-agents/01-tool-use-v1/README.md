@@ -20,7 +20,7 @@ That is the whole secret behind assistants that do something. Here, it is built 
 ./test.sh    # the tests, which also check what the demo prints
 ```
 
-The demo took about 1 second and about 120 MB of memory on a computer with 8 GB.
+The demo took about 2 seconds and about 90 MB of memory on a computer with 8 GB.
 
 ## New words
 
