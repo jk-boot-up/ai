@@ -1,0 +1,4 @@
+dependencies {
+    implementation project(':tape')      // plays the recorded answers of the model
+    implementation libs.jackson          // Java has no JSON of its own
+}

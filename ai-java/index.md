@@ -1,6 +1,6 @@
 # AI for Java developers: all projects
 
-In learning order. **24 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
+In learning order. **25 of 47 projects are finished.** [The plan](PLAN.md) says what belongs to the course and what does not.
 
 ## 1. How it works inside
 
@@ -53,7 +53,7 @@ A model that may use the methods of a Java program.
 
 | Project | Worked example | How | |
 | --- | --- | --- | --- |
-| 01-tool-use-v1 | Ask for the stock, and a Java method answers | plain Java | planned |
+| [01-tool-use-v1](04-agents/01-tool-use-v1/README.md) | Ask for the stock, and a Java method answers | plain Java | [story](04-agents/01-tool-use-v1/docs/explained.md) · [animation](04-agents/01-tool-use-v1/docs/animation.html) |
 | 01-tool-use-v2 | Ask for the stock, and a Java method answers | with a library | planned |
 | 02-agent-loop-v1 | An order goes wrong, and the agent repairs it step by step | plain Java | planned |
 | 02-agent-loop-v2 | An order goes wrong, and the agent repairs it step by step | with a library | planned |

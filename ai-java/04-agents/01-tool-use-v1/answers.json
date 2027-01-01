@@ -1,0 +1,62 @@
+{
+  "/api/chat 07abbe180dd6167d" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:39:50.091975Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Good morning! How can I assist you today?\",\"thinking\":\"Okay, the user said \\\"Good morning!\\\" and I need to respond. Since they're in a garden shop, maybe they want to check stock or prices. But their message isn't asking about those things. I should acknowledge their greeting and offer help. Let me keep it friendly and ask how I can assist them. No need to call any functions here because there's no specific query about stock or prices.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":6566112792,\"load_duration\":27349667,\"prompt_eval_count\":239,\"prompt_eval_cached_count\":229,\"prompt_eval_duration\":91416000,\"eval_count\":97,\"eval_duration\":6380757000}"
+  },
+  "/api/chat 191b47a38ca2c299" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:38:37.698471Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"name\\\": \\\"price\\\", \\\"arguments\\\": {\\\"article\\\": \\\"watering can\\\", \\\"pieces\\\": 14}}\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1705875792,\"load_duration\":3740500,\"prompt_eval_count\":251,\"prompt_eval_cached_count\":229,\"prompt_eval_duration\":137537000,\"eval_count\":25,\"eval_duration\":1532708000}"
+  },
+  "/api/chat 1cac53b765b1f7f8" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:39:40.025822Z\",\"message\":{\"role\":\"assistant\",\"content\":\"\",\"thinking\":\"Okay, the user is asking how much 3 rakes and 2 wheelbarrows cost. Let me check the tools provided. There's a function called price that takes an article and a number of pieces. The article can be rake, spade, watering can, or wheelbarrow. The user mentioned rakes and wheelbarrows, so I need to call the price function with those articles and the respective quantities. The function requires the article type and the pieces parameter. So for rakes, pieces would be 3, and for wheelbarrows, pieces would be 2. I should make two separate function calls, one for each article. Wait, the user didn't specify the price of each item, so maybe the function will return the total cost based on the shop's current prices. But since I don't have the actual price data, I can't compute the exact amount. However, the user just wants to know the cost, so the function call is necessary. I need to structure the tool calls correctly. Each article piece is a separate call. So first, call price with article \\\"rake\\\" and pieces 3, then call price with article \\\"wheelbarrow\\\" and pieces 2. Then combine the results. But since the assistant can only make one tool call at a time, maybe I should do both in separate steps. But the user's question is a single query, so perhaps the assistant should handle both in one response. However, the tools might not support multiple calls in one response. The instructions say to call one or more functions. So I'll make two tool calls, one for each article.\\n\",\"tool_calls\":[{\"id\":\"call_h22dhiba\",\"function\":{\"index\":0,\"name\":\"price\",\"arguments\":{\"article\":\"rake\",\"pieces\":3}}},{\"id\":\"call_xvwqrosa\",\"function\":{\"index\":1,\"name\":\"price\",\"arguments\":{\"article\":\"wheelbarrow\",\"pieces\":2}}}]},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":26543583334,\"load_duration\":6259917,\"prompt_eval_count\":250,\"prompt_eval_cached_count\":232,\"prompt_eval_duration\":141711000,\"eval_count\":390,\"eval_duration\":26360449000}"
+  },
+  "/api/chat 2cc337260672807f" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:39:13.372495Z\",\"message\":{\"role\":\"assistant\",\"content\":\"14 watering cans cost 138.60 euros.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1169386667,\"load_duration\":5572667,\"prompt_eval_count\":296,\"prompt_eval_cached_count\":239,\"prompt_eval_duration\":251041000,\"eval_count\":15,\"eval_duration\":878640000}"
+  },
+  "/api/chat 302275f8115ec421" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:38:45.2481Z\",\"message\":{\"role\":\"assistant\",\"content\":\"\",\"thinking\":\"Okay, the user is asking how many rakes are in the shop. I need to use the count function for that. The function requires the article type, which in this case is \\\"rake\\\". Since they didn't specify a particular piece count, I'll use the default which is 0. So I'll call the count function with the article as \\\"rake\\\" and pieces as 0.\\n\",\"tool_calls\":[{\"id\":\"call_z0awielt\",\"function\":{\"index\":0,\"name\":\"count\",\"arguments\":{\"article\":\"rake\",\"pieces\":0}}}]},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":7461193917,\"load_duration\":5436000,\"prompt_eval_count\":244,\"prompt_eval_cached_count\":229,\"prompt_eval_duration\":141992000,\"eval_count\":112,\"eval_duration\":7304155000}"
+  },
+  "/api/chat 3453065b7f9806ce" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:39:43.155288Z\",\"message\":{\"role\":\"assistant\",\"content\":\"The total cost for 3 rakes and 2 wheelbarrows is 158.00 euros.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":2261397708,\"load_duration\":88104166,\"prompt_eval_count\":334,\"prompt_eval_cached_count\":244,\"prompt_eval_duration\":359902000,\"eval_count\":25,\"eval_duration\":1568560000}"
+  },
+  "/api/chat 6af1fc5d4a12981d" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:38:35.887261Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Yes, I have a spade in the shop.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1485981834,\"load_duration\":17419875,\"prompt_eval_count\":251,\"prompt_eval_cached_count\":229,\"prompt_eval_duration\":122695000,\"eval_count\":12,\"eval_duration\":598879000}"
+  },
+  "/api/chat 7543203af308dee0" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:38:46.282776Z\",\"message\":{\"role\":\"assistant\",\"content\":\"There are 12 rakes in the shop.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":954828750,\"load_duration\":6023125,\"prompt_eval_count\":289,\"prompt_eval_cached_count\":238,\"prompt_eval_duration\":261745999,\"eval_count\":12,\"eval_duration\":670460000}"
+  },
+  "/api/chat 7a11f5643b0cb470" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:38:59.857523Z\",\"message\":{\"role\":\"assistant\",\"content\":\"\",\"thinking\":\"Okay, the user is asking if I have a spade. I need to check the available tools. The first tool checks the count of a specific article, like a spade. So I should call the count function with \\\"spade\\\" as the article. Then, the second tool gives the price, but the user didn't ask for price. They just want to know if they can get a spade. So maybe they want the count first. Let me check the functions again. The count function returns how many pieces are in the shop. So I'll use that to answer if they have any. If the count is greater than zero, yes; otherwise, no. But the user might also want the price, but since they didn't ask for price, maybe just the count is needed. So the tool call would be to count the spade pieces.\\n\",\"tool_calls\":[{\"id\":\"call_x6bpvqca\",\"function\":{\"index\":0,\"name\":\"count\",\"arguments\":{\"article\":\"spade\"}}}]},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":13445136000,\"load_duration\":9308250,\"prompt_eval_count\":245,\"prompt_eval_cached_count\":229,\"prompt_eval_duration\":110306000,\"eval_count\":199,\"eval_duration\":13265377000}"
+  },
+  "/api/chat a14e13a324b51e97" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:38:33.829662Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I don't have any rakes.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1184413625,\"load_duration\":133514250,\"prompt_eval_count\":52,\"prompt_eval_cached_count\":51,\"prompt_eval_duration\":184701000,\"eval_count\":9,\"eval_duration\":319214000}"
+  },
+  "/api/chat b28b289f6d322f7e" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:39:01.637121Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I don't have any spades in the shop.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1104319375,\"load_duration\":107914417,\"prompt_eval_count\":285,\"prompt_eval_cached_count\":239,\"prompt_eval_duration\":188209000,\"eval_count\":12,\"eval_duration\":684943000}"
+  },
+  "/api/chat c54e78602524cd0a" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2026-12-31T19:39:12.019018Z\",\"message\":{\"role\":\"assistant\",\"content\":\"\",\"thinking\":\"Okay, the user is asking how much 14 watering cans cost. Let me check the tools provided. There's a function called price that takes an article and the number of pieces. The article here is \\\"watering can\\\" and the pieces are 14. So I need to call the price function with those parameters. The function will calculate the total cost based on the price per piece. Since the tools don't have the actual price value, I can't compute the exact number, but the function will handle the calculation. I should return the function call with the given parameters.\\n\",\"tool_calls\":[{\"id\":\"call_rcmgtzfh\",\"function\":{\"index\":0,\"name\":\"price\",\"arguments\":{\"article\":\"watering can\",\"pieces\":14}}}]},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":10016453958,\"load_duration\":8432541,\"prompt_eval_count\":245,\"prompt_eval_cached_count\":229,\"prompt_eval_duration\":109704000,\"eval_count\":151,\"eval_duration\":9863084000}"
+  }
+}

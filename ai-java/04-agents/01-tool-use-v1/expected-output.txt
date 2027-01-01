@@ -1,0 +1,34 @@
+Without tools
+  How many rakes do you have?
+    I don't have any rakes.
+
+In a hurry
+  Do you have a spade for me?
+    Yes, I have a spade in the shop.
+  What do 14 watering cans cost?
+    {"name": "price", "arguments": {"article": "watering can", "pieces": 14}}
+
+The model asks, and Java answers
+  How many rakes do you have?
+    Java: count {"article":"rake","pieces":0} -> 12 pieces
+    There are 12 rakes in the shop.
+  Do you have a spade for me?
+    Java: count {"article":"spade"} -> 0 pieces
+    I don't have any spades in the shop.
+  What do 14 watering cans cost?
+    Java: price {"article":"watering can","pieces":14} -> 138.60 euros
+    14 watering cans cost 138.60 euros.
+  What do 3 rakes and 2 wheelbarrows cost?
+    Java: price {"article":"rake","pieces":3} -> 55.50 euros
+    Java: price {"article":"wheelbarrow","pieces":2} -> 158.00 euros
+    The total cost for 3 rakes and 2 wheelbarrows is 158.00 euros.
+
+When no tool is needed
+  Good morning!
+    Good morning! How can I assist you today?
+
+Java checks every wish
+  a wish without the pieces: error: pieces is missing, or it is not possible
+  pieces as a word: error: pieces is missing, or it is not possible
+  an article that does not exist: error: article is missing, or it is not possible
+  less than nothing: the number of pieces must be at least 1
