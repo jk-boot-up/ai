@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 457 166" width="457" height="166" role="img"><rect width="457" height="166" rx="12" fill="#0f172a"/><text x="239.36" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">before</text>
+<text x="368.48" y="36" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">after</text>
+<text x="164.8" y="76" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">drink: replace</text>
+<rect x="175.8" y="55" width="127.12" height="42" rx="3" style="fill:#1e293b;stroke:#475569;stroke-width:2"/>
+<text x="239.36" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#e2e8f0">tea</text>
+<rect x="304.92" y="55" width="127.12" height="42" rx="3" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="368.48" y="76" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#38bdf8">coffee</text>
+<text x="164.8" y="120" text-anchor="end" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:#94a3b8">allergy: add</text>
+<rect x="175.8" y="99" width="127.12" height="42" rx="3" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="239.36" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#fbbf24">nuts</text>
+<rect x="304.92" y="99" width="127.12" height="42" rx="3" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="368.48" y="120" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:#34d399">nuts, apples</text></svg>

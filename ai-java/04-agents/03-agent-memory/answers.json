@@ -1,0 +1,57 @@
+{
+  "/api/chat 0b9c716e4ffc9e1e" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:07:28.418534Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"facts\\\": [{\\\"kind\\\": \\\"NAME\\\", \\\"value\\\": \\\"Mara\\\"}] }\",\"thinking\":\"Okay, let's see. The user provided a message: \\\"Hello, I am Mara.\\\" They want me to find facts about Mara based on the given information.\\n\\nFirst, the name is Mara. The guest says \\\"I am Mara,\\\" so the name is straightforward. The user didn't mention any allergies, so that's empty. The favorite drink isn't mentioned either. So the answer should be a list with the name \\\"Mara\\\" as the only entry.\\n\\nI need to make sure I'm not missing any other details. The user didn't mention allergies, favorite drink, or any other attributes. So the list should just have the name.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":13024955625,\"load_duration\":206546083,\"prompt_eval_count\":86,\"prompt_eval_cached_count\":73,\"prompt_eval_duration\":323759000,\"eval_count\":155,\"eval_duration\":11549839000}"
+  },
+  "/api/chat 0c873e293952a39f" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:13.649479Z\",\"message\":{\"role\":\"assistant\",\"content\":\"Yes, I do. You are Mara.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":806073375,\"load_duration\":37014250,\"prompt_eval_count\":81,\"prompt_eval_cached_count\":61,\"prompt_eval_duration\":97263000,\"eval_count\":10,\"eval_duration\":536629000}"
+  },
+  "/api/chat 117c4e5b67064bac" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:45.910074Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I recommend the lemon cake, as it is free from your allergy ingredients.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":2622349542,\"load_duration\":207246833,\"prompt_eval_count\":79,\"prompt_eval_cached_count\":25,\"prompt_eval_duration\":491868000,\"eval_count\":16,\"eval_duration\":920097000}"
+  },
+  "/api/chat 181bed7adfabc7ac" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:07:10.886362Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I recommend trying the apple cake.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":2242038083,\"load_duration\":317438833,\"prompt_eval_count\":75,\"prompt_eval_cached_count\":13,\"prompt_eval_duration\":615002000,\"eval_count\":8,\"eval_duration\":411631000}"
+  },
+  "/api/chat 1c3c05877c0fdd9c" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:41.122377Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"facts\\\": [{\\\"kind\\\": \\\"NAME\\\", \\\"value\\\": \\\"the person\\\"}, {\\\"kind\\\": \\\"ALLERGY\\\", \\\"value\\\": \\\"apples\\\"}, {\\\"kind\\\": \\\"FAVOURITE_DRINK\\\", \\\"value\\\": \\\"\\\"}] }\",\"thinking\":\"Okay, let's see. The user mentioned they're allergic to apples. So, the name they're called would be \\\"the person\\\" since there's no specific name given. The allergy is apples. Their favorite drink isn't mentioned, so that's empty. The answer should be a list with the decisive word, which is \\\"apples\\\" here.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":10114619541,\"load_duration\":210309500,\"prompt_eval_count\":89,\"prompt_eval_cached_count\":73,\"prompt_eval_duration\":270374000,\"eval_count\":126,\"eval_duration\":9142354000}"
+  },
+  "/api/chat 7fda1ee0943e9692" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:12.50614Z\",\"message\":{\"role\":\"assistant\",\"content\":\"You can eat the lemon cake.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1811542458,\"load_duration\":61812208,\"prompt_eval_count\":80,\"prompt_eval_cached_count\":28,\"prompt_eval_duration\":396000000,\"eval_count\":8,\"eval_duration\":451051000}"
+  },
+  "/api/chat bdc61547940b6b8e" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:29.269308Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"facts\\\": [{\\\"kind\\\": \\\"FAVOURITE_DRINK\\\", \\\"value\\\": \\\"coffee\\\"}] }\",\"thinking\":\"Okay, let's see. The user provided a message: \\\"I drink coffee now, tea is boring.\\\" They want me to extract facts about themselves.\\n\\nFirst, the name isn't mentioned, so that's a blank. The allergy part isn't there either. They mentioned they drink coffee now, so the favorite drink is coffee. Tea is boring, which might mean they don't like tea, but the question asks for the decisive word. Since they drink coffee now, that's the key fact. The other part about tea being boring isn't necessary for the answer. So the list should be empty except for the favorite drink.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":13428087958,\"load_duration\":10800542,\"prompt_eval_count\":89,\"prompt_eval_cached_count\":73,\"prompt_eval_duration\":159345000,\"eval_count\":156,\"eval_duration\":12219737000}"
+  },
+  "/api/chat bff2f7346a5940d0" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:09.313855Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"facts\\\": [] }\",\"thinking\":\"Okay, let's see. The user asked if it's going to rain today. The response from the guest is about their name, allergies, favorite drink, and other details. But the user's question is about weather, which isn't directly addressed in the provided information. The guest's response doesn't mention anything related to weather. So, there are no facts here related to the weather question. The answer should be an empty list since there's no relevant information provided.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":8651432667,\"load_duration\":186043709,\"prompt_eval_count\":87,\"prompt_eval_cached_count\":73,\"prompt_eval_duration\":302138000,\"eval_count\":106,\"eval_duration\":7710788000}"
+  },
+  "/api/chat cbc12672a3b590df" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:08:15.476876Z\",\"message\":{\"role\":\"assistant\",\"content\":\"I don't know your name, but I'll do my best to help you.\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":1515747375,\"load_duration\":29790584,\"prompt_eval_count\":76,\"prompt_eval_cached_count\":28,\"prompt_eval_duration\":267452999,\"eval_count\":18,\"eval_duration\":1121638000}"
+  },
+  "/api/chat f8ea026e5c025f39" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:07:59.377994Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"facts\\\": [{\\\"kind\\\": \\\"FAVOURITE_DRINK\\\", \\\"value\\\": \\\"tea\\\"}] }\",\"thinking\":\"Okay, let's see. The user mentioned they love tea. So, the favorite drink would be tea. They also said they're called something, but the name isn't provided. The allergy part isn't mentioned here. So the answer should be a list with \\\"tea\\\" as the decisive word.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":8979867083,\"load_duration\":353441416,\"prompt_eval_count\":88,\"prompt_eval_cached_count\":74,\"prompt_eval_duration\":412903000,\"eval_count\":91,\"eval_duration\":6609247000}"
+  },
+  "/api/chat fca22d9ba1788c8f" : {
+    "status" : 200,
+    "type" : "application/json; charset=utf-8",
+    "body" : "{\"model\":\"qwen3:1.7b\",\"created_at\":\"2027-01-01T07:07:47.836458Z\",\"message\":{\"role\":\"assistant\",\"content\":\"{ \\\"facts\\\": [{\\\"kind\\\": \\\"ALLERGY\\\", \\\"value\\\": \\\"nuts\\\"}] }\",\"thinking\":\"Okay, let's see. The user mentioned they're allergic to nuts. So, first, I need to find facts about themselves. The name isn't given, so maybe it's not necessary. The allergy is to nuts, which is a key fact. The favorite drink isn't mentioned either. So the only fact here is the allergy. The question asks for the decisive word, which would be \\\"nuts\\\" since that's the specific thing they're allergic to. I should make sure not to include the name or the favorite drink as they aren't provided. So the answer should be a list with \\\"nuts\\\" as the only element.\\n\"},\"done\":true,\"done_reason\":\"stop\",\"total_duration\":12655406875,\"load_duration\":264942500,\"prompt_eval_count\":86,\"prompt_eval_cached_count\":73,\"prompt_eval_duration\":508031000,\"eval_count\":155,\"eval_duration\":11352473000}"
+  }
+}

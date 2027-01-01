@@ -1,0 +1,32 @@
+Without notes
+  table 4: Which cake can I eat?
+    waiter: I recommend trying the apple cake.
+
+Listening
+  table 4: Hello, I am Mara.
+    the notes: {name=Mara}
+  table 4: I am allergic to nuts.
+    the notes: {allergy=nuts, name=Mara}
+  table 4: I love tea, by the way.
+    the notes: {allergy=nuts, favourite drink=tea, name=Mara}
+  table 4: Is it going to rain today?
+    nothing to write down
+
+The next morning
+  table 4: Which cake can I eat?
+    waiter: You can eat the lemon cake.
+  table 4: Do you still know my name?
+    waiter: Yes, I do. You are Mara.
+  table 7: Do you still know my name?
+    waiter: I don't know your name, but I'll do my best to help you.
+
+People change
+  table 4: I drink coffee now, tea is boring.
+    the notes: {allergy=nuts, favourite drink=coffee, name=Mara}
+  table 4: And I am allergic to apples, too.
+    the notes: {allergy=nuts, apples, favourite drink=coffee, name=Mara}
+  table 4: Which cake can I eat?
+    waiter: I recommend the lemon cake, as it is free from your allergy ingredients.
+
+Please forget me
+  in the file: {}
