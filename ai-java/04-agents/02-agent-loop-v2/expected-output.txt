@@ -1,0 +1,30 @@
+The library runs the loop
+  Ida writes: my order 812 has not arrived. Please repair this.
+  parcel (812)
+    -> error: there is no parcel 812, the number is written on the order
+  askCustomer (red lamp)
+    -> error: red lamp is not in stock, offer something that is
+  askCustomer (blue lamp)
+    -> Ida says: yes, the blue lamp is fine, please send it
+  send (blue lamp)
+    -> blue lamp is on its way to Ida, parcel P71
+  the end: The blue lamp is on its way to Ida via parcel P71.
+  really sent: blue lamp
+
+Not enough steps
+  parcel (812)
+    -> error: there is no parcel 812, the number is written on the order
+  askCustomer (red lamp)
+    -> error: red lamp is not in stock, offer something that is
+  the end: stopped, too many steps: a person has to take over
+  really sent: nothing
+
+An agent that only claims it
+  says: Everything is done, dear Ida!
+    -> not finished yet
+  says: Everything is done, dear Ida!
+    -> not finished yet
+  says: Everything is done, dear Ida!
+    -> not finished yet
+  the end: stopped after 3 attempts: a person has to take over
+  really sent: nothing

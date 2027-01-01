@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Loop with LangChain4j, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+#voice { max-width: 15em; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Agent Loop with LangChain4j</h1><p class="sub">The library runs the loop, and we only write the tools. The same task, and the agent takes another way, without ever looking at the order. Is that a problem?</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="voice" aria-label="Voice"></select>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <p class="sub" id="note" role="status" hidden></p>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "The loop is already there", "say": "Ida's parcel is lost again, and we repair her order once more. By hand, we wrote a loop for it: think, act, look, and again. With the library, we do not write any loop at all. We give the assistant five tools, from looking at the order to sending a lamp. Then we call one method with the task. And the library goes on by itself, as long as the model asks for tools. That is all there is to it. So every assistant with tools is already a little agent. What is left for us is the interesting part. What may it do, and when is it really done?", "caption": "the loop is already built in", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1013 96\" width=\"1013\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"292.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"170.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">the task<\/text>\n<rect x=\"360.5\" y=\"24\" width=\"292.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"506.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">the library runs the loop<\/text>\n<line x1=\"318.5\" y1=\"48\" x2=\"357.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"357.5,48 344.5,41.5 344.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"697\" y=\"24\" width=\"292.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"843.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">the result<\/text>\n<line x1=\"655\" y1=\"48\" x2=\"694\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"694,48 681,41.5 681,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["Ida writes: my order 812 has not arrived. Please repair this.", "parcel (812)", "  -> error: there is no parcel 812, the number is written on the order", "askCustomer (red lamp)", "  -> error: red lamp is not in stock, offer something that is", "askCustomer (blue lamp)", "  -> Ida says: yes, the blue lamp is fine, please send it", "send (blue lamp)", "  -> blue lamp is on its way to Ida, parcel P71", "the end: The blue lamp is on its way to Ida via parcel P71.", "really sent: blue lamp"]}, {"title": "Another way to the goal", "say": "Let us see what it does. It looks for a parcel, but with the number of the order. Error, there is no such parcel. Then it offers Ida a red lamp. Error, sold out, offer something else. So it offers the blue lamp, Ida agrees, and it is sent. Four steps, and the work is done! By hand, it had been another way. There, it had read the order first. The same model, the same task, the same shop. Only the tools stood in another order in the list, and that was enough. So never expect an agent to walk the same way each time. It is not a program, it is more like a hiker.", "caption": "another way, and the same goal", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 254\" width=\"442\" height=\"254\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"122.72\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">by hand<\/text>\n<text x=\"320.16\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">with the library<\/text>\n<rect x=\"25\" y=\"55\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"122.72\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">read the order<\/text>\n<rect x=\"222.44\" y=\"55\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"320.16\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">look for the parcel<\/text>\n<rect x=\"25\" y=\"99\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"122.72\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">send the red lamp<\/text>\n<rect x=\"222.44\" y=\"99\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"320.16\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">offer the red lamp<\/text>\n<rect x=\"25\" y=\"143\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"122.72\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">offer the blue lamp<\/text>\n<rect x=\"222.44\" y=\"143\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"320.16\" y=\"164\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">offer the blue lamp<\/text>\n<rect x=\"25\" y=\"187\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"122.72\" y=\"208\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">send the blue lamp<\/text>\n<rect x=\"222.44\" y=\"187\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"320.16\" y=\"208\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">send the blue lamp<\/text><\/svg>", "printed": ["Ida writes: my order 812 has not arrived. Please repair this.", "parcel (812)", "  -> error: there is no parcel 812, the number is written on the order", "askCustomer (red lamp)", "  -> error: red lamp is not in stock, offer something that is", "askCustomer (blue lamp)", "  -> Ida says: yes, the blue lamp is fine, please send it", "send (blue lamp)", "  -> blue lamp is on its way to Ida, parcel P71", "the end: The blue lamp is on its way to Ida via parcel P71.", "really sent: blue lamp"]}, {"title": "Lucky, or good?", "say": "Did you notice something? This time, the agent never looked at the order at all. It offered lamps because the shop sells lamps. That went well. But what if Ida had ordered two of them? Then she would only have got one, and the agent would have been proud of itself. The result is right, and the way was luck. So look at the steps from time to time, and not only at the end. If a step must never be left out, do not ask for it in the prompt. Let the tool insist on it. Nothing is sent before the order has been read. One line of Java, and luck is no longer needed.", "caption": "a good result can still be luck", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 267 122\" width=\"267\" height=\"122\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"78.8\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">the result<\/text>\n<text x=\"188.4\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">the order<\/text>\n<rect x=\"25\" y=\"55\" width=\"107.6\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"78.8\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">right<\/text>\n<rect x=\"134.6\" y=\"55\" width=\"107.6\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"188.4\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">never read<\/text><\/svg>", "printed": ["Ida writes: my order 812 has not arrived. Please repair this.", "parcel (812)", "  -> error: there is no parcel 812, the number is written on the order", "askCustomer (red lamp)", "  -> error: red lamp is not in stock, offer something that is", "askCustomer (blue lamp)", "  -> Ida says: yes, the blue lamp is fine, please send it", "send (blue lamp)", "  -> blue lamp is on its way to Ida, parcel P71", "the end: The blue lamp is on its way to Ida via parcel P71.", "really sent: blue lamp"]}, {"title": "The tool that says no", "say": "On another attempt, we saw something even more exciting. The agent found out that there were four blue lamps, and wanted to send one right away. Without asking Ida! That would have been a surprise in the mail. But the tool said no. Ida ordered a red lamp, and has not agreed to a blue one, so ask her first. And the agent asked. In the rules, we had not even mentioned it, we had simply forgotten. The shop protected itself all the same. That is why such things belong into the tools. There, they also work if the prompt is incomplete, and if the model has a bad day.", "caption": "rules in the tool are always kept", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1098 96\" width=\"1098\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"138.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-f87171, #f87171)\">send without asking<\/text>\n<rect x=\"297.5\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"412.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">the tool says no<\/text>\n<line x1=\"255.5\" y1=\"48\" x2=\"294.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"294.5,48 281.5,41.5 281.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"571\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"685.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">ask Ida<\/text>\n<line x1=\"529\" y1=\"48\" x2=\"568\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"568,48 555,41.5 555,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"844.5\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"959.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">send<\/text>\n<line x1=\"802.5\" y1=\"48\" x2=\"841.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"841.5,48 828.5,41.5 828.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["Ida writes: my order 812 has not arrived. Please repair this.", "parcel (812)", "  -> error: there is no parcel 812, the number is written on the order", "askCustomer (red lamp)", "  -> error: red lamp is not in stock, offer something that is", "askCustomer (blue lamp)", "  -> Ida says: yes, the blue lamp is fine, please send it", "send (blue lamp)", "  -> blue lamp is on its way to Ida, parcel P71", "the end: The blue lamp is on its way to Ida via parcel P71.", "really sent: blue lamp"]}, {"title": "The library believes everything", "say": "What does the library do with an agent that only claims to be done? It believes it. As soon as no more tool is asked for, its work is over. Everything is done, dear Ida, and the method returns this beautiful sentence. So we put our own check around it. Was a lamp really sent? If not, the agent is sent back to work, three times at most. Then a person takes over. These are a few lines, and they make the difference between a nice demonstration and a system that you can rely on. No library can do this for you, because only you know what your goal is.", "caption": "only you know what done means", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 846 96\" width=\"846\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"166.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"107.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-f87171, #f87171)\">it says: done<\/text>\n<rect x=\"234.5\" y=\"24\" width=\"166.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"317.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">our check<\/text>\n<line x1=\"192.5\" y1=\"48\" x2=\"231.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"231.5,48 218.5,41.5 218.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"445\" y=\"24\" width=\"166.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"528.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">back to work<\/text>\n<line x1=\"403\" y1=\"48\" x2=\"442\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"442,48 429,41.5 429,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"655.5\" y=\"24\" width=\"166.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"738.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">or a person<\/text>\n<line x1=\"613.5\" y1=\"48\" x2=\"652.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"652.5,48 639.5,41.5 639.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["says: Everything is done, dear Ida!", "  -> not finished yet", "says: Everything is done, dear Ida!", "  -> not finished yet", "says: Everything is done, dear Ida!", "  -> not finished yet", "the end: stopped after 3 attempts: a person has to take over", "really sent: nothing"]}, {"title": "An error that was hiding", "say": "A small confession at the end. When there are too many steps, the library throws an exception. We caught it, and wrote: stopped, too many steps. That looked good. Only by chance did we notice that a completely different error was hiding behind it. Something in our recording was broken, and our program cheerfully said: too many steps. It would have taken a long time to find. So now we look closely at what we catch, and everything else is passed on. With agents, this is especially important. They always have an excuse ready, and your program should not help them with it.", "caption": "only catch what you expect", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 136\" width=\"396\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"164.8\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">too many steps<\/text>\n<rect x=\"175.8\" y=\"25\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"273.52\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">a person takes over<\/text>\n<text x=\"164.8\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">anything else<\/text>\n<rect x=\"175.8\" y=\"69\" width=\"195.44\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"273.52\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">do not hide it<\/text><\/svg>", "printed": ["parcel (812)", "  -> error: there is no parcel 812, the number is written on the order", "askCustomer (red lamp)", "  -> error: red lamp is not in stock, offer something that is", "the end: stopped, too many steps: a person has to take over", "really sent: nothing"]}, {"title": "What to remember", "say": "To sum up. Whoever gives tools to an assistant in this library already has an agent, and the loop comes for free. It does not always take the same way, so test the result, and look at the steps. A good result can be luck. Whatever must always be kept belongs into the tools, where nobody can forget it. The library stops when the model stops, so check yourself whether the goal was reached. Set a limit, and only catch the errors that you expect. Then your agent may wander about as it likes. It will arrive, or you will hear about it.", "caption": "the loop is free, the fence is yours", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 730 96\" width=\"730\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"198\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"123\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">tools with rules<\/text>\n<rect x=\"266\" y=\"24\" width=\"198\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"365\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">the loop<\/text>\n<line x1=\"224\" y1=\"48\" x2=\"263\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"263,48 250,41.5 250,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"508\" y=\"24\" width=\"198\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"607\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">your own check<\/text>\n<line x1=\"466\" y1=\"48\" x2=\"505\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"505,48 492,41.5 492,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["Ida writes: my order 812 has not arrived. Please repair this.", "parcel (812)", "  -> error: there is no parcel 812, the number is written on the order", "askCustomer (red lamp)", "  -> error: red lamp is not in stock, offer something that is", "askCustomer (blue lamp)", "  -> Ida says: yes, the blue lamp is fine, please send it", "send (blue lamp)", "  -> blue lamp is on its way to Ida, parcel P71", "the end: The blue lamp is on its way to Ida via parcel P71.", "really sent: blue lamp"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: a recorded one, or one of this device. Amy speaks unless somebody else is chosen ----
+const CLIPS = "04-agents/02-agent-loop-v2", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"]];
+const atHome = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
+let chosen = store.get("course-voice") || "amy";
+const JOKES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
+const deviceVoices = () => !window.speechSynthesis ? [] : speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("en") && !JOKES.test(v.name));
+function listVoices() {
+  const box = $("voice"), own = deviceVoices();
+  const group = (label, all) => {
+    const g = document.createElement("optgroup"); g.label = label;
+    all.forEach(([value, name]) => g.append(new Option(name, value)));
+    if (all.length) box.append(g);
+  };
+  box.replaceChildren();
+  group("Recorded", VOICES);
+  group("Voices of this device", own.map(v => ["device:" + v.voiceURI, v.name]));
+  box.value = chosen;
+  if (box.selectedIndex < 0) box.value = "amy";
+}
+function sources(voice) {
+  const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
+}
+function note(text) { $("note").textContent = text; $("note").hidden = !text; }
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = clip.onplaying = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const voice = $("voice").value;
+  const deviceVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say), who = deviceVoices().find(v => "device:" + v.voiceURI === voice);
+    if (who) words.voice = who;
+    words.lang = who ? who.lang : "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  if (voice.startsWith("device:")) { note(""); deviceVoice(); return; }
+  const waiting = sources(voice);
+  const nextSource = () => {
+    if (mine !== turn) return;
+    if (!waiting.length) { note("The recorded voice cannot be reached, so your device is speaking."); deviceVoice(); return; }
+    clip = new Audio(waiting.shift());
+    clip.onended = finish; clip.onerror = nextSource; clip.onplaying = () => note("");
+    clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+  };
+  nextSource();
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+$("voice").onchange = e => { chosen = e.target.value; store.set("course-voice", chosen); note(""); if (playing) tell(); else silence(); };
+if (window.speechSynthesis) speechSynthesis.addEventListener?.("voiceschanged", listVoices);
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); listVoices(); draw();
+</script>
+</body>
+</html>

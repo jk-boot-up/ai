@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1098 96" width="1098" height="96" role="img"><rect width="1098" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="229.5" height="48" rx="9" style="fill:#3f1d24;stroke:#f87171;stroke-width:3"/>
+<text x="138.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#f87171">send without asking</text>
+<rect x="297.5" y="24" width="229.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="412.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">the tool says no</text>
+<line x1="255.5" y1="48" x2="294.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="294.5,48 281.5,41.5 281.5,54.5" style="fill:#94a3b8"/>
+<rect x="571" y="24" width="229.5" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="685.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">ask Ida</text>
+<line x1="529" y1="48" x2="568" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="568,48 555,41.5 555,54.5" style="fill:#94a3b8"/>
+<rect x="844.5" y="24" width="229.5" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="959.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">send</text>
+<line x1="802.5" y1="48" x2="841.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="841.5,48 828.5,41.5 828.5,54.5" style="fill:#94a3b8"/></svg>
