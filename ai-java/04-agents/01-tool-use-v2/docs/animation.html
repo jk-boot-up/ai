@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tool Use with LangChain4j, step by step</title>
+<style>
+:root { --bg: #0f172a; --card: #1e293b; --deep: #020617; --edge: #334155; --ink: #e2e8f0; --soft: #94a3b8; --go: #7c3aed; --warm: #fbbf24; }
+:root[data-theme="medium"] { --bg: #334155; --card: #3f4d63; --deep: #293548; --edge: #64748b; --ink: #f1f5f9; --soft: #cbd5e1;
+  --vk-0f172a: #334155; --vk-1e293b: #3b4a61; --vk-475569: #8494ab; --vk-e2e8f0: #f8fafc; --vk-94a3b8: #cbd5e1;
+  --vk-2a2110: #57481f; --vk-10261f: #1f5144; --vk-3f1d24: #6b3540; --vk-1e1b4b: #453f86; --vk-0c2b3d: #1d5470;
+  --vk-a78bfa: #c4b5fd; --vk-f87171: #fca5a5; --vk-020617: #1e293b; }
+:root[data-theme="light"] { --bg: #f8fafc; --card: #ffffff; --deep: #ffffff; --edge: #cbd5e1; --ink: #0f172a; --soft: #475569; --warm: #b45309;
+  --vk-0f172a: #ffffff; --vk-1e293b: #f1f5f9; --vk-475569: #94a3b8; --vk-e2e8f0: #0f172a; --vk-94a3b8: #475569;
+  --vk-fbbf24: #b45309; --vk-2a2110: #fef3c7; --vk-34d399: #047857; --vk-10261f: #d1fae5; --vk-f87171: #b91c1c;
+  --vk-3f1d24: #fee2e2; --vk-a78bfa: #6d28d9; --vk-1e1b4b: #ede9fe; --vk-38bdf8: #0369a1; --vk-0c2b3d: #e0f2fe; --vk-020617: #cbd5e1; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 22px; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1240px; margin: 0 auto; }
+header { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; }
+h1 { font-size: 1.45rem; margin: 0 0 4px; }
+.sub { color: var(--soft); margin: 0 0 14px; max-width: 75ch; }
+.card { background: var(--card); border: 1px solid var(--edge); border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+.label { font-weight: 700; margin-bottom: 5px; font-size: 1.05rem; }
+#say { line-height: 1.6; font-size: 1.05rem; min-height: 5em; }
+.stage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 14px; }
+@media (max-width: 900px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+.picture { min-height: 380px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; background: var(--deep); }
+.picture svg { max-width: 100%; height: auto; max-height: 62vh; animation: show .45s ease-out; }
+@keyframes show { from { opacity: .15; transform: scale(.985); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .picture svg { animation: none; } }
+#caption { color: var(--warm); font-weight: 700; text-align: center; min-height: 1.4em; }
+.printed { background: var(--deep); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .85rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.printed .label { font-family: -apple-system, sans-serif; font-size: .82rem; color: var(--soft); }
+.controls { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+#voice { max-width: 15em; }
+button, select { background: var(--card); color: var(--ink); border: 1px solid var(--edge); border-radius: 8px; padding: 9px 15px; font: inherit; font-size: .93rem; cursor: pointer; min-height: 40px; }
+button:hover { border-color: var(--soft); }
+button:focus-visible, select:focus-visible { outline: 3px solid var(--warm); outline-offset: 2px; }
+button:disabled { opacity: .45; cursor: default; }
+#play { background: var(--go); border-color: var(--go); color: #fff; min-width: 100px; }
+#count { color: var(--soft); margin-left: auto; }
+progress { width: 100%; height: 6px; margin: 0 0 12px; accent-color: var(--go); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>Tool Use with LangChain4j</h1><p class="sub">A note above a Java method is enough, and the model may ask for it. This time there is a tool for the whole bill, and the total is right.</p></div>
+    <div class="controls">
+      <button id="audio" aria-pressed="true">Audio: on</button>
+      <select id="voice" aria-label="Voice"></select>
+      <select id="theme" aria-label="Theme"><option value="light">☀ Light</option><option value="medium">◐ Medium</option><option value="dark">☾ Dark</option></select>
+    </div>
+  </header>
+  <p class="sub" id="note" role="status" hidden></p>
+  <div class="card"><div class="label" id="label"></div><div id="say" aria-live="polite"></div></div>
+  <div class="stage">
+    <div class="card picture"><div id="picture"></div><div id="caption"></div></div>
+    <div class="card printed"><div class="label">What the demo prints</div><div id="printed"></div></div>
+  </div>
+  <progress id="bar" value="0" max="1"></progress>
+  <div class="controls">
+    <button id="back">◂ Back</button><button id="next">Next ▸</button>
+    <button id="play">Play ▶</button><button id="again">Start again ↺</button>
+    <span id="count"></span>
+  </div>
+</div>
+<script>
+const STEPS = [{"title": "A note is enough", "say": "In the garden shop, the model may ask for the methods of our Java program. By hand, we wrote a description for each of them, a check, and the call. Now a library takes that off our hands. We write a note above an ordinary method: how many pieces of an article are in the shop. That is all. The library reads the note and the parameters, makes the description for the model, and calls the method when it is asked for. It is almost as if the model could suddenly speak Java. But only the methods with such a note are open to it, and nothing else.", "caption": "only what has a note is open", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 698 96\" width=\"698\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"117.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">a Java method<\/text>\n<rect x=\"255.5\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"349.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">a note above it<\/text>\n<line x1=\"213.5\" y1=\"48\" x2=\"252.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"252.5,48 239.5,41.5 239.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"487\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"580.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">a tool<\/text>\n<line x1=\"445\" y1=\"48\" x2=\"484\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"484,48 471,41.5 471,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["bill: The bill for a shopping list: every line, and the total [lines]", "count: How many pieces of an article are in the shop [article]"]}, {"title": "The parameter without a name", "say": "At first, there was a funny mistake. The model read that the tool had a parameter called arg zero. What is that supposed to be? An article? A number? It had to guess. Java normally forgets the names of parameters when it compiles, because the computer does not need them. But our reader does! One small setting in the build file, and the names are kept. Then it says: article. And we make the articles a fixed list, as a Java enum. So the model can only choose what really exists. Good names are not only for people any more.", "caption": "the model reads your names", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 461 136\" width=\"461\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"91.2\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">before<\/text>\n<rect x=\"102.2\" y=\"25\" width=\"166.16\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"185.28\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">arg0<\/text>\n<rect x=\"270.36\" y=\"25\" width=\"166.16\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"353.44\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">what is that?<\/text>\n<text x=\"91.2\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">after<\/text>\n<rect x=\"102.2\" y=\"69\" width=\"166.16\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"185.28\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">article<\/text>\n<rect x=\"270.36\" y=\"69\" width=\"166.16\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"353.44\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">rake, spade, ...<\/text><\/svg>", "printed": ["bill: The bill for a shopping list: every line, and the total [lines]", "count: How many pieces of an article are in the shop [article]"]}, {"title": "A tool for the whole bill", "say": "Do you remember the three rakes and the two wheelbarrows? The model had got both prices from Java, and then named a wrong total. We could now write into the rules: please add up carefully. That would be like telling somebody who cannot swim to swim carefully. We rather build a better tool. It takes a whole shopping list, and returns the bill with the total. The model only has to fill in the list. Three rakes, two wheelbarrows. Java adds up, and the answer is two hundred and thirteen euros fifty. Right! And it has only been asked once.", "caption": "do not ask for care, build a better tool", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 422 166\" width=\"422\" height=\"166\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"175.52\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">the tool gives<\/text>\n<text x=\"324.16\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">the model says<\/text>\n<text x=\"91.2\" y=\"76\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">before<\/text>\n<rect x=\"102.2\" y=\"55\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"175.52\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">two prices<\/text>\n<rect x=\"250.84\" y=\"55\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"324.16\" y=\"76\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">158.00<\/text>\n<text x=\"91.2\" y=\"120\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">now<\/text>\n<rect x=\"102.2\" y=\"99\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-1e293b, #1e293b);stroke:var(--vk-475569, #475569);stroke-width:2\"/>\n<text x=\"175.52\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-e2e8f0, #e2e8f0)\">the whole bill<\/text>\n<rect x=\"250.84\" y=\"99\" width=\"146.64\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"324.16\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">213.50<\/text><\/svg>", "printed": ["How many rakes do you have?", "  Java: count RAKE -> 12 pieces", "  There are 12 rakes in the shop.", "Do you have a spade for me?", "  Java: count SPADE -> 0 pieces", "  I don't have any spades available right now.", "What do 14 watering cans cost?", "  Java: bill 14 x watering can -> 14 x watering can: 138.60 euros in total", "  14 x watering can: 138.60 euros in total.", "What do 3 rakes and 2 wheelbarrows cost?", "  Java: bill 3 x rake, 2 x wheelbarrow -> 3 x rake, 2 x wheelbarrow: 213.50 euros in total", "  The total cost for 3 rakes and 2 wheelbarrows is 213.50 euros."]}, {"title": "Think about tasks, not about methods", "say": "There is an idea behind this that is worth more than any library. Most people simply give the model all the methods they already have. Get price, get name, get number. And then the model has to put the small pieces together, and that is where it makes its mistakes. Ask yourself instead: what does the customer want? A bill. Is it in stock? So there should be a tool for exactly that. Few tools, each of them for a whole task, with everything difficult on the Java side. Then even a small model on your own computer is enough.", "caption": "few tools, and each for a whole task", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 136\" width=\"472\" height=\"136\" role=\"img\" style=\"max-width:100%;height:auto\"><text x=\"192.4\" y=\"46\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">many small pieces<\/text>\n<rect x=\"203.4\" y=\"25\" width=\"244.24\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-3f1d24, #3f1d24);stroke:var(--vk-f87171, #f87171);stroke-width:3\"/>\n<text x=\"325.52\" y=\"46\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-f87171, #f87171)\">price, name, number, ...<\/text>\n<text x=\"192.4\" y=\"90\" text-anchor=\"end\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:15px;font-weight:400;fill:var(--vk-94a3b8, #94a3b8)\">whole tasks<\/text>\n<rect x=\"203.4\" y=\"69\" width=\"244.24\" height=\"42\" rx=\"3\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"325.52\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-monospace, 'SF Mono', Menlo, Consolas, monospace;font-size:16px;font-weight:400;fill:var(--vk-34d399, #34d399)\">the bill, the stock<\/text><\/svg>", "printed": ["How many rakes do you have?", "  Java: count RAKE -> 12 pieces", "  There are 12 rakes in the shop.", "Do you have a spade for me?", "  Java: count SPADE -> 0 pieces", "  I don't have any spades available right now.", "What do 14 watering cans cost?", "  Java: bill 14 x watering can -> 14 x watering can: 138.60 euros in total", "  14 x watering can: 138.60 euros in total.", "What do 3 rakes and 2 wheelbarrows cost?", "  Java: bill 3 x rake, 2 x wheelbarrow -> 3 x rake, 2 x wheelbarrow: 213.50 euros in total", "  The total cost for 3 rakes and 2 wheelbarrows is 213.50 euros."]}, {"title": "It may not go on for ever", "say": "Two limits are important. A model could ask again and again, and never come to an end. So we say: four rounds at most, and then the library stops with an error. We even have a test for that, with a pretended model that never stops asking. The other limit is the length of the answer. Our model thinks before it asks, and these thoughts count as well. Once, it brooded for so long over the rakes that nothing was left for the answer. It was simply empty! So leave enough room, and always be prepared for an empty answer.", "caption": "a limit for rounds, and room for thoughts", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 824 168\" width=\"824\" height=\"168\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"138.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">a wish<\/text>\n<rect x=\"297.5\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"412.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">the result<\/text>\n<line x1=\"255.5\" y1=\"48\" x2=\"294.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"294.5,48 281.5,41.5 281.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"571\" y=\"24\" width=\"229.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"685.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">four rounds at most<\/text>\n<line x1=\"529\" y1=\"48\" x2=\"568\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"568,48 555,41.5 555,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<path d=\"M 685.75 72 v 40 H 138.75 v -36\" style=\"fill:none;stroke:var(--vk-fbbf24, #fbbf24);stroke-width:2.5\"/>\n<polygon points=\"138.75,74 132.25,87 145.25,87\" style=\"fill:var(--vk-fbbf24, #fbbf24)\"/>\n<text x=\"412.25\" y=\"130\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;fill:var(--vk-fbbf24, #fbbf24)\">again<\/text><\/svg>", "printed": ["How many rakes do you have?", "  Java: count RAKE -> 12 pieces", "  There are 12 rakes in the shop.", "Do you have a spade for me?", "  Java: count SPADE -> 0 pieces", "  I don't have any spades available right now.", "What do 14 watering cans cost?", "  Java: bill 14 x watering can -> 14 x watering can: 138.60 euros in total", "  14 x watering can: 138.60 euros in total.", "What do 3 rakes and 2 wheelbarrows cost?", "  Java: bill 3 x rake, 2 x wheelbarrow -> 3 x rake, 2 x wheelbarrow: 213.50 euros in total", "  The total cost for 3 rakes and 2 wheelbarrows is 213.50 euros."]}, {"title": "What you should write down", "say": "Under each answer in our demo, there is a line that says what Java was asked, and what it replied. Keep this habit in real programs. When a customer complains later, it is clear at once who was wrong. Was the right tool called? With the right article? Was the result right, and only the sentence wrong? Without such notes, you can only guess, and blame the model. With them, it takes one minute. And you will find out which tools are never used. Throw those out, because everything that the model has to read costs time and attention.", "caption": "write down every wish and every result", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 930 96\" width=\"930\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"117.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">which tool?<\/text>\n<rect x=\"255.5\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"349.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">with what?<\/text>\n<line x1=\"213.5\" y1=\"48\" x2=\"252.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"252.5,48 239.5,41.5 239.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"487\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"580.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">which result?<\/text>\n<line x1=\"445\" y1=\"48\" x2=\"484\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"484,48 471,41.5 471,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"718.5\" y=\"24\" width=\"187.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"812.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">which sentence?<\/text>\n<line x1=\"676.5\" y1=\"48\" x2=\"715.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"715.5,48 702.5,41.5 702.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["How many rakes do you have?", "  Java: count RAKE -> 12 pieces", "  There are 12 rakes in the shop.", "Do you have a spade for me?", "  Java: count SPADE -> 0 pieces", "  I don't have any spades available right now.", "What do 14 watering cans cost?", "  Java: bill 14 x watering can -> 14 x watering can: 138.60 euros in total", "  14 x watering can: 138.60 euros in total.", "What do 3 rakes and 2 wheelbarrows cost?", "  Java: bill 3 x rake, 2 x wheelbarrow -> 3 x rake, 2 x wheelbarrow: 213.50 euros in total", "  The total cost for 3 rakes and 2 wheelbarrows is 213.50 euros."]}, {"title": "What to remember", "say": "To sum up. With a library, a note above a Java method makes it a tool. The model reads your names and descriptions, so write them as if for a new colleague. Use fixed lists wherever you can. Think about what the customer wants, and build a few tools for whole tasks, with the arithmetic inside. Set a limit for the rounds, and leave room for thinking. And write down what was asked, and what came back. Then your model becomes an assistant that does not claim things, but looks them up.", "caption": "build tools as if for a new colleague", "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 572 96\" width=\"572\" height=\"96\" role=\"img\" style=\"max-width:100%;height:auto\"><rect x=\"24\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-0c2b3d, #0c2b3d);stroke:var(--vk-38bdf8, #38bdf8);stroke-width:3\"/>\n<text x=\"96.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-38bdf8, #38bdf8)\">good names<\/text>\n<rect x=\"213.5\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-2a2110, #2a2110);stroke:var(--vk-fbbf24, #fbbf24);stroke-width:3\"/>\n<text x=\"286.25\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-fbbf24, #fbbf24)\">whole tasks<\/text>\n<line x1=\"171.5\" y1=\"48\" x2=\"210.5\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"210.5,48 197.5,41.5 197.5,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/>\n<rect x=\"403\" y=\"24\" width=\"145.5\" height=\"48\" rx=\"9\" style=\"fill:var(--vk-10261f, #10261f);stroke:var(--vk-34d399, #34d399);stroke-width:3\"/>\n<text x=\"475.75\" y=\"48\" text-anchor=\"middle\" dominant-baseline=\"central\" style=\"font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:var(--vk-34d399, #34d399)\">firm limits<\/text>\n<line x1=\"361\" y1=\"48\" x2=\"400\" y2=\"48\" style=\"stroke:var(--vk-94a3b8, #94a3b8);stroke-width:2.5\"/>\n<polygon points=\"400,48 387,41.5 387,54.5\" style=\"fill:var(--vk-94a3b8, #94a3b8)\"/><\/svg>", "printed": ["bill: The bill for a shopping list: every line, and the total [lines]", "count: How many pieces of an article are in the shop [article]"]}];
+const $ = id => document.getElementById(id);
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+let at = 0, playing = false, wait = null, turn = 0;
+let audioOn = store.get("course-audio") !== "off";
+let clip = null;
+
+// ---- the voice: a recorded one, or one of this device. Amy speaks unless somebody else is chosen ----
+const CLIPS = "04-agents/01-tool-use-v2", FROM = "https://jk-boot-up.github.io/ai-voices/", VOICES = [["amy", "Amy (American)"]];
+const atHome = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
+let chosen = store.get("course-voice") || "amy";
+const JOKES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
+const deviceVoices = () => !window.speechSynthesis ? [] : speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith("en") && !JOKES.test(v.name));
+function listVoices() {
+  const box = $("voice"), own = deviceVoices();
+  const group = (label, all) => {
+    const g = document.createElement("optgroup"); g.label = label;
+    all.forEach(([value, name]) => g.append(new Option(name, value)));
+    if (all.length) box.append(g);
+  };
+  box.replaceChildren();
+  group("Recorded", VOICES);
+  group("Voices of this device", own.map(v => ["device:" + v.voiceURI, v.name]));
+  box.value = chosen;
+  if (box.selectedIndex < 0) box.value = "amy";
+}
+function sources(voice) {
+  const name = "step-" + (at + 1) + ".m4a", web = FROM + voice + "/" + CLIPS + "/" + name;
+  return voice === "amy" && atHome ? ["audio/" + name, web] : [web];
+}
+function note(text) { $("note").textContent = text; $("note").hidden = !text; }
+function silence() {
+  turn += 1;
+  if (clip) { clip.onended = clip.onerror = clip.onplaying = null; clip.pause(); clip = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  clearTimeout(wait);
+}
+function speak(done) {
+  silence();
+  const mine = turn, finish = () => { if (mine === turn) done(); };
+  const read = () => { wait = setTimeout(finish, 1500 + STEPS[at].say.length * 55); };
+  if (!audioOn) { read(); return; }
+  const voice = $("voice").value;
+  const deviceVoice = () => {
+    if (mine !== turn) return;
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { read(); return; }
+    const words = new SpeechSynthesisUtterance(STEPS[at].say), who = deviceVoices().find(v => "device:" + v.voiceURI === voice);
+    if (who) words.voice = who;
+    words.lang = who ? who.lang : "en-US"; words.rate = .9; words.onend = finish; words.onerror = () => { if (mine === turn) read(); };
+    speechSynthesis.speak(words);
+  };
+  if (voice.startsWith("device:")) { note(""); deviceVoice(); return; }
+  const waiting = sources(voice);
+  const nextSource = () => {
+    if (mine !== turn) return;
+    if (!waiting.length) { note("The recorded voice cannot be reached, so your device is speaking."); deviceVoice(); return; }
+    clip = new Audio(waiting.shift());
+    clip.onended = finish; clip.onerror = nextSource; clip.onplaying = () => note("");
+    clip.play().catch(e => { if (e.name === "NotAllowedError" && mine === turn) read(); });
+  };
+  nextSource();
+}
+
+function draw() {
+  const s = STEPS[at];
+  $("label").textContent = s.title; $("say").textContent = s.say; $("picture").innerHTML = s.svg;
+  $("caption").textContent = s.caption; $("printed").textContent = s.printed.join("\n");
+  $("count").textContent = (at + 1) + " of " + STEPS.length;
+  $("bar").value = (at + 1) / STEPS.length;
+  $("back").disabled = at === 0; $("next").disabled = at === STEPS.length - 1;
+  $("play").textContent = playing ? "Pause ❚❚" : "Play ▶";
+}
+function tell() {
+  speak(() => {
+    if (!playing) return;
+    if (at === STEPS.length - 1) { playing = false; draw(); return; }
+    wait = setTimeout(() => { at += 1; draw(); tell(); }, 900);
+  });
+}
+function go(to) { at = Math.max(0, Math.min(STEPS.length - 1, to)); draw(); tell(); }
+$("next").onclick = () => go(at + 1);
+$("back").onclick = () => go(at - 1);
+$("again").onclick = () => { playing = false; silence(); at = 0; draw(); };
+$("play").onclick = () => { playing = !playing; draw(); if (playing) tell(); else silence(); };
+function showAudio() { $("audio").textContent = audioOn ? "Audio: on" : "Audio: off"; $("audio").setAttribute("aria-pressed", audioOn); }
+$("audio").onclick = () => {
+  audioOn = !audioOn; store.set("course-audio", audioOn ? "on" : "off"); showAudio();
+  if (playing) tell(); else silence();
+};
+$("voice").onchange = e => { chosen = e.target.value; store.set("course-voice", chosen); note(""); if (playing) tell(); else silence(); };
+if (window.speechSynthesis) speechSynthesis.addEventListener?.("voiceschanged", listVoices);
+function theme(name) { document.documentElement.dataset.theme = name; $("theme").value = name; store.set("course-theme", name); }
+$("theme").onchange = e => theme(e.target.value);
+document.addEventListener("keydown", e => {
+  if (["SELECT", "BUTTON"].includes(e.target.tagName)) return;
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("back").click();
+  if (e.key === " ") { e.preventDefault(); $("play").click(); }
+});
+theme(store.get("course-theme") || "dark"); showAudio(); listVoices(); draw();
+</script>
+</body>
+</html>

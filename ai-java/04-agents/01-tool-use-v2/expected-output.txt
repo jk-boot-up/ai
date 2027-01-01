@@ -1,0 +1,17 @@
+A note above the method
+  bill: The bill for a shopping list: every line, and the total [lines]
+  count: How many pieces of an article are in the shop [article]
+
+The model asks, and Java answers
+  How many rakes do you have?
+    Java: count RAKE -> 12 pieces
+    There are 12 rakes in the shop.
+  Do you have a spade for me?
+    Java: count SPADE -> 0 pieces
+    I don't have any spades available right now.
+  What do 14 watering cans cost?
+    Java: bill 14 x watering can -> 14 x watering can: 138.60 euros in total
+    14 x watering can: 138.60 euros in total.
+  What do 3 rakes and 2 wheelbarrows cost?
+    Java: bill 3 x rake, 2 x wheelbarrow -> 3 x rake, 2 x wheelbarrow: 213.50 euros in total
+    The total cost for 3 rakes and 2 wheelbarrows is 213.50 euros.

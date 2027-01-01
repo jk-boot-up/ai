@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 572 96" width="572" height="96" role="img"><rect width="572" height="96" rx="12" fill="#0f172a"/><rect x="24" y="24" width="145.5" height="48" rx="9" style="fill:#0c2b3d;stroke:#38bdf8;stroke-width:3"/>
+<text x="96.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#38bdf8">good names</text>
+<rect x="213.5" y="24" width="145.5" height="48" rx="9" style="fill:#2a2110;stroke:#fbbf24;stroke-width:3"/>
+<text x="286.25" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#fbbf24">whole tasks</text>
+<line x1="171.5" y1="48" x2="210.5" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="210.5,48 197.5,41.5 197.5,54.5" style="fill:#94a3b8"/>
+<rect x="403" y="24" width="145.5" height="48" rx="9" style="fill:#10261f;stroke:#34d399;stroke-width:3"/>
+<text x="475.75" y="48" text-anchor="middle" dominant-baseline="central" style="font-family:ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:18px;font-weight:700;fill:#34d399">firm limits</text>
+<line x1="361" y1="48" x2="400" y2="48" style="stroke:#94a3b8;stroke-width:2.5"/>
+<polygon points="400,48 387,41.5 387,54.5" style="fill:#94a3b8"/></svg>
